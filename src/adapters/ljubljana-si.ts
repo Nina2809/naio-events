@@ -1,0 +1,36 @@
+import type { Adapter, RawEvent } from '../types.ts';
+import { classify, clean, excludedAudience, ljubljanaToday, parseDate, parseTime } from '../rules.ts';
+import { absolute, eachSafe, html, mainText, meta } from './util.ts';
+
+const BASE = 'https://www.ljubljana.si';
+
+export const ljubljanaSi: Adapter = {
+  id: 'ljubljana-si',
+  name: 'Mestna občina Ljubljana',
+  homepage: `${BASE}/sl/aktualno/dogodki`,
+  async fetch(http, window) {
+    const $ = await html(http, `${BASE}/sl/aktualno/dogodki?nrOfItems=96&start=0`);
+    const today = ljubljanaToday();
+    const candidates: RawEvent[] = [];
+    $('li.list-type--card--item').each((_, el) => {
+      const item = $(el);
+      const link = item.find('h3 a').first();
+      const when = clean(item.find('.date-from').first().text());
+      const date = parseDate(when, today);
+      const title = clean(link.text());
+      if (!link.length || !date || date < window.from || date > window.to) return;
+      const place = clean(item.find('.item-content').text().replace(title, '').replace(when, '').replace(/Več informacij|Prireditev ima več ponovitev\.?/g, ''));
+      if (excludedAudience(title, place) || !classify(title, place)) return;
+      candidates.push({ title, date, time: parseTime(when), venue: place, url: absolute(link.attr('href'), BASE) });
+    });
+    return eachSafe(candidates, async (event) => {
+      const page = await html(http, event.url);
+      const text = mainText(page);
+      return {
+        ...event,
+        priceText: text.match(/(?:cena|kotizacija|vstopnina|prispevek)[^.]{0,120}|brezplačn[^.]{0,60}|vstop (?:je )?prost/i)?.[0] ?? '',
+        description: meta(page, 'og:description') || text.replace(/^.*?Deli na omrežju X \(Odpre se v novem oknu\)/, '').slice(0, 400),
+      };
+    });
+  },
+};

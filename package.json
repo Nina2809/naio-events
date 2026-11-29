@@ -1,0 +1,23 @@
+{
+  "name": "naio-events",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Daily scraper for free and cheap (≤ 15 €) creative, culinary and reading/talk events in Ljubljana.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "scrape": "node src/index.ts",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "cheerio": "^1.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^6.0.3"
+  }
+}

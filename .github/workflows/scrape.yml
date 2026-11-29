@@ -1,0 +1,45 @@
+name: Scrape Ljubljana events
+
+on:
+  schedule:
+    # Every day at 04:00 UTC (05:00 or 06:00 in Ljubljana).
+    - cron: '0 4 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm test
+
+      - name: Scrape
+        run: npm run scrape
+
+      - name: Commit data/ if it changed
+        run: |
+          if git diff --quiet -- data/; then
+            echo "No changes in data/."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git commit -m "Update events $(date -u +%Y-%m-%d)"
+          git push
