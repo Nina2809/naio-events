@@ -1,14 +1,14 @@
 {
-  "fetchedAt": "2026-11-28T21:47:59.481Z",
+  "fetchedAt": "2026-11-29T07:30:18.605Z",
   "window": {
-    "from": "2026-11-28",
-    "to": "2027-01-12"
+    "from": "2026-11-29",
+    "to": "2027-01-13"
   },
-  "total": 91,
+  "total": 61,
   "byCategory": {
-    "creative": 23,
-    "culinary": 12,
-    "reading": 56
+    "creative": 7,
+    "culinary": 3,
+    "reading": 51
   },
   "sources": [
     {
@@ -16,41 +16,39 @@
       "name": "Center Rog",
       "url": "https://center-rog.si/program/",
       "ok": true,
-      "found": 28,
-      "kept": 8,
+      "found": 25,
+      "kept": 6,
       "rejected": {
         "price": 8,
         "category": 8,
-        "audience": 4
+        "audience": 3
       },
-      "ms": 50604,
-      "published": 8
+      "ms": 43072,
+      "published": 6
     },
     {
       "id": "mglc",
       "name": "MGLC – Mednarodni grafični likovni center",
       "url": "https://mglc.si/sl/dogodki/",
       "ok": true,
-      "found": 5,
-      "kept": 2,
+      "found": 4,
+      "kept": 1,
       "rejected": {
         "category": 3
       },
-      "ms": 7795,
-      "published": 2
+      "ms": 7094,
+      "published": 1
     },
     {
       "id": "mgml",
       "name": "MGML – Muzej in galerije mesta Ljubljane",
       "url": "https://mgml.si/sl/dogodki/",
       "ok": true,
-      "found": 38,
-      "kept": 36,
-      "rejected": {
-        "price": 2
-      },
-      "ms": 58037,
-      "published": 33
+      "found": 35,
+      "kept": 35,
+      "rejected": {},
+      "ms": 54027,
+      "published": 32
     },
     {
       "id": "moderna-galerija",
@@ -63,7 +61,7 @@
         "window": 2,
         "category": 2
       },
-      "ms": 1633,
+      "ms": 2551,
       "published": 2
     },
     {
@@ -76,7 +74,7 @@
       "rejected": {
         "window": 23
       },
-      "ms": 2367,
+      "ms": 2379,
       "published": 0
     },
     {
@@ -84,12 +82,10 @@
       "name": "Slovenski etnografski muzej",
       "url": "https://www.etno-muzej.si/sl/dogodki/delavnice",
       "ok": true,
-      "found": 2,
+      "found": 1,
       "kept": 1,
-      "rejected": {
-        "price": 1
-      },
-      "ms": 40098,
+      "rejected": {},
+      "ms": 32807,
       "published": 1
     },
     {
@@ -104,7 +100,7 @@
         "audience": 6,
         "window": 1
       },
-      "ms": 673,
+      "ms": 1294,
       "published": 0
     },
     {
@@ -112,14 +108,14 @@
       "name": "Cankarjev dom",
       "url": "https://www.cd-cc.si/koledar",
       "ok": true,
-      "found": 87,
-      "kept": 12,
+      "found": 88,
+      "kept": 13,
       "rejected": {
         "category": 71,
         "audience": 4
       },
-      "ms": 4664,
-      "published": 12
+      "ms": 5503,
+      "published": 13
     },
     {
       "id": "kino-siska",
@@ -129,32 +125,31 @@
       "found": 2,
       "kept": 2,
       "rejected": {},
-      "ms": 3178,
+      "ms": 4083,
       "published": 2
     },
     {
       "id": "kinodvor",
       "name": "Kinodvor",
       "url": "https://www.kinodvor.org/spored/",
-      "ok": true,
-      "found": 3,
-      "kept": 3,
+      "ok": false,
+      "found": 0,
+      "kept": 0,
       "rejected": {},
-      "ms": 311,
-      "published": 3
+      "ms": 463,
+      "error": "HTTP 403 for https://www.kinodvor.org/spored/",
+      "published": 0
     },
     {
       "id": "mladi-zmaji",
       "name": "Mladi zmaji",
       "url": "https://mladizmaji.si/program/",
       "ok": true,
-      "found": 26,
-      "kept": 24,
-      "rejected": {
-        "audience": 2
-      },
-      "ms": 68269,
-      "published": 24
+      "found": 0,
+      "kept": 0,
+      "rejected": {},
+      "ms": 68312,
+      "published": 0
     },
     {
       "id": "ljubljana-si",
@@ -164,7 +159,7 @@
       "found": 4,
       "kept": 4,
       "rejected": {},
-      "ms": 6233,
+      "ms": 7243,
       "published": 4
     }
   ]
