@@ -1,24 +1,24 @@
 {
   "schemaVersion": 2,
-  "status": "partial",
-  "fetchedAt": "2026-11-29T19:51:07.052Z",
-  "checkedAt": "2026-11-29T19:51:07.052Z",
+  "status": "ok",
+  "fetchedAt": "2026-11-29T20:28:02.127Z",
+  "checkedAt": "2026-11-29T20:28:02.127Z",
   "window": {
     "from": "2026-11-29",
     "to": "2027-01-13"
   },
-  "total": 163,
-  "found": 163,
+  "total": 132,
+  "found": 132,
   "byCategory": {
-    "creative": 28,
-    "culinary": 11,
-    "reading": 54,
+    "creative": 7,
+    "culinary": 3,
+    "reading": 52,
     "concerts": 70
   },
   "specials": {
-    "total": 8,
+    "total": 7,
     "runningNow": 4,
-    "undated": 16,
+    "undated": 17,
     "past": 1
   },
   "problems": [
@@ -37,7 +37,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 96229
+      "ms": 96822
     },
     {
       "id": "center-rog",
@@ -45,17 +45,17 @@
       "url": "https://center-rog.si/program/",
       "ok": true,
       "required": true,
-      "pagesFetched": 26,
-      "found": 23,
+      "pagesFetched": 27,
+      "found": 24,
       "kept": 6,
       "published": 6,
       "dropped": {
         "price": 7,
-        "category": 7,
+        "category": 8,
         "audience": 3
       },
-      "specials": 3,
-      "ms": 42952
+      "specials": 4,
+      "ms": 44360
     },
     {
       "id": "mglc",
@@ -71,7 +71,7 @@
         "category": 3
       },
       "specials": 0,
-      "ms": 7259
+      "ms": 7106
     },
     {
       "id": "mgml",
@@ -87,7 +87,7 @@
         "duplicate": 3
       },
       "specials": 0,
-      "ms": 56050
+      "ms": 56078
     },
     {
       "id": "moderna-galerija",
@@ -104,7 +104,7 @@
         "category": 2
       },
       "specials": 0,
-      "ms": 4293
+      "ms": 4127
     },
     {
       "id": "kersnikova",
@@ -120,7 +120,7 @@
         "window": 23
       },
       "specials": 0,
-      "ms": 2606
+      "ms": 2960
     },
     {
       "id": "etno-muzej",
@@ -134,7 +134,7 @@
       "published": 1,
       "dropped": {},
       "specials": 0,
-      "ms": 33898
+      "ms": 33601
     },
     {
       "id": "ljubljanski-grad",
@@ -152,7 +152,7 @@
         "window": 1
       },
       "specials": 0,
-      "ms": 1915
+      "ms": 2153
     },
     {
       "id": "cankarjev-dom",
@@ -170,7 +170,7 @@
         "duplicate": 3
       },
       "specials": 0,
-      "ms": 6107
+      "ms": 6523
     },
     {
       "id": "kino-siska",
@@ -179,14 +179,14 @@
       "ok": true,
       "required": false,
       "pagesFetched": 9,
-      "found": 11,
+      "found": 10,
       "kept": 8,
       "published": 8,
       "dropped": {
-        "category": 3
+        "category": 2
       },
       "specials": 2,
-      "ms": 15418
+      "ms": 15173
     },
     {
       "id": "kinodvor",
@@ -200,7 +200,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 1878,
+      "ms": 1822,
       "error": "HTTP 403 for https://www.kinodvor.org/spored/"
     },
     {
@@ -210,14 +210,12 @@
       "ok": true,
       "required": false,
       "pagesFetched": 46,
-      "found": 25,
-      "kept": 23,
-      "published": 23,
-      "dropped": {
-        "audience": 2
-      },
+      "found": 0,
+      "kept": 0,
+      "published": 0,
+      "dropped": {},
       "specials": 0,
-      "ms": 71634
+      "ms": 70196
     },
     {
       "id": "ljubljana-si",
@@ -231,7 +229,7 @@
       "published": 6,
       "dropped": {},
       "specials": 0,
-      "ms": 12173
+      "ms": 12360
     },
     {
       "id": "festival-ljubljana",
@@ -245,7 +243,7 @@
       "published": 20,
       "dropped": {},
       "specials": 2,
-      "ms": 37585
+      "ms": 37618
     },
     {
       "id": "cvetlicarna",
@@ -259,7 +257,7 @@
       "published": 10,
       "dropped": {},
       "specials": 0,
-      "ms": 4469
+      "ms": 4196
     },
     {
       "id": "stozice",
@@ -276,7 +274,7 @@
         "audience": 1
       },
       "specials": 0,
-      "ms": 4281
+      "ms": 4342
     },
     {
       "id": "kinoteka",
@@ -285,14 +283,12 @@
       "ok": true,
       "required": false,
       "pagesFetched": 1,
-      "found": 72,
-      "kept": 8,
-      "published": 8,
-      "dropped": {
-        "category": 64
-      },
-      "specials": 2,
-      "ms": 4459
+      "found": 0,
+      "kept": 0,
+      "published": 0,
+      "dropped": {},
+      "specials": 0,
+      "ms": 4043
     }
   ]
 }
