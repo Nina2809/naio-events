@@ -18,6 +18,7 @@ type CdResponse = { days: { date: string; events: CdEvent[] }[]; hasMore: boolea
 export const cankarjevDom: Adapter = {
   id: 'cankarjev-dom',
   name: 'Cankarjev dom',
+  required: true,
   homepage: `${BASE}/koledar`,
   async fetch(http, window) {
     const events: RawEvent[] = [];

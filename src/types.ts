@@ -1,4 +1,6 @@
-export type Category = 'creative' | 'culinary' | 'reading';
+export type Category = 'creative' | 'culinary' | 'reading' | 'concerts';
+export const CATEGORIES: Category[] = ['creative', 'culinary', 'reading', 'concerts'];
+export type SpecialKind = 'week' | 'month' | 'festival' | 'season';
 
 /** What an adapter extracts. Dates are Ljubljana wall time. */
 export type RawEvent = {
@@ -16,9 +18,42 @@ export type RawEvent = {
   label?: string;
   /** Audience text shown by the source, e.g. "Odrasli, študenti". */
   audience?: string;
+  /**
+   * Structured fields, when the source has them (MKLJ, Mladi zmaji): one event type ("Predavanje",
+   * "Delavnica") and audience tags ("Odrasli", "Mladi", "Otroci"). They decide category and audience
+   * instead of keywords (see rules.ts → fromTags).
+   */
+  typeTag?: string;
+  audienceTags?: string[];
+  /** Set by sources whose whole programme is one category (e.g. a concert venue). */
+  category?: Category;
+  /** Name of the festival / series / programme the source says this event belongs to. */
+  special?: string;
   description?: string;
   url: string;
   registrationUrl?: string | null;
+};
+
+/** A multi-day programme found by an adapter (festival, series, month-long programme). */
+export type RawSpecial = {
+  title: string;
+  /** YYYY-MM-DD, or null when only linked events give the range. */
+  start: string | null;
+  end: string | null;
+  kind?: SpecialKind;
+  organizer?: string;
+  venues?: string[];
+  description?: string;
+  url: string;
+  image?: string | null;
+  priceText?: string;
+};
+
+/** `dropped` counts items the adapter itself filtered out (e.g. sport at Stožice, unparsable cards). */
+export type AdapterResult = {
+  events: RawEvent[];
+  specials?: RawSpecial[];
+  dropped?: Partial<Record<'parse' | 'category' | 'audience', number>>;
 };
 
 /** The published shape, read by the NAIO app. */
@@ -41,6 +76,29 @@ export type NormalizedEvent = {
   sourceUrl: string;
   url: string;
   registrationUrl: string | null;
+  /** The special (festival, programme) this event belongs to, if any. */
+  specialId: string | null;
+  /** Internal: the raw special name, resolved to specialId and then removed. */
+  specialName?: string;
+};
+
+export type Special = {
+  id: string;
+  title: string;
+  kind: SpecialKind;
+  /** YYYY-MM-DD, Ljubljana days, inclusive. */
+  start: string;
+  end: string;
+  organizer: string;
+  venues: string[];
+  description: string;
+  url: string;
+  image: string | null;
+  price: number | null;
+  isFree: boolean;
+  priceText: string;
+  linkedEventIds: string[];
+  source: string;
 };
 
 export type Http = {
@@ -52,5 +110,7 @@ export type Adapter = {
   id: string;
   name: string;
   homepage: string;
-  fetch(http: Http, window: { from: string; to: string }): Promise<RawEvent[]>;
+  /** When a required source fails completely, the previous events are kept (README → "Keep the last good data"). */
+  required?: boolean;
+  fetch(http: Http, window: { from: string; to: string }): Promise<RawEvent[] | AdapterResult>;
 };

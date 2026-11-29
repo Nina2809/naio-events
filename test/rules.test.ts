@@ -5,6 +5,8 @@ import {
   classify,
   dedupe,
   excludedAudience,
+  fromTags,
+  isConcert,
   inferYear,
   ljubljanaToISO,
   normalize,
@@ -124,7 +126,7 @@ describe('normalization and de-duplication', () => {
   const raw = { title: 'Delavnica keramike', date: '2026-12-03', time: '17:00', url: 'https://example.org/a', priceText: '10 €', venue: 'Center' };
   it('rejects by window, category, audience and price', () => {
     assert.equal(normalize({ ...raw, date: '2027-02-01' }, source, window), 'window');
-    assert.equal(normalize({ ...raw, title: 'Koncert' }, source, window), 'category');
+    assert.equal(normalize({ ...raw, title: 'Letni zbor članov' }, source, window), 'category');
     assert.equal(normalize({ ...raw, label: 'Za otroke' }, source, window), 'audience');
     assert.equal(normalize({ ...raw, priceText: '25 €' }, source, window), 'price');
   });
@@ -150,5 +152,47 @@ describe('robots.txt', () => {
   });
   it('uses a group naming our agent when present', () => {
     assert.equal(allowed(parseRobots('User-agent: naio-events\nDisallow: /\n\nUser-agent: *\nAllow: /'), '/x'), false);
+  });
+});
+
+describe('concerts and specials price rules (A2, A6)', () => {
+  const window = { from: '2026-12-01', to: '2027-01-15' };
+  const source = { id: 't', name: 'Test', homepage: 'https://example.org' };
+  const base = { date: '2026-12-05', time: '20:00', url: 'https://example.org/x' };
+  it('detects concerts by title or label, but not stage shows', () => {
+    assert.equal(isConcert('Napalm Death', 'Koncert'), true);
+    assert.equal(isConcert('BRKOVI', 'Glasba · koncert'), true);
+    assert.equal(isConcert('Labodje jezero', 'balet'), false);
+  });
+  it('keeps concerts at any price and shows the real price', () => {
+    const r = normalize({ ...base, title: 'Bryan Adams', category: 'concerts', priceText: 'Predprodaja 45 €' }, source, window);
+    assert.ok(typeof r === 'object');
+    assert.equal(r.category, 'concerts');
+    assert.equal(r.priceText, '45 €');
+    const unknown = normalize({ ...base, title: 'Koncert skupine X' }, source, window);
+    assert.ok(typeof unknown === 'object');
+    assert.equal(unknown.category, 'concerts');
+    assert.equal(unknown.priceText, 'Price unknown');
+  });
+  it('still caps the other categories at 15 €', () => {
+    assert.equal(normalize({ ...base, title: 'Delavnica keramike', priceText: '40 €' }, source, window), 'price');
+  });
+  it('maps structured type and audience tags (A3)', () => {
+    assert.deepEqual(fromTags('Delavnica', ['Odrasli'], 'Peka kruha'), { audience: 'keep', category: 'culinary' });
+    assert.deepEqual(fromTags('Delavnica', ['Mladi'], 'Linorez'), { audience: 'keep', category: 'creative' });
+    assert.deepEqual(fromTags('Predavanje', ['Odrasli', 'Starejši'], 'X'), { audience: 'keep', category: 'reading' });
+    assert.equal(fromTags('Delavnica', ['Otroci', 'Družine'], 'X').audience, 'drop');
+    assert.equal(fromTags('Ura pravljic', ['Odrasli'], 'X').audience, 'drop');
+    assert.equal(fromTags(undefined, undefined, 'X').audience, 'unknown');
+  });
+  it('treats "za mlada ušesa" as a children\'s series', () => {
+    assert.equal(excludedAudience('CikCak koncerti: MRFY', 'cikel koncertov za mlada ušesa'), true);
+  });
+  it('counts duplicates per source', () => {
+    const a = normalize({ ...base, title: 'Koncert', category: 'concerts', venue: 'Križanke' }, source, window);
+    const b = normalize({ ...base, title: 'Koncert', category: 'concerts', venue: 'Križanke', url: 'https://example.org/y' }, { ...source, name: 'Other' }, window);
+    const counts = new Map<string, number>();
+    assert.equal(dedupe([a, b] as never, counts).length, 1);
+    assert.equal(counts.get('Other'), 1);
   });
 });

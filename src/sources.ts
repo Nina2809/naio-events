@@ -11,9 +11,15 @@ import { mglc } from './adapters/mglc.ts';
 import { mgml } from './adapters/mgml.ts';
 import { mladiZmaji } from './adapters/mladi-zmaji.ts';
 import { modernaGalerija } from './adapters/moderna-galerija.ts';
+import { cvetlicarna } from './adapters/cvetlicarna.ts';
+import { festivalLjubljana } from './adapters/festival-ljubljana.ts';
+import { kinoteka } from './adapters/kinoteka.ts';
+import { mklj } from './adapters/mklj.ts';
+import { stozice } from './adapters/stozice.ts';
 
 /** Priority order: when two sources list the same event, the earlier one is kept. */
 export const adapters: Adapter[] = [
+  mklj,
   centerRog,
   mglc,
   mgml,
@@ -26,4 +32,8 @@ export const adapters: Adapter[] = [
   kinodvor,
   mladiZmaji,
   ljubljanaSi,
+  festivalLjubljana,
+  cvetlicarna,
+  stozice,
+  kinoteka,
 ];

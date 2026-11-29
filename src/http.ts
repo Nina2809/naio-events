@@ -69,22 +69,48 @@ async function rulesFor(origin: string): Promise<Rules> {
 
 const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 
+const hostQueue = new Map<string, Promise<unknown>>();
+/** Runs requests to one host strictly one after another, so the delay holds even when sources run in parallel. */
+function queued<T>(host: string, work: () => Promise<T>): Promise<T> {
+  const next = (hostQueue.get(host) ?? Promise.resolve()).catch(() => undefined).then(work);
+  hostQueue.set(host, next);
+  return next;
+}
+
 async function get(url: string, accept: string): Promise<Response> {
   const target = new URL(url);
   const rules = await rulesFor(target.origin);
   if (!allowed(rules, target.pathname + target.search)) throw new Error(`robots.txt disallows ${url}`);
-  const wait = (lastRequest.get(target.host) ?? 0) + rules.delayMs - Date.now();
-  if (wait > 0) await sleep(wait);
-  lastRequest.set(target.host, Date.now());
-  const response = await fetch(url, {
-    headers: { 'User-Agent': USER_AGENT, Accept: accept, 'Accept-Language': 'sl,en;q=0.8' },
-    signal: AbortSignal.timeout(TIMEOUT_MS),
+  return queued(target.host, async () => {
+    const wait = (lastRequest.get(target.host) ?? 0) + rules.delayMs - Date.now();
+    if (wait > 0) await sleep(wait);
+    lastRequest.set(target.host, Date.now());
+    const response = await fetch(url, {
+      headers: { 'User-Agent': USER_AGENT, Accept: accept, 'Accept-Language': 'sl,en;q=0.8' },
+      signal: AbortSignal.timeout(TIMEOUT_MS),
+    });
+    if (!response.ok) throw new Error(`HTTP ${response.status} for ${url}`);
+    return response;
   });
-  if (!response.ok) throw new Error(`HTTP ${response.status} for ${url}`);
-  return response;
 }
 
 export const http: Http = {
   text: async (url) => (await get(url, 'text/html,application/xhtml+xml')).text(),
   json: async <T>(url: string) => (await (await get(url, 'application/json')).json()) as T,
 };
+
+/** Wraps a client so each source can report how many pages it fetched. */
+export function counting(client: Http): Http & { pages(): number } {
+  let pages = 0;
+  return {
+    text: (url) => {
+      pages += 1;
+      return client.text(url);
+    },
+    json: <T>(url: string) => {
+      pages += 1;
+      return client.json<T>(url);
+    },
+    pages: () => pages,
+  };
+}

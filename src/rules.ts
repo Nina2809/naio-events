@@ -179,6 +179,8 @@ const READING = stems([
   'pogovor', 'okrogl[ao] miz', 'diskusij', 'debat', 'tribun', 'simpozij', 'lecture', 'talk', 'book', 'reading',
   'discussion', 'poetry', 'kustos', 'vodstvo po razstavi', 'javno vodstvo', 'javna vodstva', 'vodeni ogled',
   'knjizni', 'esej', 'literatur', 'humanistik', 'monografij', 'predstavitev knjig',
+  // Gallery openings and screenings with a talk count as Reading & talks until a Film & exhibitions category exists (S1).
+  'odprtje razstave', 'otvoritev razstave', 'exhibition opening',
 ]);
 // Guided tours, lectures and panels are talks even when their subject is photography, design or crafts.
 const TALKS = stems(['vodstvo', 'vodstva', 'vodeni? ogled', 'kustos', 'guided tour', 'predavanj', 'lecture', 'okrogl[ao] miz']);
@@ -188,6 +190,18 @@ const NOT_TARGET = stems([
   'dj ', 'party', 'zabava', 'sejem', 'ples',
 ]);
 const count = (re: RegExp, text: string) => (text.match(re) ?? []).length;
+
+// ---------- concerts ----------
+
+const CONCERT = stems(['koncert', 'concert', 'recital', 'glasba', 'glasben', 'music', 'jazz', 'live ', 'gig ']);
+const STAGE = stems(['opera', 'balet', 'plesna predstava', 'gledalisc', 'stand-?up', 'predstava za otroke']);
+/** A concert by its title or the source's label ("Glasba", "Music", "koncert"); stage shows are not. */
+export function isConcert(title: string, label = '') {
+  const head = ` ${fold(title)} `;
+  const tag = ` ${fold(label)} `;
+  if (count(STAGE, head) + count(STAGE, tag) > 0) return false;
+  return count(CONCERT, head) + count(CONCERT, tag) > 0;
+}
 
 /**
  * Keyword score (title ×3, source label ×2, details ×1, needs ≥ 2); ties go to culinary, then creative, then reading. Null when none fit, or when the
@@ -226,10 +240,41 @@ const ADULTS = stems(['odrasl', 'mlad', 'student', 'adults', 'young adults', '15
 /** True when an event is clearly for children, families or seniors (and not also for adults). */
 export function excludedAudience(...texts: (string | undefined)[]) {
   const t = ` ${fold(texts.filter(Boolean).join(' · '))} `;
+  // "za mlada ušesa" (for young ears) is a children's series, although it says "mlad".
+  if (t.includes('mlada usesa')) return true;
   for (const m of t.matchAll(/(?:od\s*)?(\d{1,2})\s*(?:-|–|do)\s*(\d{1,2})\s*let/g))
     if (Number(m[2]) < 18) return true;
   for (const m of t.matchAll(/\(?\b(\d{1,2})\s*\+\s*\)?(?:\s*let)?/g)) if (Number(m[1]) > 0 && Number(m[1]) < 12) return true;
   return count(CHILDREN, t) > 0 && count(ADULTS, t) === 0;
+}
+
+// ---------- structured tags (MKLJ, Mladi zmaji) ----------
+
+const ADULT_TAGS = ['odrasli', 'mladi'];
+const READING_TYPES = ['predavanje', 'pogovor', 'predstavitev knjige', 'bralna skupina', 'literarni vecer', 'bralni klub', 'projekcija', 'razstava'];
+const COOKING = /kuh|peci|pece|peka|recept|fermentac|degustac/;
+/**
+ * Decides audience and category from a source's own tags (UPDATES A3): kept when the audience
+ * includes Odrasli or Mladi; dropped when it is only children/families/pupils/seniors or the type is
+ * Ura pravljic. Delavnica → Creative, or Culinary for cooking words. Null category = unknown type,
+ * so keyword rules decide.
+ */
+export function fromTags(
+  typeTag: string | undefined,
+  audienceTags: string[] | undefined,
+  title: string,
+  description = '',
+): { audience: 'keep' | 'drop' | 'unknown'; category: Category | null } {
+  const type = fold(typeTag ?? '');
+  const tags = (audienceTags ?? []).map(fold).filter(Boolean);
+  let audience: 'keep' | 'drop' | 'unknown' = 'unknown';
+  if (type.includes('ura pravljic')) audience = 'drop';
+  else if (tags.length) audience = tags.some((t) => ADULT_TAGS.some((a) => t.startsWith(a))) ? 'keep' : 'drop';
+  let category: Category | null = null;
+  if (type === 'delavnica' || type.startsWith('delavnica'))
+    category = COOKING.test(fold(`${title} ${description}`)) ? 'culinary' : 'creative';
+  else if (READING_TYPES.some((t) => type === t || type.startsWith(t))) category = 'reading';
+  return { audience, category };
 }
 
 // ---------- normalize ----------
@@ -237,20 +282,32 @@ export function excludedAudience(...texts: (string | undefined)[]) {
 export const eventId = (source: string, url: string, start: string) =>
   createHash('sha256').update(`${source}|${url}|${start}`).digest('hex').slice(0, 16);
 
-export type Rejection = 'window' | 'category' | 'audience' | 'price' | 'invalid';
+/** Why an event was dropped (counted per source in meta.json). */
+export type Rejection = 'window' | 'category' | 'audience' | 'price' | 'parse' | 'duplicate';
+/** Price rules (A6): ≤ 15 € for creative, culinary and reading; any price for concerts. */
+export const priceCapped = (category: Category) => category !== 'concerts';
+
 export function normalize(
   raw: RawEvent,
   source: { id: string; name: string; homepage: string },
   window: { from: string; to: string },
 ): NormalizedEvent | Rejection {
   const title = clean(raw.title);
-  if (!title || !/^\d{4}-\d{2}-\d{2}$/.test(raw.date) || !/^https?:\/\//.test(raw.url)) return 'invalid';
+  if (!title || !/^\d{4}-\d{2}-\d{2}$/.test(raw.date) || !/^https?:\/\//.test(raw.url)) return 'parse';
   if (raw.date < window.from || raw.date > window.to) return 'window';
-  if (excludedAudience(title, raw.label, raw.audience, raw.description)) return 'audience';
-  const category = classify(title, raw.description ?? '', raw.label ?? '');
+  const tags = fromTags(raw.typeTag, raw.audienceTags, title, raw.description);
+  if (tags.audience === 'drop') return 'audience';
+  if (tags.audience === 'unknown' && excludedAudience(title, raw.label, raw.audience, raw.description)) return 'audience';
+  const category =
+    raw.category ??
+    tags.category ??
+    classify(title, raw.description ?? '', raw.label ?? '') ??
+    (isConcert(title, raw.label) ? 'concerts' : null);
   if (!category) return 'category';
   const price = parsePrice(raw.priceText ?? '');
-  if (!affordable(price)) return 'price';
+  // Keep a source's own free wording, e.g. "Free (library)" for MKLJ.
+  if (price.isFree && /^Free \(/.test(raw.priceText ?? '')) price.priceText = raw.priceText!;
+  if (priceCapped(category) && !affordable(price)) return 'price';
   const start = ljubljanaToISO(raw.date, raw.time);
   const end = raw.time && raw.endTime && raw.endTime > raw.time ? ljubljanaToISO(raw.date, raw.endTime) : null;
   return {
@@ -268,16 +325,22 @@ export function normalize(
     sourceUrl: source.homepage,
     url: raw.url,
     registrationUrl: raw.registrationUrl ?? null,
+    specialId: null,
+    ...(raw.special ? { specialName: clean(raw.special) } : null),
   };
 }
 
-/** Same title + local date + venue across sources: keep the first (adapters run in priority order). */
-export function dedupe(events: NormalizedEvent[]) {
+/**
+ * Same title + local date + venue across sources: keep the first (adapters run in priority order).
+ * `duplicates` counts the dropped copies per source name for the coverage report.
+ */
+export function dedupe(events: NormalizedEvent[], duplicates = new Map<string, number>()) {
   const seen = new Map<string, NormalizedEvent>();
   for (const event of events) {
     const date = new Intl.DateTimeFormat('en-CA', { timeZone: TIME_ZONE }).format(new Date(event.start));
     const key = `${fold(event.title).replace(/[^a-z0-9]/g, '')}|${date}|${fold(event.venue).replace(/[^a-z0-9]/g, '')}`;
     const kept = seen.get(key);
+    if (kept) duplicates.set(event.source, (duplicates.get(event.source) ?? 0) + 1);
     if (!kept) seen.set(key, event);
     else if (kept.price === null && event.price !== null) seen.set(key, { ...kept, price: event.price, isFree: event.isFree, priceText: event.priceText });
   }

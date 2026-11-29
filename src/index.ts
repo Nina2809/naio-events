@@ -1,86 +1,193 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { http, USER_AGENT } from './http.ts';
+import { counting, http, USER_AGENT } from './http.ts';
 import { addDays, dedupe, ljubljanaToday, normalize, WINDOW_DAYS, type Rejection } from './rules.ts';
+import { buildSpecials, validateCurated } from './specials.ts';
 import { adapters } from './sources.ts';
-import type { Category, NormalizedEvent } from './types.ts';
+import { CATEGORIES, type AdapterResult, type NormalizedEvent, type RawSpecial } from './types.ts';
 
-const DATA = join(dirname(fileURLToPath(import.meta.url)), '..', 'data');
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const DATA = join(ROOT, 'data');
 const verbose = process.argv.includes('--verbose');
-const only = process.argv.find((a) => a.startsWith('--only='))?.slice(7).split(',');
+const list = (flag: string) => process.argv.find((a) => a.startsWith(`--${flag}=`))?.slice(flag.length + 3).split(',');
+const only = list('only');
+const skip = list('skip') ?? [];
+/** Publish only if at least this share of the previous event count is found (README → "Keep the last good data"). */
+const MIN_SHARE = 0.5;
+export const SCHEMA_VERSION = 2;
 
 type SourceReport = {
   id: string;
   name: string;
   url: string;
   ok: boolean;
+  required: boolean;
+  pagesFetched: number;
   found: number;
   kept: number;
-  rejected: Partial<Record<Rejection, number>>;
+  published: number;
+  dropped: Partial<Record<Rejection, number>>;
+  specials: number;
   error?: string;
   ms: number;
 };
+
+async function readJson<T>(file: string): Promise<T | null> {
+  try {
+    return JSON.parse(await readFile(file, 'utf8')) as T;
+  } catch {
+    return null;
+  }
+}
 
 async function main() {
   const today = ljubljanaToday();
   const window = { from: today, to: addDays(today, WINDOW_DAYS) };
   console.log(`naio-events · ${window.from} → ${window.to} · ${USER_AGENT}`);
-  const all: NormalizedEvent[] = [];
-  const reports: SourceReport[] = [];
-  for (const adapter of adapters.filter((a) => !only || only.includes(a.id))) {
-    const started = Date.now();
-    const report: SourceReport = { id: adapter.id, name: adapter.name, url: adapter.homepage, ok: true, found: 0, kept: 0, rejected: {}, ms: 0 };
-    try {
-      const raw = await adapter.fetch(http, window);
-      report.found = raw.length;
-      for (const event of raw) {
-        const result = normalize(event, adapter, window);
-        if (typeof result === 'string') report.rejected[result] = (report.rejected[result] ?? 0) + 1;
-        else {
-          if (verbose) console.log(`    + [${result.category}] ${result.start.slice(0, 16)} ${result.priceText} · ${result.title}`);
-          all.push(result);
-          report.kept += 1;
-        }
+  const selected = adapters.filter((a) => (!only || only.includes(a.id)) && !skip.includes(a.id));
+
+  // Sources run in parallel; politeness delays are per host, so each site still sees one request at a time.
+  const results = await Promise.all(
+    selected.map(async (adapter) => {
+      const started = Date.now();
+      const client = counting(http);
+      const report: SourceReport = {
+        id: adapter.id,
+        name: adapter.name,
+        url: adapter.homepage,
+        ok: true,
+        required: adapter.required ?? false,
+        pagesFetched: 0,
+        found: 0,
+        kept: 0,
+        published: 0,
+        dropped: {},
+        specials: 0,
+        ms: 0,
+      };
+      let result: AdapterResult = { events: [] };
+      try {
+        const raw = await adapter.fetch(client, window);
+        result = Array.isArray(raw) ? { events: raw } : raw;
+      } catch (error) {
+        // A failing source is logged and skipped; the others still publish.
+        report.ok = false;
+        report.error = (error as Error).message;
       }
-    } catch (error) {
-      // A failing source is logged and skipped; the others still publish.
-      report.ok = false;
-      report.error = (error as Error).message;
-    }
-    report.ms = Date.now() - started;
-    reports.push(report);
-    console.log(
-      `${report.ok ? '✓' : '✗'} ${adapter.id.padEnd(17)} found ${String(report.found).padStart(3)} · kept ${String(report.kept).padStart(3)}` +
-        (report.ok ? ` · rejected ${JSON.stringify(report.rejected)}` : ` · ${report.error}`),
-    );
-  }
-  const events = dedupe(all);
-  const byCategory = Object.fromEntries(
-    (['creative', 'culinary', 'reading'] as Category[]).map((c) => [c, events.filter((e) => e.category === c).length]),
+      report.pagesFetched = client.pages();
+      report.ms = Date.now() - started;
+      for (const [reason, n] of Object.entries(result.dropped ?? {})) if (n) report.dropped[reason as Rejection] = n;
+      console.log(`  ${report.ok ? '✓' : '✗'} ${adapter.id} done in ${Math.round(report.ms / 1000)} s`);
+      return { adapter, report, result };
+    }),
   );
-  const bySource = Object.fromEntries(reports.map((r) => [r.id, events.filter((e) => e.source === r.name).length]));
-  console.log(`\n${events.length} events after de-duplication`);
+
+  // Normalise in priority order, so de-duplication keeps the preferred source.
+  const all: NormalizedEvent[] = [];
+  const found: { source: string; special: RawSpecial }[] = [];
+  for (const { adapter, report, result } of results) {
+    report.found = result.events.length + Object.values(result.dropped ?? {}).reduce((a, n) => a + (n ?? 0), 0);
+    report.specials = result.specials?.length ?? 0;
+    for (const special of result.specials ?? []) found.push({ source: adapter.name, special });
+    for (const event of result.events) {
+      const outcome = normalize(event, adapter, window);
+      if (typeof outcome === 'string') report.dropped[outcome] = (report.dropped[outcome] ?? 0) + 1;
+      else {
+        if (verbose) console.log(`    + [${outcome.category}] ${outcome.start.slice(0, 16)} ${outcome.priceText} · ${outcome.title}`);
+        all.push(outcome);
+        report.kept += 1;
+      }
+    }
+  }
+  const duplicates = new Map<string, number>();
+  const events = dedupe(all, duplicates);
+  const curated = validateCurated(JSON.parse(await readFile(join(ROOT, 'specials.curated.json'), 'utf8')));
+  const { specials, skipped } = buildSpecials(curated, found, events, today);
+
+  const reports = results.map(({ report }) => {
+    const dup = duplicates.get(report.name);
+    if (dup) report.dropped.duplicate = dup;
+    report.published = events.filter((e) => e.source === report.name).length;
+    return report;
+  });
+  for (const r of reports)
+    console.log(
+      `${r.ok ? '✓' : '✗'} ${r.id.padEnd(18)} pages ${String(r.pagesFetched).padStart(3)} · found ${String(r.found).padStart(3)} · kept ${String(r.kept).padStart(3)} · published ${String(r.published).padStart(3)}` +
+        (r.specials ? ` · specials ${r.specials}` : '') +
+        (r.ok ? ` · dropped ${JSON.stringify(r.dropped)}` : ` · ${r.error}`),
+    );
+  const byCategory = Object.fromEntries(CATEGORIES.map((c) => [c, events.filter((e) => e.category === c).length]));
+  console.log(`\n${events.length} events after de-duplication · ${specials.length} specials (${skipped.undated} undated, ${skipped.past} outside the window)`);
   console.log('per category:', byCategory);
-  console.log('per source:', bySource);
+  if (verbose) for (const s of specials) console.log(`    ★ ${s.start} → ${s.end} [${s.kind}] ${s.title} · ${s.linkedEventIds.length} events · ${s.source}`);
 
   if (only) return console.log('(--only run: data/ not written)');
-  if (reports.every((r) => !r.ok)) throw new Error('Every source failed; keeping the previous data.');
-  const body = JSON.stringify({ version: 1, timeZone: 'Europe/Ljubljana', events }, null, 2) + '\n';
-  const target = join(DATA, 'events.json');
-  const previous = await readFile(target, 'utf8').catch(() => '');
-  if (previous === body) return console.log('events.json unchanged; nothing written.');
+
+  // ---- keep the last good data ----
+  const previousEvents = await readJson<{ events: unknown[] }>(join(DATA, 'events.json'));
+  const previousMeta = await readJson<{ fetchedAt?: string; total?: number }>(join(DATA, 'meta.json'));
+  const previousTotal = previousEvents?.events.length ?? 0;
+  const problems: string[] = [];
+  for (const r of reports) if (!r.ok) problems.push(`${r.id}: ${r.error}`);
+  const requiredDown = reports.filter((r) => r.required && !r.ok).map((r) => r.id);
+  let status: 'ok' | 'partial' | 'failed' = problems.length ? 'partial' : 'ok';
+  let publish = true;
+  if (reports.every((r) => !r.ok)) {
+    status = 'failed';
+    publish = false;
+    problems.push('Every source failed; the previous events are kept.');
+  } else if (requiredDown.length) {
+    status = 'partial';
+    publish = false;
+    problems.push(`Required source failed (${requiredDown.join(', ')}); the previous events are kept.`);
+  } else if (previousTotal > 0 && events.length < previousTotal * MIN_SHARE) {
+    status = 'partial';
+    publish = false;
+    problems.push(`Only ${events.length} events found (previous run: ${previousTotal}); the previous events are kept.`);
+  }
+
   await mkdir(DATA, { recursive: true });
-  await writeFile(target, body);
+  const now = new Date().toISOString();
+  let fetchedAt = previousMeta?.fetchedAt ?? now;
+  let changed = false;
+  if (publish) {
+    const eventsBody = JSON.stringify({ version: 2, timeZone: 'Europe/Ljubljana', events }, null, 2) + '\n';
+    const specialsBody = JSON.stringify({ version: 1, timeZone: 'Europe/Ljubljana', specials }, null, 2) + '\n';
+    for (const [file, body] of [
+      ['events.json', eventsBody],
+      ['specials.json', specialsBody],
+    ] as const) {
+      const target = join(DATA, file);
+      if ((await readFile(target, 'utf8').catch(() => '')) !== body) {
+        await writeFile(target, body);
+        changed = true;
+      }
+    }
+    // fetchedAt = when the published data last changed; the app downloads events only when it moves.
+    if (changed) fetchedAt = now;
+  }
   const meta = {
-    fetchedAt: new Date().toISOString(),
+    schemaVersion: SCHEMA_VERSION,
+    status,
+    fetchedAt,
+    checkedAt: now,
     window,
-    total: events.length,
+    total: publish ? events.length : previousTotal,
+    found: events.length,
     byCategory,
-    sources: reports.map((r) => ({ ...r, published: bySource[r.id] ?? 0 })),
+    specials: { total: specials.length, runningNow: specials.filter((s) => s.start <= today && s.end >= today).length, ...skipped },
+    problems,
+    sources: reports,
   };
   await writeFile(join(DATA, 'meta.json'), JSON.stringify(meta, null, 2) + '\n');
-  console.log(`wrote data/events.json and data/meta.json`);
+  console.log(
+    publish
+      ? changed
+        ? 'wrote data/events.json, data/specials.json and data/meta.json'
+        : 'events and specials unchanged; updated data/meta.json (checkedAt)'
+      : `kept the previous events (${status}); updated data/meta.json`,
+  );
 }
 
 main().catch((error) => {

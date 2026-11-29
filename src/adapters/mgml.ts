@@ -7,6 +7,7 @@ const BASE = 'https://mgml.si';
 export const mgml: Adapter = {
   id: 'mgml',
   name: 'MGML – Muzej in galerije mesta Ljubljane',
+  required: true,
   homepage: `${BASE}/sl/dogodki/`,
   async fetch(http, window) {
     const $ = await html(http, `${BASE}/sl/dogodki/`);

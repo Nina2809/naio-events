@@ -1,5 +1,5 @@
 import type { Adapter, RawEvent } from '../types.ts';
-import { classify, clean, excludedAudience, ljubljanaToday, parseDate, parseTime } from '../rules.ts';
+import { classify, clean, excludedAudience, fold, isConcert, ljubljanaToday, parseDate, parseTime } from '../rules.ts';
 import { absolute, eachSafe, html, mainText, meta } from './util.ts';
 
 const BASE = 'https://www.ljubljana.si';
@@ -19,9 +19,12 @@ export const ljubljanaSi: Adapter = {
       const date = parseDate(when, today);
       const title = clean(link.text());
       if (!link.length || !date || date < window.from || date > window.to) return;
-      const place = clean(item.find('.item-content').text().replace(title, '').replace(when, '').replace(/Več informacij|Prireditev ima več ponovitev\.?/g, ''));
-      if (excludedAudience(title, place) || !classify(title, place)) return;
-      candidates.push({ title, date, time: parseTime(when), venue: place, url: absolute(link.attr('href'), BASE) });
+      const tags = item.find('.list-tags-item').map((_, t) => clean($(t).text())).get();
+      const place = clean(item.find('.item-iteration-list').text()) || clean(item.find('.item-content').text().replace(title, '').replace(when, '').replace(/Več informacij|Prireditev ima več ponovitev\.?/g, '').replace(tags.join(' '), ''));
+      if (excludedAudience(title, place) || (!classify(title, place) && !isConcert(title))) return;
+      // The city tags its festive programme "December v Ljubljani"; those events link to that Special.
+      const december = tags.some((t) => fold(t) === 'december v ljubljani');
+      candidates.push({ title, date, time: parseTime(when), venue: place, url: absolute(link.attr('href'), BASE), ...(december ? { special: 'December v Ljubljani' } : null) });
     });
     return eachSafe(candidates, async (event) => {
       const page = await html(http, event.url);
