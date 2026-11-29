@@ -59,6 +59,11 @@ Total: 91 events (23 Creative, 12 Culinary, 56 Reading & Talks). A count of 0 me
 successfully but had nothing matching this window (e.g. Kersnikova currently lists exhibitions; the castle's December
 events are for children).
 
+**From GitHub Actions** (first run, 2026-11-29): Kinodvor answers GitHub's servers with HTTP 403, and Mladi zmaji
+returns its day pages without events, so both publish 0 there. Both still work from a home connection. These sites
+choose to turn away data-centre traffic, and the scraper respects that rather than working around it. Their events
+reach the feed only from a local run (`npm run scrape`, then commit and push `data/`).
+
 ### Dropped or not included
 
 | Source | Why |
