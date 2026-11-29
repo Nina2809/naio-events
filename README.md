@@ -176,7 +176,8 @@ events, so both publish 0 there. These sites choose to turn away data-centre tra
 // data/meta.json
 {
   "schemaVersion": 2,
-  "status": "ok",                    // ok | partial | failed
+  "status": "ok",                    // ok = published; partial/failed = previous events kept
+  // "problems" lists failing sources even when status is ok (e.g. Kinodvor's 403 on GitHub).
   "fetchedAt": "…",                  // when events/specials last changed
   "checkedAt": "…",                  // this run
   "window": { "from": "2026-11-29", "to": "2027-01-13" },

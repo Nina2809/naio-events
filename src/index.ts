@@ -131,7 +131,9 @@ async function main() {
   const problems: string[] = [];
   for (const r of reports) if (!r.ok) problems.push(`${r.id}: ${r.error}`);
   const requiredDown = reports.filter((r) => r.required && !r.ok).map((r) => r.id);
-  let status: 'ok' | 'partial' | 'failed' = problems.length ? 'partial' : 'ok';
+  // "ok" = this run's data is published (single source errors are listed in problems);
+  // "partial"/"failed" = the previous events were kept.
+  let status: 'ok' | 'partial' | 'failed' = 'ok';
   let publish = true;
   if (reports.every((r) => !r.ok)) {
     status = 'failed';
