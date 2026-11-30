@@ -1,38 +1,142 @@
 # naio-events
 
-A scraper for **events in Ljubljana** for people around 25–30. It feeds the Ljubljana tab of the NAIO planner app,
+A scraper for **events in Ljubljana for an adult aged 25–30**. It feeds the Ljubljana tab of the NAIO planner app,
 which downloads the files in `data/` from this repository.
 
-- **Creative**, **Culinary** and **Reading & talks**: free or up to 15 €. Unknown prices are kept.
-- **Concerts**: any price, always shown (presale/door, or "Price unknown").
+- **Creative**, **Culinary**, **Talks & learning** (key `reading`) and **Book clubs** (key `bookclubs`): free or up to
+  15 €. Unknown prices are kept.
+- **Concerts**: non-classical only (pop, rock, indie, electronic, hip-hop, jazz/world, singer-songwriter, tribute acts),
+  any price, always shown. Free December concerts on the squares are included.
 - **Specials**: festivals, weeks, months and seasons (December v Ljubljani, CoFestival, Animateka …), any price.
+- **Not included:** anything for children, families, pupils, teens (12–16) or seniors only; story hours; music-school
+  concerts; children's and school choirs; classical music. The rules are in [`rules.json`](#rules-rulesjson).
 
 Files:
 
-- `data/events.json`: the published events (today + 45 days), sorted by start time.
-- `data/specials.json`: specials running now or starting within 60 days, with the IDs of their events.
-- `data/meta.json`: when the data last changed (`fetchedAt`), when it was last checked (`checkedAt`), the run status,
-  and the per-source coverage report.
-- `specials.curated.json`: the hand-edited list of recurring programmes (see [Editing specials](#editing-specials)).
+| File | Written by | What |
+| --- | --- | --- |
+| `data/events.json` | Scrape (6-hourly) | Published events, today + 62 days, sorted by start. |
+| `data/specials.json` | Scrape | Specials running now or starting within 60 days, with the IDs of their events. |
+| `data/rules.json` | Scrape | A copy of `rules.json`; the app applies its blocked rules again before display. |
+| `data/meta.json` | Scrape | `fetchedAt`, `checkedAt`, `status`, `rulesVersion`, per-source counts, excluded-by-rule counts, the quality gate, MKLJ coverage, notices. |
+| `data/bookclubs.json` | Book clubs (hourly) | Upcoming book-club meetings (today + 120 days) with book, author, library, time. |
+| `rules.json` | You | Who the feed is for: audiences, types, blocked keywords and series, allowed venues, minimums, December pages. |
+| `specials.curated.json` | You | Recurring programmes (see [Editing specials](#editing-specials)). |
 
 ## How updates work
 
-- **Schedule:** GitHub Actions runs `.github/workflows/scrape.yml` **every 6 hours** (00:00, 06:00, 12:00 and 18:00 UTC).
-  It installs, runs the tests, scrapes, and commits `data/` with the message `data: update <ISO time>`.
-- **Manual run:** on GitHub, open **Actions → Scrape → Run workflow** (branch `main`). From a terminal:
-  `gh workflow run scrape.yml && gh run watch`. A run takes about 15–20 minutes, mostly because MKLJ asks for 20 s
-  between requests.
-- **`meta.json` changes on every run** (`checkedAt`), so the app can show when the data was last checked.
-  `events.json` and `specials.json` are rewritten only when their content changes, and `fetchedAt` moves only then.
-  The app compares `fetchedAt` with its saved copy and downloads the events only when it is newer.
-- **The last good data is kept.** If every source fails, if a required source (Center Rog, MGML, Cankarjev dom) fails
-  completely, or if a run finds fewer than half as many events as the previous one, the previous `events.json` and
-  `specials.json` stay. `meta.json` then says `"status": "partial"` (or `"failed"`) and lists the problems.
-  The app keeps showing the old events, never an empty list.
-- **raw.githubusercontent.com caches files for up to ~5 minutes**, so a refresh right after a run may still see the
-  previous copy.
-- **Local run:** `npm run scrape`, then commit and push `data/`. Kinodvor and Mladi zmaji only answer home
-  connections (see below), so a local run is the only way their events reach the feed.
+- **Scrape, every 6 hours** (`.github/workflows/scrape.yml`, 00:00/06:00/12:00/18:00 UTC, about 10–15 minutes):
+  unit tests → scrape → **quality gate** (`npm run test:relevance`) → commit `data/` (`data: update <ISO time>`).
+- **Book clubs, every hour** (`.github/workflows/bookclubs.yml`, at :25, 3–6 minutes): scans only MKLJ book clubs,
+  commits `data/bookclubs.json` when it changed, then sends a push notification for every new meeting
+  (see [Book-club notifications](#book-club-notifications-ntfy)).
+- **Manual run:** on GitHub, **Actions → Scrape → Run workflow** (or **Book clubs → Run workflow**), branch `main`.
+  From a terminal: `gh workflow run scrape.yml && gh run watch`.
+- **The two workflows never write the same file.** Scrape writes `events.json`, `specials.json`, `rules.json` and
+  `meta.json`; Book clubs writes only `bookclubs.json`. Each has its own concurrency group, so one never cancels the
+  other, and each rebases before pushing.
+- **Rebuilt from scratch.** Every run generates `events.json`, `specials.json` and `bookclubs.json` anew; nothing is
+  merged with earlier output, except `firstSeenAt` of book-club meetings and the "keep the last good data" rule below.
+  The app replaces its saved copy with the downloaded files, so removed events also disappear from the phone.
+- **`meta.json` changes on every run** (`checkedAt`). `fetchedAt` moves only when events, specials or rules change,
+  and the app downloads the events only then. When `rulesVersion` changes, the app downloads `rules.json` and
+  re-filters its saved events at once.
+- **raw.githubusercontent.com caches files for up to ~5 minutes**, so a refresh right after a run may see the old copy.
+
+### Keep the last good data
+
+`events.json` and `specials.json` are **not** replaced, and `meta.json` says why (`status: "partial"` or `"failed"`,
+`problems`), when:
+
+- every source fails, or a required source (Center Rog, MGML, Cankarjev dom) fails completely;
+- a run finds fewer than half as many events as the previous one;
+- the **quality gate** fails: an event or special in the output matches a blocked keyword, series, type or audience,
+  or a source is below its minimum (`rules.json → minimums`, e.g. MKLJ ≥ 20 events in the next 30 days).
+
+The generated output of every run is in `.cache/candidate/` (not committed). If `npm run test:relevance` fails in
+GitHub Actions, the workflow restores `data/`, records the failure in `meta.json`, commits only `meta.json`, and the run
+is marked failed. The app keeps showing the previous events, never an empty list.
+
+## Rules (`rules.json`)
+
+One file, read by the scraper on every run, by the tests, and (as `data/rules.json`) by the app. **Bump `version` on
+every change** (e.g. `2026-12-02.1`): the app re-filters its saved events when it changes. Keywords are matched
+case- and diacritics-insensitively at the start of a word (`filharmoni` matches *Filharmonija*, *filharmonije*).
+
+| Key | What it does |
+| --- | --- |
+| `horizonDays` | `events` 62, `bookClubs` 120 (or until `bookClubsStopAfterEmptyDays` = 21 days in a row without any MKLJ event), `specialsAhead` 60. |
+| `audience` | MKLJ audiences: `keep` (Odrasli, plain Mladi), `keepWhenOnly` (Tujci), `block` (children, families, pupils, Mladi (12-16), seniors). |
+| `blockedTypes` | MKLJ types that are never shown: Ura pravljic, Igralna ura s knjigo, Voden obisk knjižnice. |
+| `typeCategories` | MKLJ type → category. `workshop` (Delavnica) becomes Culinary or Creative by `workshopKeywords`, else Talks & learning. |
+| `blockedKeywords` | Groups with `appliesTo: "concerts"`: `classical` (orkester, simfoni, filharmoni, komorn, kvartet, recital, opera, violin …) and `school` (glasbena šola, music school, pevski zbor, otroški zbor …). |
+| `childrenKeywords` | For sources without audience tags: *za otroke, družinska, pravljic, za starejše …* (unless adults are named too). |
+| `blockedSeries` | Removed in every category and as specials: Festival Ljubljana Christmas Concerts (music schools), Mladi virtuozi / Young Virtuosi, Cellofest, Slovenska filharmonija series (Kromatika, FKK), (Ne)Klasično. A `source`/`sourceName` limits an entry to one source. |
+| `allowedVenues` | Venues that are almost always relevant (Kino Šiška, Cvetličarna, Stožice, Orto bar, Channel Zero, Gala hala, Menza pri koritu, K4, Tobačna 001, Pritličje, the December squares). There only the title and the source's label are checked against blocked keywords, not the description. |
+| `minimums` | Quality gate: published events per source within `days`. |
+| `decemberSquares` | Visit Ljubljana's square pages for the December concerts. |
+
+Other rules (in code):
+
+- **Price:** explicit amounts win; the lowest amount is the price. With no amount, *brezplačno, vstop prost, free entry …*
+  mean free. Creative, Culinary, Talks & learning and Book clubs over 15 € are dropped; Concerts and Specials keep any
+  price. Unknown prices are kept (`price: null`).
+- **MKLJ:** kept or dropped **only** by its own type and audience tags. An adult library event is never dropped for a
+  missing keyword. MKLJ events are free (`priceText: "Free (library)"`) unless the detail page names a fee.
+- **Other sources:** keyword categories (title ×3, the source's label ×2, description ×1, at least 2 points). Concerts
+  come from concert venues or a title/label saying *koncert / concert / glasba / music*. Opera, ballet and theatre are
+  not concerts.
+- **De-duplication:** same title + local date + venue; the higher-priority source (order in `src/sources.ts`) wins.
+- **Politeness:** every request checks the site's `robots.txt` (the `naio-events` group, otherwise `*`), at least 1.5 s
+  between requests to one host (more if `Crawl-delay` asks), never two requests to one host at once, 25 s timeout. The
+  scraper identifies itself as `naio-events/1.0 (personal, non-commercial event digest; +https://github.com/<owner>/naio-events)`.
+
+## Book-club notifications (ntfy)
+
+The app alone cannot notify reliably (no server; iOS background refresh is unpredictable), so the hourly
+**Book clubs** workflow pushes a notification through [ntfy](https://ntfy.sh) — free, no account, no server —
+whenever a new meeting appears, e.g.
+
+> **New book club: Nekadilci brez otrok**
+> Domačica · Knjižnica Šiška · Thu 17 Dec 18:00
+
+Tapping it opens the event page. The app also shows a NEW tag and a local notification on its next refresh.
+
+### Set it up (once, about 5 minutes)
+
+1. **Pick a topic name.** Anyone who knows the name can read and send messages on that topic, so make it long and
+   random, e.g. run `openssl rand -hex 16` in a terminal and use `naio-bookclubs-<that output>`.
+2. **Store it as a GitHub secret.** On GitHub: this repository → **Settings → Secrets and variables → Actions → New
+   repository secret**. Name: `NTFY_TOPIC`, value: the topic name. (From a terminal: `gh secret set NTFY_TOPIC`, then
+   paste the name.) Never commit the name to the repository.
+3. **Install ntfy on the iPhone:** App Store → search **ntfy** (by Philipp Heckel, free) → install → open it and allow
+   notifications.
+4. **Subscribe:** in the ntfy app tap **+**, enter the topic name exactly, leave the server as `https://ntfy.sh`, and tap
+   **Subscribe**.
+5. **Test it:** on GitHub, **Actions → Book clubs → Run workflow**, tick **Only send a test notification**, and run.
+   Within a few seconds the phone shows "NAIO test notification". (From a terminal:
+   `gh workflow run bookclubs.yml -f test_notification=true`.)
+
+Notes:
+
+- The first run with an empty `data/bookclubs.json` records every meeting without notifying. After that each new meeting
+  sends one notification. More than 10 new meetings at once (e.g. after a parser change) send one summary instead.
+- Notifications go out only after `data/bookclubs.json` is pushed, so a failed run never announces a meeting twice.
+- Without the `NTFY_TOPIC` secret the job still updates `data/bookclubs.json`; it just skips the notifications.
+- To stop notifications, unsubscribe in the ntfy app, or delete the secret.
+
+## December squares
+
+`src/adapters/december-squares.ts` reads Visit Ljubljana's page per square (`rules.json → decemberSquares.pages`, English,
+plus each page's Slovenian alternate). Lines like "5 December – Natalija Verboten" or
+"26 Dec – Žan Serčič, Jelena Rozga; 27 Dec – …" become **one free concert per date per square**, at the time in the
+page header (e.g. 19:30), linked to the special *December v Ljubljani*. The app lists them in that special grouped by
+square. Children's and school items on these pages are dropped.
+
+**Season check:** the year comes from the page header ("5 Dec – 30 Dec 2025"). If a page still shows **last year's**
+programme, nothing is imported, `meta.json → notices` says `december-squares: waiting for current programme`, and every
+run tries again. Outside November–January the adapter does nothing. When Visit Ljubljana adds a page (e.g. Mestni trg),
+add its URL to `rules.json`.
 
 ## Run it locally
 
@@ -40,85 +144,40 @@ Requires Node.js 24 or newer (TypeScript runs natively, no build step).
 
 ```sh
 npm install
-npm test             # price, category, audience, specials, MKLJ fixture and robots.txt rules
-npm run scrape       # writes data/*.json (~15–20 min with MKLJ, ~2 min without)
-node src/index.ts --skip=mklj                         # everything except MKLJ (writes data/)
-node src/index.ts --only=cvetlicarna,stozice --verbose  # try a few sources; prints events and specials; writes nothing
+npm test                  # unit tests: MKLJ, relevance, December squares, book clubs, prices, specials
+npm run test:relevance    # relevance fixtures + live check of the last generated output (.cache/candidate or data/)
+npm run scrape            # writes data/*.json (~10–15 min)
+npm run bookclubs         # book clubs only: writes data/bookclubs.json and .cache/new-bookclubs.json
+NTFY_TOPIC=… npm run bookclubs:test-notify   # one test push
+node src/index.ts --only=cvetlicarna,stozice --verbose   # try a few sources; prints events; writes nothing to data/
 ```
-
-## Rules
-
-- **Window:** events from today through 45 days ahead (Europe/Ljubljana). Specials that run now or start within 60 days.
-  Multi-week runs (exhibitions, courses) are not events. A source's multi-day festival or programme becomes a Special.
-- **Price:** explicit amounts win; the lowest amount is the price (e.g. a presale or student ticket). With no amount,
-  words like *brezplačno, vstop prost, prost vstop, brez vstopnine, free entry* mean free. Creative, Culinary and
-  Reading & talks over 15 € are dropped. Concerts and Specials keep any price. Unknown prices are kept (`price: null`).
-- **Categories:** when a source has structured tags (MKLJ), they decide (see below). Otherwise Slovenian/English
-  keyword stems are scored: title ×3, the source's label ×2, description ×1, and at least 2 points are needed.
-  Culinary wins ties, then Creative, then Reading & talks. Guided tours, lectures, panels, gallery openings and
-  screenings with a talk count as Reading & talks. **Concerts** come from concert venues (Cvetličarna, Stožice concerts,
-  Festival Ljubljana music, Kino Šiška "Glasba"), or from a title or label that says *koncert / concert / glasba / music*.
-  Opera, ballet and theatre are not concerts.
-- **Audience:** events clearly for children, families or seniors are dropped (*za otroke, družinska, pravljična ura,
-  za mlada ušesa, 65+, "od 8 do 15 let", "(3+)"* …) unless adults or young people are explicitly included too.
-- **Structured tags (MKLJ, UPDATES A3):** kept when the audience includes *Odrasli* or *Mladi*. Dropped when the audience is
-  only children/families/pupils/seniors, or the type is *Ura pravljic*. Types map as follows:
-  *Predavanje, Pogovor, Predstavitev knjige, Bralna skupina, Literarni večer, Bralni klub, Projekcija, Razstava* → Reading & talks.
-  *Delavnica* → Creative, or Culinary when the title or teaser mentions *kuh, peči, peka, recept, fermentac, degustac*.
-  MKLJ events are free (`priceText: "Free (library)"`).
-- **De-duplication:** same title + local date + venue; the higher-priority source (order in `src/sources.ts`) wins and
-  the drop is counted as `duplicate` for the other source.
-- **Politeness:** every request checks the site's `robots.txt` (the `naio-events` group, otherwise `*`). There is at
-  least 1.5 s between requests to the same host (more if `Crawl-delay` asks; MKLJ asks 20 s), and requests to one host
-  never overlap, even though sources run in parallel. Requests time out after 25 s. The scraper identifies itself as
-  `naio-events/1.0 (personal, non-commercial event digest; +https://github.com/<owner>/naio-events)`, and responses are
-  fetched once per run. A failing source is logged in `meta.json` and the others still publish.
 
 ## Sources
 
-Checked on 29 November 2026. "Published" is that day's local run (`--skip=mklj`): events left after all filters.
-
-| Source | How it is read | Published |
-| --- | --- | ---: |
-| [Mestna knjižnica Ljubljana](https://www.mklj.si/dogodki/) *(new, see note)* | One **day page** per day (`/dogodki/YYYY-MM-DD/`) for the whole window; type and audience tags decide. | runs on GitHub |
-| [Center Rog](https://center-rog.si/program/) | Workshop + event listings, then each detail page. Multi-day events and series ("Rogove praznične ustvarjalnice: …") become Specials. | 6 |
-| [MGLC](https://mglc.si/sl/dogodki/) | Listing (date/time in the URL), detail page for venue and price. | 1 |
-| [MGML](https://mgml.si/sl/dogodki/) | Listing with type and audience; detail page for price. | 33 |
-| [Moderna galerija](https://www.mg-lj.si/si/dogodki/) | Events and *napovednik* listings. | 2 |
-| [Kersnikova](https://kersnikova.org/) | WordPress REST API; single-day events only. | 0 |
-| [Slovenski etnografski muzej](https://www.etno-muzej.si/sl/dogodki/delavnice) | Workshop and event listings, detail page for price. | 1 |
-| [Ljubljanski grad](https://www.ljubljanskigrad.si/sl/dogodki/) | Events listing. | 0 |
-| [Cankarjev dom](https://www.cd-cc.si/koledar) | Calendar JSON API with price and free-entry flag; concerts → Concerts. | 41 |
-| [Kino Šiška](https://www.kinosiska.si/dogodek) | Listing + event page for prices. *Glasba* → Concerts (presale/walk-up price); runs like "27. 11. – 04. 12." → Specials. | 8 |
-| [Kinodvor](https://www.kinodvor.org/spored/) | Screenings with a talk, lecture or workshop. | 3 |
-| [Mladi zmaji](https://mladizmaji.si/program/) | One programme page per day; relevance from title and topic tags; audience text. | 23 |
-| [Mestna občina Ljubljana](https://www.ljubljana.si/sl/aktualno/dogodki) | City events listing; events tagged *December v Ljubljani* link to that Special. | 6 |
-| [Festival Ljubljana / Križanke](https://www.ljubljanafestival.si/en/events-calendar/) *(new)* | Calendar pages (music only) + event page for time; each event's series becomes a Special. | 20 |
-| [Cvetličarna](http://www.cvetlicarna.info/si/423/Koledar.aspx) *(new)* | Calendar with schema.org markup; the site lists no prices ("Price unknown"). | 10 |
-| [Arena Stožice / Šport Ljubljana](https://www.sport-ljubljana.si/en/events/) *(new)* | Events page; only cards marked `koncert` (sport matches, FNC etc. dropped). No prices listed. | 4 |
-| [Slovenska kinoteka](https://kinoteka.si/spored/) *(new)* | Highlighted cycles with date ranges → Specials; screenings only with a talk. | 8 |
-
-Total on 29 November 2026 (without MKLJ): 166 events (28 Creative, 11 Culinary, 57 Reading & talks, 70 Concerts) and
-8 specials.
-
-**MKLJ note.** mklj.si's `robots.txt` names Anthropic's crawler (`ClaudeBot`), so the AI assistant that wrote this
-adapter did not open the site. The parser follows the structure described in UPDATES.md: cards with a title, a
-date/time line, a branch, a type tag and audience tags. It is strict: a card without a type or an audience tag is counted
-as `parse` and not guessed. `test/fixtures/mklj-day.html` is a **synthetic** page of that shape. For a real check,
-save a day page from a browser over that file and run `npm test`, then look at `meta.json → sources → mklj` after the
-next run. The site's `*` rules allow this scraper, and its 20 s crawl delay is respected.
-
-**From GitHub Actions:** Kinodvor answers GitHub's servers with HTTP 403, and Mladi zmaji returns its day pages without
-events, so both publish 0 there. These sites choose to turn away data-centre traffic, and the scraper respects that.
-
-### Not included
-
-| Source | Why |
+| Source | How it is read |
 | --- | --- |
-| Visit Ljubljana (visitljubljana.com, incl. the weekly/two-week PDF exports and MOL's monthly *Napovednik* PDFs hosted there) | `robots.txt` blocks Anthropic's agents by name (`ClaudeBot`, `anthropic-ai`), so the assistant did not inspect it. Its `*` rules allow other bots, so an adapter can be written by hand. December concerts on the squares come from the curated *December v Ljubljani* special and MOL's tagged events instead. |
-| Napovednik (napovednik.com) | Listings load through `/api/`, which `robots.txt` disallows; the HTML holds only a handful of items. |
-| Kulturnik (dogodki.kulturnik.si) | Returned HTTP 502 on 29 November 2026; `/events/` is disallowed by robots.txt. Retry later. |
-| Pritličje, BIC Ljubljana, KGBL | No parsable public programme (see git history). |
+| [Mestna knjižnica Ljubljana](https://www.mklj.si/dogodki/) | One **day page** per day (`/dogodki/YYYY-MM-DD/`), today + 62 days, and book clubs to +120. Event pages are `/dogodek/<slug>/`. Type (*Vrsta*) and audience (*Ciljna skupina*) tags decide; a card without tags is completed from its detail page. |
+| [Center Rog](https://center-rog.si/program/) | Workshop + event listings, then each detail page; multi-day programmes become Specials. |
+| [MGLC](https://mglc.si/sl/dogodki/), [MGML](https://mgml.si/sl/dogodki/), [Moderna galerija](https://www.mg-lj.si/si/dogodki/), [Etnografski muzej](https://www.etno-muzej.si/sl/dogodki/delavnice), [Ljubljanski grad](https://www.ljubljanskigrad.si/sl/dogodki/), [Kersnikova](https://kersnikova.org/) | Listings + detail pages. |
+| [Cankarjev dom](https://www.cd-cc.si/koledar) | Calendar JSON API; concerts → Concerts (classical removed by the rules). |
+| [Kino Šiška](https://www.kinosiska.si/dogodek) | Listing + event page for prices; *Glasba* → Concerts. |
+| [Kinodvor](https://www.kinodvor.org/spored/), [Mladi zmaji](https://mladizmaji.si/program/) | Answer GitHub's servers with 403 / empty pages, so they publish only from a local run. |
+| [Mestna občina Ljubljana](https://www.ljubljana.si/sl/aktualno/dogodki) | City events; *December v Ljubljani* tags link to that special. |
+| [Festival Ljubljana](https://www.ljubljanafestival.si/en/events-calendar/) | Music calendar; its Christmas Concerts (music schools) and Young Virtuosi series are removed by the rules. |
+| [Cvetličarna](http://www.cvetlicarna.info/si/423/Koledar.aspx), [Arena Stožice](https://www.sport-ljubljana.si/en/events/) | Concert calendars (no prices listed: "Price unknown"); sport at Stožice is dropped. |
+| [Slovenska kinoteka](https://kinoteka.si/spored/) | Cycles → Specials; screenings only with a talk. |
+| [Visit Ljubljana](https://www.visitljubljana.com/) square pages | December concerts on the squares (above). |
+
+**About MKLJ and Visit Ljubljana.** Both sites' `robots.txt` name Anthropic's crawler (`ClaudeBot`), so the AI assistant
+that wrote these adapters did not open them. Their `*` rules allow this scraper, which fetches them from GitHub
+Actions. The fixtures in `test/fixtures/mklj/` and `test/fixtures/december/` are **synthetic**: they follow the structure
+described in the specs. To test against the real markup, save a page from a browser over a fixture and run `npm test`.
+After every run, `meta.json → coverage.mklj` compares, for 7 sample days, the event links on the day page with the cards
+read (`links` vs `cards`) and the adult events on the page with those in the feed (`onSite` vs `inFeed`).
+
+**Not included:** Napovednik (listings come from a robots-disallowed `/api/`), Kulturnik (`/events/` disallowed; HTTP 502
+on 29 Nov 2026), Knjigarna Konzorcij (no reachable programme page on 30 Nov 2026), Pritličje / BIC / KGBL (no parsable
+programme). Slovanska knjižnica is an MKLJ branch, so its book clubs come with MKLJ.
 
 ## Output format
 
@@ -130,70 +189,64 @@ events, so both publish 0 there. These sites choose to turn away data-centre tra
   "events": [
     {
       "id": "3f2a…",                 // sha256(source | url | start), first 16 hex chars
-      "title": "Delavnica keramike",
-      "description": "Short text, at most 280 characters",
-      "start": "2026-12-03T16:00:00.000Z",  // UTC; all-day events start at local midnight
-      "end": "2026-12-03T18:00:00.000Z",    // or null
+      "title": "Izgorelost: na polno do praznega (Matej Lukman)",
+      "description": "At most 280 characters",
+      "start": "2026-12-17T17:00:00.000Z",  // UTC; all-day events start at local midnight
+      "end": "2026-12-17T18:30:00.000Z",    // or null
       "allDay": false,
-      "venue": "Center Rog · Keramičarski lab",
-      "address": "Trubarjeva cesta 72, Ljubljana",
-      "price": 8,                    // lowest EUR price, 0 = free, null = unknown
-      "isFree": false,
-      "priceText": "8 €",
-      "category": "creative",        // creative | culinary | reading | concerts
-      "source": "Center Rog",
-      "sourceUrl": "https://center-rog.si/program/",
-      "url": "https://center-rog.si/program/…",
+      "venue": "MKLJ · Knjižnica Otona Župančiča",
+      "address": null,
+      "price": 0, "isFree": true, "priceText": "Free (library)",
+      "category": "reading",         // creative | culinary | reading (Talks & learning) | bookclubs | concerts
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/izgorelost-na-polno-do-praznega-matej-lukman/",
       "registrationUrl": null,
-      "specialId": null              // id of the special it belongs to, if any
+      "specialId": null,             // id of the special it belongs to, if any
+      "series": "Borza zdravja",     // the source's series or special name, for "Hide this series"
+      "tags": { "type": "Delavnica", "audience": ["Odrasli"] }  // MKLJ only
     }
   ]
 }
 
-// data/specials.json
+// data/bookclubs.json
 {
-  "version": 1,
-  "timeZone": "Europe/Ljubljana",
-  "specials": [
+  "version": 1, "generatedAt": "…", "rulesVersion": "2026-11-30.1", "timeZone": "Europe/Ljubljana",
+  "bookClubs": [
     {
-      "id": "december-v-ljubljani",
-      "title": "December v Ljubljani",
-      "kind": "month",               // week | month | festival | season
-      "start": "2026-11-27",         // Ljubljana days, inclusive
-      "end": "2026-12-31",
-      "organizer": "Mestna občina Ljubljana",
-      "venues": ["Kongresni trg", "…"],
-      "description": "…",
-      "url": "https://…",
-      "image": null,
-      "price": 0, "isFree": true, "priceText": "Free",
-      "linkedEventIds": ["…"],
-      "source": "specials.curated.json"
+      "id": "…", "title": "Domačica. Nekadilci brez otrok",
+      "groupName": "Domačica", "bookTitle": "Nekadilci brez otrok", "bookAuthor": "Nika Nikolič",
+      "bookConfidence": "title",     // title | description | unknown ("Book not announced yet")
+      "library": "Knjižnica Šiška", "room": "Čitalnica",
+      "date": "2026-12-17", "time": "18:00", "endTime": "19:30", "start": "2026-12-17T17:00:00.000Z",
+      "facilitator": "Maja Novak", "registration": "https://…", "url": "https://www.mklj.si/dogodek/…",
+      "source": "Mestna knjižnica Ljubljana", "firstSeenAt": "2026-11-30T10:25:00.000Z"
     }
   ]
 }
 
 // data/meta.json
 {
-  "schemaVersion": 2,
-  "status": "ok",                    // ok = published; partial/failed = previous events kept
-  // "problems" lists failing sources even when status is ok (e.g. Kinodvor's 403 on GitHub).
-  "fetchedAt": "…",                  // when events/specials last changed
-  "checkedAt": "…",                  // this run
-  "window": { "from": "2026-11-29", "to": "2027-01-13" },
-  "total": 166, "found": 166,
-  "byCategory": { "creative": 28, "culinary": 11, "reading": 57, "concerts": 70 },
-  "specials": { "total": 8, "runningNow": 4, "undated": 16, "past": 1 },
+  "schemaVersion": 3,
+  "rulesVersion": "2026-11-30.1", "rulesHash": "3ad45c32",
+  "status": "ok",                    // ok = published; partial/failed = previous events kept (see problems)
+  "fetchedAt": "…", "checkedAt": "…",
+  "window": { "from": "2026-11-30", "to": "2027-01-31" },
+  "total": 180, "found": 180,
+  "byCategory": { "creative": 0, "culinary": 0, "reading": 0, "bookclubs": 0, "concerts": 0 },
+  "excludedByRule": { "audience": 0, "type": 0, "series:festival-ljubljana-christmas-concerts": 18, "classical:sopran": 1 },
+  "rebuilt": true,
+  "gate": { "ok": true, "counts": { "mklj": 0 }, "failures": [] },
+  "specials": { "total": 8, "runningNow": 4, "undated": 16, "past": 1, "blocked": 2 },
   "problems": [],
-  "sources": [
-    { "id": "mgml", "name": "…", "url": "…", "ok": true, "required": true, "pagesFetched": 37, "found": 36,
-      "kept": 36, "published": 33, "dropped": { "duplicate": 3 }, "specials": 0, "ms": 56000 }
-  ]
+  "notices": ["december-squares: waiting for current programme"],
+  "coverage": { "mklj": { "match": true, "sample": [{ "date": "…", "links": 0, "cards": 0, "onSite": 0, "inFeed": 0 }] } },
+  "sources": [{ "id": "mklj", "found": 0, "kept": 0, "published": 0, "dropped": { "audience": 0, "type": 0 } }]
 }
 ```
 
-`dropped` reasons: `price`, `audience`, `category`, `duplicate`, `parse` (a card that could not be read), and `window`
-(outside the 45 days).
+`dropped` reasons per source: `price`, `audience`, `type`, `category`, `duplicate`, `parse` (a card that could not be
+read), `window`, and `rule:<rule>` (a blocked keyword or series from `rules.json`).
 
 ## Editing specials
 
@@ -213,25 +266,26 @@ commit; the next run publishes it. **Check the dates every year.**
   "url": "https://…",                  // must start with https://
   "priceText": "Brezplačno",           // optional; "Brezplačno"/"Free" → Free tag, "od 10 €" → 10 €
   "aliases": ["Junij v Ljubljani"],    // names that link events and auto-found specials to this entry
+  "groupBy": "venue",                  // optional: the app groups this special's events by venue
   "verified": "2027-05-02, organiser's site",
   "note": "Every June."
 }
 ```
 
-- An entry with `start`/`end` set to `null` is skipped, unless a source finds the programme itself (CoFestival from
-  Kino Šiška, Rogove praznične ustvarjalnice from Center Rog). It then takes the source's dates, or the first and last
-  day of its linked events, and keeps the curated title and text.
-- Events link to a special when their source names it (a Festival Ljubljana series, a MOL tag, a Center Rog title
-  prefix), or when the event title contains one of the aliases (e.g. "CoFestival 2026 I …"), within its dates.
+- An entry with `start`/`end` set to `null` is skipped, unless a source finds the programme itself. It then takes the
+  source's dates, or the first and last day of its linked events.
+- Events link to a special when their source names it, or when the event title contains one of the aliases.
+- A special whose name matches `rules.json → blockedSeries` is never published.
 - `npm test` validates the file, so a typo fails the run instead of publishing a broken special.
 
 ## Adding a source
 
 1. Create `src/adapters/<name>.ts` exporting an `Adapter` (`id`, `name`, `homepage`, `fetch(http, window)`). It returns raw
    events (title, local date/time, venue, price text, label, description, URL, optional `category`, `typeTag`,
-   `audienceTags`, `special`) or `{ events, specials, dropped }`. Use the provided `http` client so robots.txt and
-   delays are respected.
+   `audienceTags`, `special`, `series`) or `{ events, specials, dropped, diagnostics }`. Use the provided `http` client so
+   robots.txt and delays are respected.
 2. Add it to `src/sources.ts` and run `node src/index.ts --only=<id> --verbose`.
+3. Add a fixture test, and a minimum in `rules.json` if the source matters.
 
 ## License
 

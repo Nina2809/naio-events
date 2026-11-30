@@ -48,7 +48,7 @@
       "description": "Classical music: orchestras, chamber music, recitals, opera, philharmonic.",
       "appliesTo": "concerts",
       "words": [
-        "orkester", "orkestr", "simfoni", "filharmoni", "komorn", "kvartet", "kvintet", "recital",
+        "orkester", "orkestr", "orksv", "simfoni", "filharmoni", "komorn", "kvartet", "kvintet", "recital",
         "klavirski vecer", "klavir", "violin", "violoncel", "viola", "opera", "opern", "sopran", "bariton",
         "baroc", "mladi virtuozi", "young virtuosi", "klasicn", "classical", "symphony", "symphonic",
         "chamber", "philharmonic", "pihalni orkester", "godba", "godbe", "koncertni atelje",
