@@ -76,6 +76,7 @@
       "id": "festival-ljubljana-christmas-concerts",
       "description": "Festival Ljubljana Christmas Concerts (music schools, Križanke).",
       "source": "festival-ljubljana",
+      "sourceName": "Festival Ljubljana",
       "match": ["christmas concert", "bozicni koncert"]
     },
     {

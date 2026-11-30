@@ -12,7 +12,7 @@ export type Rules = {
   workshopKeywords: { culinary: string[]; creative: string[] };
   blockedKeywords: { id: string; description?: string; appliesTo: 'concerts' | 'all'; words: string[] }[];
   childrenKeywords: string[];
-  blockedSeries: { id: string; description?: string; source?: string; match: string[] }[];
+  blockedSeries: { id: string; description?: string; source?: string; sourceName?: string; match: string[] }[];
   allowedVenues: string[];
   minimums: { days: number; sources: Record<string, number> };
   decemberSquares: { special: string; pages: { square: string | null; url: string }[] };
@@ -121,6 +121,8 @@ export type Candidate = {
   /** The festival / series the source names. */
   series?: string;
   sourceId?: string;
+  /** The source's display name (the app only knows this one). */
+  sourceName?: string;
   category: Category;
 };
 
@@ -136,7 +138,8 @@ export const allowedVenue = (venue: string | undefined, r: Rules = rules) =>
 export function blockedBy(event: Candidate, r: Rules = rules): string | null {
   const head = fold([event.title, event.label, event.series].filter(Boolean).join(' · '));
   for (const series of r.blockedSeries) {
-    if (series.source && event.sourceId && series.source !== event.sourceId) continue;
+    // A source-scoped series ("Christmas Concerts" of Festival Ljubljana) needs that source.
+    if (series.source && !(event.sourceId === series.source || (series.sourceName && event.sourceName === series.sourceName))) continue;
     if (series.match.some((w) => startsWord(head, w))) return `series:${series.id}`;
   }
   const full = allowedVenue(event.venue, r)
@@ -151,8 +154,11 @@ export function blockedBy(event: Candidate, r: Rules = rules): string | null {
 }
 
 /** The same check for a special (festival, cycle): its title against the blocked series. */
-export function specialBlockedBy(title: string, r: Rules = rules): string | null {
+export function specialBlockedBy(title: string, organizer = '', r: Rules = rules): string | null {
   const head = fold(title);
-  for (const series of r.blockedSeries) if (series.match.some((w) => startsWord(head, w))) return `series:${series.id}`;
+  for (const series of r.blockedSeries) {
+    if (series.sourceName && fold(organizer) !== fold(series.sourceName)) continue;
+    if (series.match.some((w) => startsWord(head, w))) return `series:${series.id}`;
+  }
   return null;
 }

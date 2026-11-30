@@ -1,9 +1,10 @@
 import { createHash } from 'node:crypto';
 import { addDays, clean, fold, parsePrice, shorten, TIME_ZONE } from './rules.ts';
+import { rules, specialBlockedBy } from './relevance.ts';
 import type { NormalizedEvent, RawSpecial, Special, SpecialKind } from './types.ts';
 
 /** How far ahead "Coming up" looks (UPDATES A4). */
-export const SPECIALS_AHEAD_DAYS = 60;
+export const SPECIALS_AHEAD_DAYS = rules.horizonDays.specialsAhead;
 
 /** One entry of specials.curated.json (hand-edited; see README → "Editing specials"). */
 export type CuratedSpecial = {
@@ -70,9 +71,9 @@ export function buildSpecials(
   found: { source: string; special: RawSpecial }[],
   events: NormalizedEvent[],
   today: string,
-): { specials: Special[]; skipped: { undated: number; past: number } } {
+): { specials: Special[]; skipped: { undated: number; past: number; blocked: number } } {
   const drafts: Draft[] = [];
-  const skipped = { undated: 0, past: 0 };
+  const skipped = { undated: 0, past: 0, blocked: 0 };
   // Specials merge only on the same name ("23. Animateka" = "Animateka"); events may also link by mention.
   const match = (title: string) => drafts.find((d) => d.aliases.some((a) => specialKey(a) === specialKey(title)));
 
@@ -94,6 +95,11 @@ export function buildSpecials(
     });
   }
   for (const { source, special } of found) {
+    // Blocked series (rules.json) are not specials either, e.g. the music schools' Christmas concerts.
+    if (specialBlockedBy(special.title, special.organizer ?? source)) {
+      skipped.blocked += 1;
+      continue;
+    }
     const existing = match(special.title);
     if (existing) {
       // Curated text wins; take dates from the source's own page when the curated entry has none.

@@ -318,6 +318,7 @@ export function normalize(
     organizer: raw.organizer,
     series: [raw.special, raw.series].filter(Boolean).join(' · '),
     sourceId: source.id,
+    sourceName: source.name,
     category,
   });
   if (blocked) return `rule:${blocked}`;

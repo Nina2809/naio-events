@@ -6,6 +6,7 @@ import { addDays, dedupe, ljubljanaToday, normalize, WINDOW_DAYS, type Rejection
 import { buildSpecials, validateCurated } from './specials.ts';
 import { adapters } from './sources.ts';
 import { lastScan } from './adapters/mklj.ts';
+import { rules, rulesHash, RULES_TEXT } from './relevance.ts';
 import { mkljCoverage } from './coverage.ts';
 import { CATEGORIES, type AdapterResult, type NormalizedEvent, type RawSpecial } from './types.ts';
 
@@ -17,7 +18,7 @@ const only = list('only');
 const skip = list('skip') ?? [];
 /** Publish only if at least this share of the previous event count is found (README → "Keep the last good data"). */
 const MIN_SHARE = 0.5;
-export const SCHEMA_VERSION = 2;
+export const SCHEMA_VERSION = 3;
 
 type SourceReport = {
   id: string;
@@ -125,6 +126,13 @@ async function main() {
     for (const d of coverage.sample)
       console.log(`  ${d.date}  links ${String(d.links).padStart(3)} · cards ${String(d.cards).padStart(3)} · adult on site ${String(d.onSite).padStart(3)} · in feed ${String(d.inFeed).padStart(3)}`);
   }
+  // Events removed per rule (rules.json), across all sources: "audience", "type", "rule:classical:opera" …
+  const excludedByRule: Record<string, number> = {};
+  for (const r of reports)
+    for (const [reason, n] of Object.entries(r.dropped))
+      if (n && (reason === 'audience' || reason === 'type' || reason.startsWith('rule:')))
+        excludedByRule[reason.replace(/^rule:/, '')] = (excludedByRule[reason.replace(/^rule:/, '')] ?? 0) + n;
+  console.log(`rules ${rules.version} (${rulesHash}) · excluded by rule:`, excludedByRule);
   const byCategory = Object.fromEntries(CATEGORIES.map((c) => [c, events.filter((e) => e.category === c).length]));
   console.log(`\n${events.length} events after de-duplication · ${specials.length} specials (${skipped.undated} undated, ${skipped.past} outside the window)`);
   console.log('per category:', byCategory);
@@ -167,6 +175,8 @@ async function main() {
     for (const [file, body] of [
       ['events.json', eventsBody],
       ['specials.json', specialsBody],
+      // The app applies the same blocked rules again before display (UPDATES-2 §5.1).
+      ['rules.json', RULES_TEXT],
     ] as const) {
       const target = join(DATA, file);
       if ((await readFile(target, 'utf8').catch(() => '')) !== body) {
@@ -179,6 +189,8 @@ async function main() {
   }
   const meta = {
     schemaVersion: SCHEMA_VERSION,
+    rulesVersion: rules.version,
+    rulesHash,
     status,
     fetchedAt,
     checkedAt: now,
@@ -186,6 +198,7 @@ async function main() {
     total: publish ? events.length : previousTotal,
     found: events.length,
     byCategory,
+    excludedByRule,
     specials: { total: specials.length, runningNow: specials.filter((s) => s.start <= today && s.end >= today).length, ...skipped },
     problems,
     coverage: coverage ? { mklj: coverage } : {},
