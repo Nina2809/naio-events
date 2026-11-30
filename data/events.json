@@ -3,40 +3,6 @@
   "timeZone": "Europe/Ljubljana",
   "events": [
     {
-      "id": "0a80f3fd34443536",
-      "title": "Cvetje v keramiki – Majda Oblak",
-      "description": "Vabljeni na razstavo keramičnih izdelkov, v katerih se prepletata lepota cvetja in čar ustvarjanja v glini. Na ogled bodo različni keramični pladnji in krožniki, okrašeni z motivi cvetja, unikatni keramični cvetovi, ki bodo zacveteli v vazah, ter izdelki, v katere so vtisnjeni…",
-      "start": "2026-11-29T23:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/cvetje-v-keramiki-majda-oblak/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Razstava",
-        "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
-        ]
-      }
-    },
-    {
       "id": "117dcba176ae9a12",
       "title": "Čarobni svet Kamišibaja",
       "description": "",
@@ -57,569 +23,6 @@
       "series": null,
       "tags": {
         "type": "Razstava",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "59be260859b20b6b",
-      "title": "Merjenje krvnega tlaka in sladkorja – Center za krepitev zdravja, Enota Bežigrad",
-      "description": "",
-      "start": "2026-11-30T08:00:00.000Z",
-      "end": "2026-11-30T11:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Bežigrad, pritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/merjenje-krvnega-tlaka-in-sladkorja-center-za-krepitev-zdravja-enota-bezigrad-22/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Drugo",
-        "audience": [
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "a1b9593503e7e596",
-      "title": "Meritve krvnega tlaka",
-      "description": "",
-      "start": "2026-11-30T09:00:00.000Z",
-      "end": "2026-11-30T11:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Prežihov Voranc",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/meritve-krvnega-tlaka-4/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Drugo",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "5c9fae2c268c0621",
-      "title": "Sejem gramofonskih plošč – Davor Kastelec",
-      "description": "",
-      "start": "2026-11-30T09:00:00.000Z",
-      "end": "2026-11-30T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Bežigrad",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/sejem-gramofonskih-plosc-davor-kastelec/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Drugo",
-        "audience": [
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "70858c4a7cab4a4d",
-      "title": "Slovenske pogovorne ure – Vanja Budna Evačič",
-      "description": "",
-      "start": "2026-11-30T09:00:00.000Z",
-      "end": "2026-11-30T10:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Bežigrad, podpritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/slovenske-pogovorne-ure-vanja-budna-evacic-20/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli",
-          "Tujci"
-        ]
-      }
-    },
-    {
-      "id": "b4d2fcf9277014b1",
-      "title": "ZaUPAM si",
-      "description": "",
-      "start": "2026-11-30T09:00:00.000Z",
-      "end": "2026-11-30T11:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Prežihov Voranc",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/zaupam-si-9/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Pogovor",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "7b43f3be39c3e8a9",
-      "title": "Digitalna prva pomoč 1 na 1 – Rudi Majerle",
-      "description": "",
-      "start": "2026-11-30T10:00:00.000Z",
-      "end": "2026-11-30T12:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, 1. nadstropje, računalniška učilnica",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/digitalna-prva-pomoc-1-na-1-rudi-majerle-3/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "829e863f6ec1644b",
-      "title": "Jezikovna kavarna – srečanja za priseljence",
-      "description": "",
-      "start": "2026-11-30T10:00:00.000Z",
-      "end": "2026-11-30T11:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, podpritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/jezikovna-kavarna-srecanja-za-priseljence-3/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Pogovor",
-        "audience": [
-          "Odrasli",
-          "Tujci"
-        ]
-      }
-    },
-    {
-      "id": "7b5ee6a2c3199c55",
-      "title": "Jezikovna kavarna: pogovori v slovenskem jeziku",
-      "description": "",
-      "start": "2026-11-30T10:00:00.000Z",
-      "end": "2026-11-30T11:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Prežihov Voranc",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/jezikovna-kavarna-pogovori-v-slovenskem-jeziku-21/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Pogovor",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "0600993a6f9b8ce1",
-      "title": "Po poti šolske kulturne dediščine Ljubljane – Mateja Ribarič",
-      "description": "",
-      "start": "2026-11-30T10:00:00.000Z",
-      "end": "2026-11-30T11:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Slovanska knjižnica – podpritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/po-poti-solske-kulturne-dediscine-ljubljane-mateja-ribaric/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predavanje",
-        "audience": [
-          "Mladi",
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "e2f1c116b3799520",
-      "title": "Flashmob BEREMO PREPOVEDANE ZGODBE",
-      "description": "",
-      "start": "2026-11-30T11:15:00.000Z",
-      "end": "2026-11-30T11:25:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/flashmob-beremo-prepovedane-zgodbe/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Drugo",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "dffbef1d9da64ffb",
-      "title": "Javni nastop brez občinstva – pred kamero in z mikrofonom – Rudi Majerle",
-      "description": "",
-      "start": "2026-11-30T14:00:00.000Z",
-      "end": "2026-11-30T18:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, 3. nadstropje, dvorana",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/javni-nastop-brez-obcinstva-pred-kamero-in-z-mikrofonom-rudi-majerle/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "376d4cdf125a2e8a",
-      "title": "Naša Zofka",
-      "description": "",
-      "start": "2026-11-30T14:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "MKLJ · Slovanska knjižnica – pritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/nasa-zofka/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Razstava",
-        "audience": [
-          "Mladi",
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "14bd24439fb08275",
-      "title": "Božično-novoletna dekoracija za dom – Marta Bezenšek",
-      "description": "",
-      "start": "2026-11-30T15:00:00.000Z",
-      "end": "2026-11-30T16:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Vodice",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/bozicno-novoletna-dekoracija-za-dom-marta-bezensek/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "a0b7fb0024870388",
-      "title": "ChatGPT danes – novosti in praktična uporaba – Rudi Majerle",
-      "description": "",
-      "start": "2026-11-30T15:00:00.000Z",
-      "end": "2026-11-30T16:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, 1. nadstropje, računalniška učilnica",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/chatgpt-danes-novosti-in-prakticna-uporaba-rudi-majerle-2/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "a8eda2fd67ab8c13",
-      "title": "Elektronika kot hobi: prvi koraki z Arduinom – Rudi Majerle",
-      "description": "",
-      "start": "2026-11-30T15:00:00.000Z",
-      "end": "2026-11-30T16:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, 1. nadstropje, računalniška učilnica",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/elektronika-kot-hobi-prvi-koraki-z-arduinom-rudi-majerle/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Mladi",
-          "Odrasli",
-          "Osnovnošolski otroci (6-15)"
-        ]
-      }
-    },
-    {
-      "id": "cdde3a733434caa7",
-      "title": "Igrive poteze – Matjaž Mohar",
-      "description": "",
-      "start": "2026-11-30T15:00:00.000Z",
-      "end": "2026-11-30T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, podpritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/igrive-poteze-matjaz-mohar-14/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Mladi",
-          "Mladi (12-16)",
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "bcc3f4b08bffc891",
-      "title": "ODPOVEDANO: Gemini Notebook: Od virov do učnih gradiv in znanja – Rudi Majerle",
-      "description": "",
-      "start": "2026-11-30T15:00:00.000Z",
-      "end": "2026-11-30T16:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, 1. nadstropje, računalniška učilnica",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/gemini-notebook-od-virov-do-ucnih-gradiv-in-znanja-rudi-majerle/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "0b664377f83001e6",
-      "title": "Okraski za novoletno jelko – Ružica Babič",
-      "description": "",
-      "start": "2026-11-30T15:00:00.000Z",
-      "end": "2026-11-30T17:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Šiška – pritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "creative",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/okraski-za-novoletno-jelko-ruzica-babic/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "f3809ba752f30fc5",
-      "title": "Po sledeh Zofke Kveder: Literarni sprehod po Ljubljani",
-      "description": "",
-      "start": "2026-11-30T15:00:00.000Z",
-      "end": "2026-11-30T16:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Prežihov Voranc",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/po-sledeh-zofke-kveder-literarni-sprehod-po-ljubljani-2/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Sprehod z ogledom",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "d20b2bc3e47b7b44",
-      "title": "Živa knjižnica – Društvo študentov medicine Slovenije",
-      "description": "",
-      "start": "2026-11-30T15:00:00.000Z",
-      "end": "2026-11-30T17:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, 3. nadstropje, dvorana",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/ziva-knjiznica-drustvo-studentov-medicine-slovenije/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Pogovor",
-        "audience": [
-          "Mladi",
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "fa4d4a273695c524",
-      "title": "Delavnica ustvarjalnega pisanja",
-      "description": "",
-      "start": "2026-11-30T16:00:00.000Z",
-      "end": "2026-11-30T18:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Polje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "creative",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/delavnica-ustvarjalnega-pisanja-2/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
         "audience": [
           "Odrasli"
         ]
@@ -653,32 +56,6 @@
       }
     },
     {
-      "id": "3ff04679bb04d1de",
-      "title": "Magija vsakodnevnega življenja 9. Skica panjske teorije – Luka Fekonja",
-      "description": "",
-      "start": "2026-11-30T16:30:00.000Z",
-      "end": "2026-11-30T18:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Šiška – 1. nadstropje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/magija-vsakodnevnega-zivljenja-9-skica-panjske-teorije-luka-fekonja/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predavanje",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
       "id": "a082d45713ddde2f",
       "title": "Nemški pogovorni klub: Besede brez meja",
       "description": "",
@@ -702,74 +79,6 @@
         "audience": [
           "Odrasli",
           "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "b54285e9a39fd83c",
-      "title": "Poklon ustvarjalki Lili Prap – Jasmina Zakrajšek",
-      "description": "Ste pripravljeni na skok v svet domišljije? Prisrčno vabljeni na ogled čarobne razstave unikatnih mehkih blazin, ki so nastale po navdihu priljubljenih slikanic Zakaj? avtorice Lile Prap. Njene hudomušne živali so oživele in iz knjižnih strani skočile naravnost v objem mehkih…",
-      "start": "2026-11-30T23:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Šentvid",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/poklon-ustvarjalki-lili-prap-jasmina-zakrajsek/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Razstava",
-        "audience": [
-          "Družine",
-          "Odrasli",
-          "Otroci",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)"
-        ]
-      }
-    },
-    {
-      "id": "fd51a2aee14f4980",
-      "title": "Sreča ujeta v akvarel – Razstava ilustracij Joži Nastran Brank",
-      "description": "Razstava predstavlja dvanajst akvarelnih ilustracij iz slikanice Recept za srečo avtorice Nike Mesec, namenjene najmlajšim bralcem. V barvitem pravljičnem svetu zaživijo prikupni živalski junaki – žirafa, ježek, slonček, zajček, želvica, veverica, ptiček, metuljček in lisica –,…",
-      "start": "2026-11-30T23:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Vodice",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/sreca-ujeta-v-akvarel-razstava-ilustracij-jozi-nastran-brank/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Razstava",
-        "audience": [
-          "Otroci",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
         ]
       }
     },
@@ -888,7 +197,7 @@
     {
       "id": "95432c9ee887e167",
       "title": "Go: miselna igra – Go zveza Slovenije",
-      "description": "Predznanje ni potrebno, saj bomo začeli z osnovami in vas korak za korakom vodili v svet goja. Delavnica je brezplačna in primerna za vse starosti. Zaradi omejenega števila mest so zaželene predhodne prijave: [email protected].",
+      "description": "",
       "start": "2026-12-01T16:00:00.000Z",
       "end": "2026-12-01T18:00:00.000Z",
       "allDay": false,
@@ -901,7 +210,7 @@
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/go-miselna-igra-go-zveza-slovenije/2026-12-01/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261201T170000/20261201T190000&text=Go%3A%20miselna%20igra%20%E2%80%93%20Go%20zveza%20Slovenije&details=Predznanje+ni+potrebno%2C+saj+bomo+za%C4%8Deli+z+osnovami+in+vas+korak+za+korakom+vodili+v+svet+goja.+Delavnica+je+brezpla%C4%8Dna+in+primerna+za+vse+starosti.+Zaradi+omejenega+%C5%A1tevila+mest+so+za%C5%BEelene+predhodne+prijave%3A+%3Ca+href%3D%22mailto%3Ainfo%40go-zveza.si%22%3Einfo%40go-zveza.si%3C%2Fa%3E.&location=Knji%C5%BEnica%20Otona%20%C5%BDupan%C4%8Di%C4%8Da,%20Kersnikova%20ulica%202,%20Ljubljana,%201000,%20Slovenija&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
@@ -909,20 +218,14 @@
         "audience": [
           "Mladi",
           "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
     {
       "id": "919f1a26a69412a3",
       "title": "Klithma – Alketa Gashi-Fazliu",
-      "description": "Klithma je pretresljivo delo, ki združuje resnična pričevanja osmih albanskih otrok, ranjenih in pohabljenih zaradi orožja ter eksplozivnih sredstev, ki so jih med vojno na Kosovu namestile srbske sile. Danes so odrasli, vendar še vedno živijo s telesnimi in duševnimi…",
+      "description": "",
       "start": "2026-12-01T16:00:00.000Z",
       "end": "2026-12-01T17:30:00.000Z",
       "allDay": false,
@@ -941,22 +244,14 @@
       "tags": {
         "type": "Predstavitev knjige",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
     {
       "id": "9e63e28ead8d10d7",
       "title": "Zaključni dogodek natečaja Zgodbe mojega kraja: brez dela ni jela",
-      "description": "Mestna knjižnica Ljubljana v sodelovanju s knjižnicami Osrednjeslovenske regije vsako leto razpiše natečaj za najboljšo zgodbo, ki je namenjen vsem, ki ste že dopolnili 60 let. Letos smo zbirali zgodbe, ki so bile povezane z delom, poklici in izkušnjami na delovnem mestu. Ob…",
+      "description": "",
       "start": "2026-12-01T16:00:00.000Z",
       "end": "2026-12-01T17:30:00.000Z",
       "allDay": false,
@@ -976,48 +271,7 @@
         "type": "Nastop",
         "audience": [
           "Odrasli",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
-        ]
-      }
-    },
-    {
-      "id": "c24e2fde9a2ba23b",
-      "title": "Slikarska delavnica za otroke",
-      "description": "Na otroški slikarski delavnici s priznano ukrajinsko slikarko Svetlano Shevchenko bodo otroci izdelali razglednico z idiličnimi zimskimi motivi. Svetlana bo otrokom prikazala osnove slikanja z akrilnimi barvami. Prijave na delavnico zbiramo do zapolnitve prostih mest v…",
-      "start": "2026-12-01T16:30:00.000Z",
-      "end": "2026-12-01T18:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Dobrova",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "creative",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/slikarska-delavnica-za-otroke/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261201T173000/20261201T190000&text=Slikarska%20delavnica%20za%20otroke&details=Na+otro%C5%A1ki+slikarski+delavnici+s+priznano+ukrajinsko+slikarko+Svetlano+Shevchenko+bodo+otroci+izdelali+razglednico+z+idili%C4%8Dnimi+zimskimi+motivi.%0D%0A%0D%0ASvetlana+bo+otrokom+prikazala+osnove+slikanja+z+akrilnimi+barvami.%0D%0A%0D%0APrijave+na+delavnico+zbiramo+do+zapolnitve+prostih+mest+v+knji%C5%BEnici%2C+na+%3Cstrong%3E01+308+57+40%3C%2Fstrong%3E+in+na+%3Ca+href%3D%22mailto%3Adobrova%40mklj.si%22%3Edobrova%40mklj.si%3C%2Fa%3E.&location=Knji%C5%BEnica%20Dobrova&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Osnovnošolski otroci (6-15)",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
@@ -1044,14 +298,7 @@
         "type": "Bralna skupina",
         "audience": [
           "Odrasli",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
@@ -1203,145 +450,9 @@
       "series": null
     },
     {
-      "id": "64e76dd01d53df90",
-      "title": "Beremo s tačkami",
-      "description": "Vabimo otroke, ki bi radi skupaj s kužkom odkrivali domišljijski svet pravljic, da se nam pridružijo in kužku na glas preberejo pravljico. Primerno za otroke od 7. do 12. leta starosti. Delavnico vodijo prostovoljke iz društva Tačke po Delavnico vodijo prostovoljke iz društva…",
-      "start": "2026-12-02T16:00:00.000Z",
-      "end": "2026-12-02T17:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Prežihov Voranc",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/beremo-s-tackami-63/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261202T170000/20261202T180000&text=Beremo%20s%20ta%C4%8Dkami&details=Vabimo+otroke%2C+ki+bi+radi+skupaj+s+ku%C5%BEkom+odkrivali+domi%C5%A1ljijski+svet+pravljic%2C+da+se+nam+pridru%C5%BEijo+in+ku%C5%BEku+na+glas+preberejo+pravljico.%0D%0A%0D%0APrimerno+za+otroke+od+7.+do+12.+leta+starosti.%0D%0A%0D%0ADelavnico+vodijo+prostovoljke+iz+dru%C5%A1tva+%3Ca+class%3D%22fui-Link+fai-bebop+___jhkrmj0+f1u8i3ug+f3rmtva+f1ewtqcl+f16muhyy+f1k6fduh+f1w7gpdv+f1mo0ibp+fjoy568+ff5ikls+f1s184ao+f1mk8lai+fnbmjn9+f1o700av+f13mvf36+f33ey8m+f9n3di6+f1ids18y+f1tx3yz7+f1bwia3u+f1eh06m1+f1xeumsx+fhgqx19+f1olyrje+f1p93eir+f1nev41a+f132whgj+f1v74mp6+f1tsf1ni+fnq52rx+f11uhznr+fvi4nxw+f9svxv7+f16zlvvm%22+tabindex%3D%22-1%22+href%3D%22https%3A%2F%2Fwww.tackepomagacke.si%2F%22+target%3D%22_blank%22+rel%3D%22noopener+noreferrer%22+data-tabster%3D%22%7B%26quot%3Brestorer%26quot%3B%3A%7B%26quot%3Btype%26quot%3B%3A1%7D%7D%22%3ETa%C4%8Dke+po%3C%2Fa%3E%0D%0A%0D%0ADelavnico+vodijo+prostovoljke+iz+dru%C5%A1tva+%3Ca+href%3D%22https%3A%2F%2Fwww.tackepomagacke.si%2F%22+target%3D%22_blank%22+rel%3D%22noopener%22%3ETa%C4%8Dke+pomaga%C4%8Dke%3C%2Fa%3E.%0D%0A%0D%0AObvezne+prijave+v+knji%C5%BEnici%2C+na+%3Cstrong%3E01+308+57+01%3C%2Fstrong%3E+ali+%3Ca+href%3D%22mailto%3Akpv%40mklj.si%22+target%3D%22_blank%22+rel%3D%22noo+%28Oglejte+si+celoten+opis+dogodek+tukaj%3A+https%3A%2F%2Fwww.mklj.si%2Fdogodek%2Fberemo-s-tackami-63%2F%29&location=Knji%C5%BEnica%20Pre%C5%BEihov%20Voranc&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Otroci",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
-        ]
-      }
-    },
-    {
-      "id": "9f5d5fbe4c80ca50",
-      "title": "Delavnice z Veroniko Szillich: Vezene voščilnice",
-      "description": "Čeprav živimo v svetu digitalnih voščilnic, nas ročno izdelane voščilnice še vedno posebej razveselijo. S seboj lahko prinesete šivanko. Prijave sprejemamo osebno v Knjižnici Jarše, po telefonu na številki 01 308 54 40 ali po elektronski pošti na naslovu [email protected].",
-      "start": "2026-12-02T16:00:00.000Z",
-      "end": "2026-12-02T17:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Jarše",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "creative",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/delavnice-z-veroniko-szillich-vezene-voscilnice/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261202T170000/20261202T180000&text=Delavnice%20z%20Veroniko%20Szillich%3A%20Vezene%20vo%C5%A1%C4%8Dilnice&details=%C4%8Ceprav+%C5%BEivimo+v+svetu+digitalnih+vo%C5%A1%C4%8Dilnic%2C+nas+ro%C4%8Dno+izdelane+vo%C5%A1%C4%8Dilnice+%C5%A1e+vedno+posebej+razveselijo.+S+seboj+lahko+prinesete+%C5%A1ivanko.%0D%0A%3Cdiv%3E%0D%0A%0D%0APrijave+sprejemamo+osebno+v+Knji%C5%BEnici+Jar%C5%A1e%2C+po+telefonu+na+%C5%A1tevilki+01+308+54+40+ali+po+elektronski+po%C5%A1ti+na+naslovu+%3Ca+href%3D%22mailto%3Ajarse%40mklj.si%22%3Ejarse%40mklj.si%3C%2Fa%3E.%0D%0A%0D%0A%3C%2Fdiv%3E%0D%0A%26nbsp%3B&location=Knji%C5%BEnica%20Jar%C5%A1e,%20Clevelandska%20ulica%2017a,%20Ljubljana,%201000,%20Slovenia&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Osnovnošolski otroci (6-15)",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
-        ]
-      }
-    },
-    {
-      "id": "7e9c40766bfa0945",
-      "title": "Gledališka predstava: Praznična delavnica d.o.o. – Gledališče Frnikola",
-      "description": "V Praznični delavnici d.o.o. imajo škratje že polne roke dela. Berejo pisma, izbirajo igrače, sestavljajo kocke, režejo papir in zavijajo darila. Kljub trdemu delu pa ne dohajajo vseh naročil, ki prihajajo z vseh koncev sveta. Otroci si vsako leto želijo vedno več igrač. Škrata…",
-      "start": "2026-12-02T16:00:00.000Z",
-      "end": "2026-12-02T17:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Šiška – 1. nadstropje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/gledaliska-predstava-praznicna-delavnica-d-o-o-gledalisce-frnikola/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Gledališka predstava",
-        "audience": [
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
-        ]
-      }
-    },
-    {
-      "id": "35dc3ba846f0085c",
-      "title": "Kako objeti ježa (J. Bauer) – Pripovedno gledališče gdč. Bazilike",
-      "description": "V zgodbi spoznamo dobrovoljnega ježa, ki se mu svet obrne na glavo zaradi nenadne in neustavljive želje, da bi nekoga objel oziroma, da bi nekdo objel njega. Uprizoritev dosledno sledi unikatnosti zgodbe, ki v sebi nosi elemente absurda in nonsensa ter nadgrajuje njeno…",
-      "start": "2026-12-02T16:00:00.000Z",
-      "end": "2026-12-02T17:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Podpeč",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/kako-objeti-jeza-p-svetina-pripovedno-gledalisce-gdc-bazilike-3/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Gledališka predstava",
-        "audience": [
-          "Družine",
-          "Otroci",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)"
-        ]
-      }
-    },
-    {
       "id": "9229fe28ce06cb2b",
       "title": "Kopalna sol – Ula Hribar Babinski",
-      "description": "Z doma izdelanimi kopalnimi solmi lahko ustvarjate in kombinirate svoje najljubše vonje. Poleg tega so odlična ideja za darila v prihajajočem prazničnem času.",
+      "description": "",
       "start": "2026-12-02T16:00:00.000Z",
       "end": "2026-12-02T17:30:00.000Z",
       "allDay": false,
@@ -1350,93 +461,17 @@
       "price": 0,
       "isFree": true,
       "priceText": "Free (library)",
-      "category": "creative",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/kopalna-sol-ula-hribar-babinski/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261202T170000/20261202T183000&text=Kopalna%20sol%20%E2%80%93%20Ula%20Hribar%20Babinski&details=Z+doma+izdelanimi+kopalnimi+solmi+lahko+ustvarjate+in+kombinirate+svoje+najljub%C5%A1e+vonje.+Poleg+tega+so+odli%C4%8Dna+ideja+za+darila+v+prihajajo%C4%8Dem+prazni%C4%8Dnem+%C4%8Dasu.%0D%0A%3Cdiv%3E%0D%0A%0D%0APrijava%3A+%3Ca+style%3D%22background-color%3A+%23ffffff%3B%22+href%3D%22mailto%3Aprireditev%40mklj.si%22+target%3D%22_blank%22+rel%3D%22noopener%22%3Eprireditev%40mklj.si%3C%2Fa%3E.%0D%0A%0D%0A%3C%2Fdiv%3E&location=Knji%C5%BEnica%20Be%C5%BEigrad&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
-        ]
-      }
-    },
-    {
-      "id": "ef80b9925e3636af",
-      "title": "Pisane voščilnice",
-      "description": "Na praznični delavnici bomo z različnimi likovnimi tehnikami izdelovali unikatne voščilnice, ki bodo razveselile prav vsakogar. Obvezne prijave v knjižnici, na [email protected] ali na telefon 01 308 57 01.",
-      "start": "2026-12-02T16:00:00.000Z",
-      "end": "2026-12-02T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Prežihov Voranc",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "creative",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/pisane-voscilnice-3/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261202T170000/20261202T193000&text=Pisane%20vo%C5%A1%C4%8Dilnice&details=Na+prazni%C4%8Dni+delavnici+bomo+z+razli%C4%8Dnimi+likovnimi+tehnikami+izdelovali+unikatne+vo%C5%A1%C4%8Dilnice%2C+ki+bodo+razveselile+prav+vsakogar.%0D%0A%3Cdiv%3E%0D%0A%0D%0ADelavnico+vodi+Mateja+Herbst.%0D%0A%0D%0AObvezne+prijave+v+knji%C5%BEnici%2C+na+%3Ca+href%3D%22mailto%3Akpv%40mklj.si%22%3E%3Cstrong%3Ekpv%40mklj.si%3C%2Fstrong%3E%3C%2Fa%3E+ali+na+telefon+%3Cstrong%3E01+308+57+01%3C%2Fstrong%3E.%0D%0A%0D%0A%3C%2Fdiv%3E&location=Knji%C5%BEnica%20Pre%C5%BEihov%20Voranc&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Otroci",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
-        ]
-      }
-    },
-    {
-      "id": "9a4ec8ea2c0e79c8",
-      "title": "Praznična delavnica d. o. o. – Zavod Frnikola",
-      "description": "V Praznični delavnici d.o.o. imajo škratje že polne roke dela. Berejo pisma, izbirajo igrače, sestavljajo kocke, režejo papir in zavijajo darila. Kljub trdemu delu pa ne dohajajo vseh naročil, ki prihajajo z vseh koncev sveta. Otroci si vsako leto želijo vedno več igrač. Škrata…",
-      "start": "2026-12-02T16:00:00.000Z",
-      "end": "2026-12-02T17:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Šiška",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
       "category": "reading",
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/praznicna-delavnica-d-o-o-zavod-frnikola/",
+      "url": "https://www.mklj.si/dogodek/kopalna-sol-ula-hribar-babinski/",
       "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
-        "type": "Gledališka predstava",
+        "type": "Delavnica",
         "audience": [
-          "Družine",
-          "Otroci",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)"
+          "Odrasli"
         ]
       }
     },
@@ -1463,7 +498,7 @@
     {
       "id": "0655ca08acdc145e",
       "title": "Makedonski AD HOC 2026",
-      "description": "Makedonski ad hoc, sinergijski cikel, ki združuje tri umetniške govorice ob poeziji makedonskih pesnikov, prejemnikov Prešernovega ora, praznuje 10. jubilej. Letošnja osrednja gostja je Violeta Tančeva Zlateva. Prevode njenih pesmi bo interpretirala prevajalka Lara Mihovilović.…",
+      "description": "",
       "start": "2026-12-02T17:00:00.000Z",
       "end": "2026-12-02T18:30:00.000Z",
       "allDay": false,
@@ -1482,56 +517,14 @@
       "tags": {
         "type": "Pogovor",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
-        ]
-      }
-    },
-    {
-      "id": "1d2e91a6ff43b19a",
-      "title": "Otvoritev razstave in vodenje po razstavi Sreča ujeta v akvarel z ilustratorko Joži Nastran Brank",
-      "description": "Sreča, ujeta v akvarel – razstava ilustracij Joži Nastran Brank Slavnostno odprtje razstave bo v sredo, 2. decembra 2026, po pravljično-glasbenem druženju. Po pravljični urici vas prisrčno vabimo k ogledu razstavljenih ilustracij in na prijetno druženje z ilustratorko Joži…",
-      "start": "2026-12-02T17:30:00.000Z",
-      "end": "2026-12-02T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Vodice",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/otvoritev-razstave-in-vodenje-po-razstavi-sreca-ujeta-v-akvarel-z-ilustratorko-jozi-nastran-brank/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Razstava",
-        "audience": [
-          "Otroci",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
     {
       "id": "d534fec4d7e2bbdb",
       "title": "Čarobni svet Kamišibaja",
-      "description": "Dragica Ropret Žumer je večkrat nagrajena kamišibajkarica in dvakratna prejemnica nagrade Zlati kamišibaj. Že vrsto let živi med Ljubljano in rojstno Bohinjsko Belo, kjer so jo zaznamovali domače narečje, ljudsko izročilo in bogata kulturna dediščina. Te dragocene korenine…",
+      "description": "",
       "start": "2026-12-02T18:00:00.000Z",
       "end": "2026-12-02T19:00:00.000Z",
       "allDay": false,
@@ -1550,15 +543,7 @@
       "tags": {
         "type": "Nastop",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -1731,7 +716,7 @@
     {
       "id": "8446a9169258847f",
       "title": "3D tiskalnik: Od zamisli do obeska – Rudi Majerle",
-      "description": "Vas zanima 3D tiskanje, pa ne veste, kako začeti? Na delavnici boste spoznali, kako deluje 3D tiskalnik in se tudi sami preizkusili v 3D oblikovanju. S preprostim programom boste ustvarili model svojega obeska za ključe, ga pripravili za tisk ter v živo spremljali, kako nastaja…",
+      "description": "",
       "start": "2026-12-03T15:00:00.000Z",
       "end": "2026-12-03T16:30:00.000Z",
       "allDay": false,
@@ -1740,32 +725,24 @@
       "price": 0,
       "isFree": true,
       "priceText": "Free (library)",
-      "category": "creative",
+      "category": "reading",
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/3d-tiskalnik-od-zamisli-do-obeska-rudi-majerle/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261203T160000/20261203T173000&text=3D%20tiskalnik%3A%20Od%20zamisli%20do%20obeska%20%26%238211%3B%20Rudi%20Majerle&details=Vas+zanima+3D+tiskanje%2C+pa+ne+veste%2C+kako+za%C4%8Deti%3F+Na+delavnici+boste+spoznali%2C+kako+deluje+3D+tiskalnik+in+se+tudi+sami+preizkusili+v+3D+oblikovanju.+S+preprostim+programom+boste+ustvarili+model+svojega+obeska+za+klju%C4%8De%2C+ga+pripravili+za+tisk+ter+v+%C5%BEivo+spremljali%2C+kako+nastaja+kon%C4%8Dni+izdelek.+Predznanje+ni+potrebno%2C+le+radovednost+in+%C5%BEelja+po+ustvarjanju%21%0D%0A%0D%0APrijava%3A+%3Ca+href%3D%22mailto%3Aprireditev%40mklj.si%22%3Eprireditev%40mklj.si%3C%2Fa%3E&location=Knji%C5%BEnica%20Otona%20%C5%BDupan%C4%8Di%C4%8Da,%201.%20nadstropje,%20ra%C4%8Dunalni%C5%A1ka%20u%C4%8Dilnica&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
         "type": "Delavnica",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
     {
       "id": "93003bd62156973d",
       "title": "Gore kot identiteta v filmski podobi – Marjeta Keršič Svetel, Društvo klasikov",
-      "description": "Kratek film Credo, ki bo predvajan pred pogovorom, je posnet po knjižni predlogi alpinista Milana Romiha z naslovom Takrat me počakaj, sonce, ki občuteno, poglobljeno in poetično spregovori o svojih doživetjih gora. Izredna poznavalka te tematike, Marjeta Keršič Svetel, je film…",
+      "description": "",
       "start": "2026-12-03T15:00:00.000Z",
       "end": "2026-12-03T16:30:00.000Z",
       "allDay": false,
@@ -1785,14 +762,7 @@
         "type": "Pogovor",
         "audience": [
           "Odrasli",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
@@ -1903,40 +873,6 @@
       "series": null
     },
     {
-      "id": "5306d28459fe5cb8",
-      "title": "Čarobne dekoracije",
-      "description": "Na ustvarjalnici bomo izdelovali čarobne dekoracije v obliki živali in rastlin za pravljični praznični čas.",
-      "start": "2026-12-03T16:00:00.000Z",
-      "end": "2026-12-03T17:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Horjul",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "creative",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/carobne-dekoracije/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Osnovnošolski otroci (6-15)",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
-        ]
-      }
-    },
-    {
       "id": "6cbc0a6d04225a6b",
       "title": "Četrtki za mehke veščine: praznična ustvarjalnica",
       "description": "Vabljeni na drugo delavnico v sklopu projekta Četrtki za mehke veščine, ki bo potekala 3. 12. 2026 med 17. in 19. uro v BAZI. Kaj so mehke veščine? To so osebnostne značilnosti in medosebne spretnosti, ki nam pomagajo pri vsakodnevnih aktivnostih. Na prvi delavnici se bomo…",
@@ -1997,40 +933,6 @@
       "series": null
     },
     {
-      "id": "a859e148bb10c80d",
-      "title": "Jelenček Srečko – Zavod Frnikola",
-      "description": "December je pred vrati in jelenček Srečko se odloči, da bo postal praznični pomočnik. Želi si postati jelenček Rudolf, saj je ta najmočnejši, najboljši, najhitrejši, najlepši in ima najbolj kosmat repek. Toda kaj, ko Srečko nima najbolj kosmatega repka, niti svetlečega rdečega…",
-      "start": "2026-12-03T16:00:00.000Z",
-      "end": "2026-12-03T17:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Šentvid",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/jelencek-srecko-zavod-frnikola/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Gledališka predstava",
-        "audience": [
-          "Družine",
-          "Otroci",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)"
-        ]
-      }
-    },
-    {
       "id": "4e93c791d7d4ac7b",
       "title": "Jezikovna kavarna – pogovori v slovenskem jeziku",
       "description": "",
@@ -2052,15 +954,7 @@
       "tags": {
         "type": "Drugo",
         "audience": [
-          "Tujci",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Mladi (12-16)",
-          "Družine"
+          "Tujci"
         ]
       }
     },
@@ -2126,15 +1020,7 @@
       "tags": {
         "type": "Bralna skupina",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -2161,14 +1047,7 @@
         "type": "Predstavitev knjige",
         "audience": [
           "Odrasli",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
@@ -2275,7 +1154,7 @@
     {
       "id": "a511ede40a6e14b4",
       "title": "Reflektor: Palestinsko vprašanje od začetka do jutri – Faris Kočan",
-      "description": "Kaj se danes dogaja v Palestini? Je palestinsko vprašanje rešljivo? Na kakšen način? Se je res vse začelo z nakbo ali je konflikt zasidran še globlje v zgodovini? Vabljeni, da se pridružite ciklu dogodkov, kjer s strokovnjaki odstiramo odgovore na družbenoaktualna vprašanja in…",
+      "description": "",
       "start": "2026-12-03T17:00:00.000Z",
       "end": "2026-12-03T18:30:00.000Z",
       "allDay": false,
@@ -2294,15 +1173,7 @@
       "tags": {
         "type": "Pogovor",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -2667,77 +1538,9 @@
       "series": null
     },
     {
-      "id": "4a99f327cd30ae94",
-      "title": "Spoved skozi fotografijo – Taubi",
-      "description": "Taubi je pisatelj, hribolazec, fotograf, turistični vodnik, rezbar ter igralec in dramaturg (brez AGRFT-ja). Najdemo ga v vseh špranjah Ljubljane. Je dragulj, ki zasveti, če gledate s srcem, saj poznate tisto iz Malega princa … Tokrat nam svoj opus doživljanja sebe v svetu…",
-      "start": "2026-12-06T23:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Šiška – pritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/spoved-skozi-fotografija-taubi/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Razstava",
-        "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
-        ]
-      }
-    },
-    {
-      "id": "eae4d0cd85e5498a",
-      "title": "Praznična izmenjava igrač in družabnih iger",
-      "description": "Se doma v kotu nabira prah na igrači, ki se je je vaš otrok že naveličal? Imate družabno igro, ki jo je vaš otrok prerasel, nekomu drugemu pa bi prinesla ogromno veselja? Na izmenjavi lahko poiščete tudi igračo, ki bo razveselila vašega otroka. Preden se začne praznična…",
-      "start": "2026-12-07T07:00:00.000Z",
-      "end": "2026-12-07T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Fužine",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/praznicna-izmenjava-igrac-in-druzabnih-iger/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Drugo",
-        "audience": [
-          "Otroci",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
-        ]
-      }
-    },
-    {
       "id": "7743c8ded12d49b0",
       "title": "Digitalna prva pomoč 1 na 1 – Rudi Majerle",
-      "description": "Imate eno konkretno digitalno vprašanje ali težavo? Digitalna prva pomoč 1 na 1 je 30-minutni individualni termin za eno izbrano temo. Pomagamo pri uporabi računalnika, telefona, datotek ter pri usmeritvah ob izbiri naprave ali storitve. Ob prijavi na kratko opišite vprašanje;…",
+      "description": "",
       "start": "2026-12-07T09:00:00.000Z",
       "end": "2026-12-07T11:00:00.000Z",
       "allDay": false,
@@ -2750,28 +1553,21 @@
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/digitalna-prva-pomoc-1-na-1-rudi-majerle-4/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261207T100000/20261207T120000&text=Digitalna%20prva%20pomo%C4%8D%201%20na%201%20%E2%80%93%20Rudi%20Majerle&details=Imate+eno+konkretno+digitalno+vpra%C5%A1anje+ali+te%C5%BEavo%3F+Digitalna+prva+pomo%C4%8D+1+na+1+je+30-minutni+individualni+termin+za+eno+izbrano+temo.+Pomagamo+pri+uporabi+ra%C4%8Dunalnika%2C+telefona%2C+datotek+ter+pri+usmeritvah+ob+izbiri+naprave+ali+storitve.+Ob+prijavi+na+kratko+opi%C5%A1ite+vpra%C5%A1anje%3B+po+prijavi+vam+po%C5%A1ljemo+%C5%A1e+proste+termine%2C+glede+na+vrstni+red+prijav.%0D%0A%0D%0APrijava%3A+%3Ca+href%3D%22mailto%3Aprireditev%40mklj.si%22%3Eprireditev%40mklj.si%3C%2Fa%3E&location=Knji%C5%BEnica%20Otona%20%C5%BDupan%C4%8Di%C4%8Da,%201.%20nadstropje,%20ra%C4%8Dunalni%C5%A1ka%20u%C4%8Dilnica&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
         "type": "Delavnica",
         "audience": [
           "Odrasli",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
     {
       "id": "7b20c53f598a0729",
       "title": "Dišeče kopalne kroglice – Ula Hribar Babinski",
-      "description": "Ni lepšega, kot najdražje presenetiti z doma pripravljenimi darili. Pripravili bomo dišeče kopalne kroglice in soli, s katerimi boste razvajali sebe in druge. Dodamo lahko tudi zelišča in okrepimo tudi telo. Vabljeni!",
+      "description": "",
       "start": "2026-12-07T15:00:00.000Z",
       "end": "2026-12-07T17:00:00.000Z",
       "allDay": false,
@@ -2784,21 +1580,13 @@
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/disece-kopalne-kroglice-ula-hribar-babinski-3/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261207T160000/20261207T180000&text=Di%C5%A1e%C4%8De%20kopalne%20kroglice%20%E2%80%93%20Ula%20Hribar%20Babinski&details=Ni+lep%C5%A1ega%2C+kot+najdra%C5%BEje+presenetiti+z+doma+pripravljenimi+darili.+Pripravili+bomo+di%C5%A1e%C4%8De+kopalne+kroglice+in+soli%2C+s+katerimi+boste+razvajali+sebe+in+druge.+Dodamo+lahko+tudi+zeli%C5%A1%C4%8Da+in+okrepimo+tudi+telo.+Vabljeni%21%0D%0A%0D%0APrijava%3A+%3Ca+href%3D%22mailto%3Aprireditev%40mklj.si%22%3Eprireditev%40mklj.si%3C%2Fa%3E&location=Knji%C5%BEnica%20%C5%A0i%C5%A1ka%20%E2%80%93%20pritli%C4%8Dje&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
         "type": "Delavnica",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -2821,40 +1609,6 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
-    },
-    {
-      "id": "5dfaff244a5774ec",
-      "title": "Praznični venčki",
-      "description": "Na ustvarjalnici bomo izdelovali unikatne praznične venčke, s katerimi bomo okrasili svoje domove. Obvezne so predhodne prijave v knjižnici.",
-      "start": "2026-12-07T16:30:00.000Z",
-      "end": "2026-12-07T18:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Ig",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "creative",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/praznicni-vencki/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261207T173000/20261207T190000&text=Prazni%C4%8Dni%20ven%C4%8Dki&details=Na+ustvarjalnici+bomo+izdelovali+unikatne+prazni%C4%8Dne+ven%C4%8Dke%2C+s+katerimi+bomo+okrasili+svoje+domove.%0D%0A%3Cdiv%3E%0D%0A%0D%0ADelavnico+vodi+Mateja+Herbst.%0D%0A%0D%0AObvezne+so+predhodne+prijave+v+knji%C5%BEnici.%0D%0A%0D%0A%3C%2Fdiv%3E&location=Knji%C5%BEnica%20Ig&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Otroci",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
-        ]
-      }
     },
     {
       "id": "7ad171e230674bd5",
@@ -2898,22 +1652,14 @@
       "tags": {
         "type": "Bralna skupina",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
     {
       "id": "64c60bb0301a4d47",
       "title": "Družinska novoletna ustvarjalna čajanka – Branka Vodenik in Nina Hribar",
-      "description": "Pred začetkom delavnice bodo najmlajši prisluhnili pravljici, nato pa skupaj s starši, brati, sestrami, babicami, dedki izdelovali unikatne novoletne voščilnice. Družili se bomo ob skodelici toplega čaja, se posladkali s piškoti in suhim sadjem. Ustvarjali bodo otroci in odrasli.",
+      "description": "",
       "start": "2026-12-07T17:00:00.000Z",
       "end": "2026-12-07T18:00:00.000Z",
       "allDay": false,
@@ -2935,19 +1681,14 @@
           "Družine",
           "Odrasli",
           "Otroci",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)"
+          "Starejši"
         ]
       }
     },
     {
       "id": "909185aa669a128f",
       "title": "Frida Kahlo – Sarival Sosič",
-      "description": "Znamenita mehiška slikarka je danes ena najbolj prepoznavnih umetnic. Njeno življenje so močno zaznamovale telesne bolečine: v otroštvu je prebolela otroško paralizo, pri osemnajstih pa je bila hudo poškodovana v nesreči. Med dolgotrajnim okrevanjem je intenzivno slikala.…",
+      "description": "",
       "start": "2026-12-07T17:00:00.000Z",
       "end": "2026-12-07T18:30:00.000Z",
       "allDay": false,
@@ -2968,20 +1709,14 @@
         "audience": [
           "Mladi",
           "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
     {
       "id": "3a7ddc8514c181ee",
       "title": "Projekcija filma: Kills on Wheels",
-      "description": "V decembru si bomo v okviru cikla Od filma do zgodbe ogledali projekcijo madžarskega filma Kills on Wheels: Film režiserja Attile Tilla pripoveduje zgodbo o Zoliju in njegovem najboljšem prijatelju Barbapapi, dveh mladih moških na invalidskih vozičkih. Njuno življenje se…",
+      "description": "",
       "start": "2026-12-07T17:00:00.000Z",
       "end": "2026-12-07T19:00:00.000Z",
       "allDay": false,
@@ -3001,14 +1736,7 @@
         "type": "Projekcija",
         "audience": [
           "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -3093,43 +1821,9 @@
       "series": null
     },
     {
-      "id": "fc25b4d434f0fc17",
-      "title": "Brezčasje",
-      "description": "VDC INCE Mengeš je zavod za odrasle osebe z motnjo v duševnem razvoju, ustanovljen leta 1978. Na razstavi so predstavljeni keramični izdelki, ki nastajajo v okviru njihovega ustvarjalnega dela. Izdelki oseb z motnjo v duševnem razvoju odražajo njihove osebnosti, notranjo…",
-      "start": "2026-12-07T23:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Prežihov Voranc",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/brezcasje/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Razstava",
-        "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
-        ]
-      }
-    },
-    {
       "id": "d80c48512b4fbc7f",
       "title": "Ljubljanska normalka (1773–1869) – Stane Okoliš",
-      "description": "Muzejski svetovalec in direktor Slovenskega šolskega muzeja Stane Okoliš bo predstavil zgodbo ljubljanske normalke, ki je delovala med letoma 1773 in 1869. Kot vzorčna glavna šola na Kranjskem je bila zgled drugim osnovnim šolam in najpomembnejši del osnovnošolskega sistema, ki…",
+      "description": "",
       "start": "2026-12-08T10:00:00.000Z",
       "end": "2026-12-08T11:30:00.000Z",
       "allDay": false,
@@ -3150,47 +1844,7 @@
         "audience": [
           "Mladi",
           "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
-        ]
-      }
-    },
-    {
-      "id": "e978e579a26dce4c",
-      "title": "Razgibana modra leta – Katja Simić",
-      "description": "S telesno vadbo ohranjamo gibljivost tudi v zrelih letih, hkrati pa izboljšujemo splošno počutje in zadovoljstvo. S plesno učiteljico, vaditeljico športne rekreacije in dietetičarko boste spoznali preproste vaje za krepitev telesa ter izboljšanje gibljivosti in ravnotežja.",
-      "start": "2026-12-08T10:00:00.000Z",
-      "end": "2026-12-08T11:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, 3. nadstropje, dvorana",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/razgibana-modra-leta-katja-simic-27/2026-12-08/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261208T110000/20261208T120000&text=Razgibana%20modra%20leta%20%E2%80%93%20Katja%20Simi%C4%87&details=S+telesno+vadbo+ohranjamo+gibljivost+tudi+v+zrelih+letih%2C+hkrati+pa+izbolj%C5%A1ujemo+splo%C5%A1no+po%C4%8Dutje+in+zadovoljstvo.+S+plesno+u%C4%8Diteljico%2C+vaditeljico+%C5%A1portne+rekreacije+in+dieteti%C4%8Darko+boste+spoznali+preproste+vaje+za+krepitev+telesa+ter+izbolj%C5%A1anje+gibljivosti+in+ravnote%C5%BEja.%0D%0A%0D%0APrijava%3A+%3Ca+href%3D%22mailto%3Aprireditev%40mklj.si%22%3Eprireditev%40mklj.si%3C%2Fa%3E.&location=Knji%C5%BEnica%20Otona%20%C5%BDupan%C4%8Di%C4%8Da,%203.%20nadstropje,%20dvorana&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Starejši",
-          "Mladi",
-          "Odrasli",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
@@ -3215,43 +1869,9 @@
       "series": "December v Ljubljani"
     },
     {
-      "id": "354f2061628d6f61",
-      "title": "Šahovska šola za osnovnošolce",
-      "description": "Vabljeni vsi otroci, ki se želite naučiti igrati šah! Delavnico bo vodil mednarodni šahovski mojster Niko Praznik.",
-      "start": "2026-12-08T15:30:00.000Z",
-      "end": "2026-12-08T16:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Jožeta Mazovca",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/sahovska-sola-za-osnovnosolce-33/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Osnovnošolski otroci (6-15)",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
-        ]
-      }
-    },
-    {
       "id": "141717617665fac1",
       "title": "Go: miselna igra – Go zveza Slovenije",
-      "description": "Predznanje ni potrebno, saj bomo začeli z osnovami in vas korak za korakom vodili v svet goja. Delavnica je brezplačna in primerna za vse starosti. Zaradi omejenega števila mest so zaželene predhodne prijave: [email protected].",
+      "description": "",
       "start": "2026-12-08T16:00:00.000Z",
       "end": "2026-12-08T18:00:00.000Z",
       "allDay": false,
@@ -3264,7 +1884,7 @@
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/go-miselna-igra-go-zveza-slovenije/2026-12-08/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261208T170000/20261208T190000&text=Go%3A%20miselna%20igra%20%E2%80%93%20Go%20zveza%20Slovenije&details=Predznanje+ni+potrebno%2C+saj+bomo+za%C4%8Deli+z+osnovami+in+vas+korak+za+korakom+vodili+v+svet+goja.+Delavnica+je+brezpla%C4%8Dna+in+primerna+za+vse+starosti.+Zaradi+omejenega+%C5%A1tevila+mest+so+za%C5%BEelene+predhodne+prijave%3A+%3Ca+href%3D%22mailto%3Ainfo%40go-zveza.si%22%3Einfo%40go-zveza.si%3C%2Fa%3E.&location=Knji%C5%BEnica%20Otona%20%C5%BDupan%C4%8Di%C4%8Da,%20Kersnikova%20ulica%202,%20Ljubljana,%201000,%20Slovenija&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
@@ -3272,20 +1892,14 @@
         "audience": [
           "Mladi",
           "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
     {
       "id": "bfd4f5f23d92fdf6",
       "title": "Naredi si sam: Vrečka iz blaga",
-      "description": "Na delavnici bomo spoznali šivalni stroj in se naučili osnov šivanja. Izdelali bomo vrečko iz blaga, v katero bomo shranili svojo najljubšo knjigo. Prijavite se lahko prek elektronske pošte [email protected] ali telefona 01 30 85 410.",
+      "description": "",
       "start": "2026-12-08T16:00:00.000Z",
       "end": "2026-12-08T17:30:00.000Z",
       "allDay": false,
@@ -3294,58 +1908,25 @@
       "price": 0,
       "isFree": true,
       "priceText": "Free (library)",
-      "category": "creative",
+      "category": "reading",
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/naredi-si-sam-vrecka-iz-blaga-2/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261208T170000/20261208T183000&text=Naredi%20si%20sam%3A%20Vre%C4%8Dka%20iz%20blaga&details=Na+delavnici+bomo+spoznali+%C5%A1ivalni+stroj+in+se+nau%C4%8Dili+osnov+%C5%A1ivanja.+Izdelali+bomo+vre%C4%8Dko+iz+blaga%2C+v+katero+bomo+shranili+svojo+najljub%C5%A1o+knjigo.%0D%0A%0D%0A%3Cstrong%3EObvezne+so+predhodne+prijave%3C%2Fstrong%3E%0D%0A%0D%0APrijavite+se+lahko+prek+elektronske+po%C5%A1te+%3Ca+href%3D%22mailto%3Apolje%40mklj.si%22%3Epolje%40mklj.si%3C%2Fa%3E+ali+telefona+01+30+85+410.%0D%0A%0D%0A%26nbsp%3B%0D%0A%0D%0A%26nbsp%3B&location=Knji%C5%BEnica%20Polje&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
         "type": "Delavnica",
         "audience": [
-          "Mladi"
-        ]
-      }
-    },
-    {
-      "id": "92f7a5eb8f7da897",
-      "title": "Praznična ustvarjalnica",
-      "description": "Na ustvarjalnici bomo izdelovali unikatne praznične venčke, s katerimi bomo okrasili svoje domove.",
-      "start": "2026-12-08T16:00:00.000Z",
-      "end": "2026-12-08T17:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Grba",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "creative",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/praznicna-ustvarjalnica-4/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261208T170000/20261208T183000&text=Prazni%C4%8Dna%20ustvarjalnica&details=Na+ustvarjalnici+bomo+izdelovali+unikatne+prazni%C4%8Dne+ven%C4%8Dke%2C+s+katerimi+bomo+okrasili+svoje+domove.%0D%0A%3Cdiv%3E%0D%0A%0D%0ADelavnico+vodi+Mateja+Herbst.%0D%0A%0D%0APrijava%3A+v+knji%C5%BEnici%2C+na+%3Cstrong%3E01+308+57+80%3C%2Fstrong%3E+ali+na+%3Ca+href%3D%22mailto%3Agrba%40mklj.si%22%3E%3Cstrong%3Egrba%40mklj.si%3C%2Fstrong%3E%3C%2Fa%3E.%0D%0A%0D%0A%3C%2Fdiv%3E&location=Knji%C5%BEnica%20Grba&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Otroci",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Predšolski otroci (2-6)",
-          "Tujci",
           "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
     {
       "id": "29966d60acd533cf",
       "title": "Šah v knjižnici",
-      "description": "Vas zanima šah? Pridružite se nam v knjižnici in odigrajte partijo z mednarodnim šahovskim mojstrom. Delavnico bo vodil Niko Praznik, mednarodni šahovski mojster.",
+      "description": "",
       "start": "2026-12-08T16:00:00.000Z",
       "end": "2026-12-08T17:00:00.000Z",
       "allDay": false,
@@ -3364,15 +1945,7 @@
       "tags": {
         "type": "Delavnica",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -3397,77 +1970,9 @@
       "series": null
     },
     {
-      "id": "3f846ac7a0e51944",
-      "title": "Jelenček Srečko – Zavod Frnikola",
-      "description": "December je pred vrati in jelenček Srečko se odloči, da bo postal praznični pomočnik! Želi si postati jelenček Rudolf! Ta je namreč najmočnejši, najboljši, najhitrejši, najlepši in ima najbolj kosmat repek. Toda kaj, ko Srečko nima ne najbolj kosmatega repka, kaj šele…",
-      "start": "2026-12-08T17:00:00.000Z",
-      "end": "2026-12-08T18:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Dobrova",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/jelencek-srecko-zavod-frnikola-2/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Gledališka predstava",
-        "audience": [
-          "Družine",
-          "Otroci",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)"
-        ]
-      }
-    },
-    {
-      "id": "278560027b01c081",
-      "title": "Novoletna predstava Jelenček Srečko",
-      "description": "December je pred vrati in jelenček Srečko se odloči, da bo postal praznični pomočnik! Želi si postati jelenček Rudolf. Ta je namreč najmočnejši, najboljši, najhitrejši, najlepši in ima najbolj kosmat repek. Toda kaj, ko Srečko nima ne najbolj kosmatega repka, kaj šele…",
-      "start": "2026-12-08T17:00:00.000Z",
-      "end": "2026-12-08T18:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Dobrova",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/novoletna-predstava-jelencek-srecko/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261208T180000/20261208T190000&text=Novoletna%20predstava%20Jelen%C4%8Dek%20Sre%C4%8Dko&details=December+je+pred+vrati+in+jelen%C4%8Dek+Sre%C4%8Dko+se+odlo%C4%8Di%2C+da+bo+postal+prazni%C4%8Dni+pomo%C4%8Dnik%21+%C5%BDeli+si+postati+jelen%C4%8Dek+Rudolf.+Ta+je+namre%C4%8D+najmo%C4%8Dnej%C5%A1i%2C+najbolj%C5%A1i%2C+najhitrej%C5%A1i%2C+najlep%C5%A1i+in+ima+najbolj+kosmat+repek.+Toda+kaj%2C+ko+Sre%C4%8Dko+nima+ne+najbolj+kosmatega+repka%2C+kaj+%C5%A1ele+svetle%C4%8Dega+rde%C4%8Dega+noska.+Skozi+vrsto+zabavnih+dogodiv%C5%A1%C4%8Din+skupaj+s+%C5%A1kratkom+in+prijatelji+ugotovi%2C+da+ni+pomembno%2C+kako+smo+videti%2C+temve%C4%8D+%C5%A1teje+tisto%2C+kar+nosimo+v+srcu+in+kar+si+zares+%C5%BEelimo%21%0D%0A%3Cdiv%3E%0D%0A%0D%0AZa+ogled+je+obvezna+predhodna+prijava+v+knji%C5%BEnici.%0D%0A%0D%0A%3C%2Fdiv%3E&location=Knji%C5%BEnica%20Dobrova&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Gledališka predstava",
-        "audience": [
-          "Otroci",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
-        ]
-      }
-    },
-    {
       "id": "c09485fdac0995a4",
       "title": "Pogovori s kritiki: Kaj imajo skupnega mački in kreativno pisanje? – Ana Porenta",
-      "description": "Priročnikov za kreativno pisanje bo na trgu kmalu toliko, kolikor je aktivnih pisateljic in pesnikov. Borijo se za našo pozornost vštric s pobudami, naj že enkrat vendarle nehamo pisati, da lahko to delo prevzamejo formule v oblakih. Kako se torej v poplavi vsega odločiti za…",
+      "description": "",
       "start": "2026-12-08T17:00:00.000Z",
       "end": "2026-12-08T18:30:00.000Z",
       "allDay": false,
@@ -3486,15 +1991,7 @@
       "tags": {
         "type": "Predstavitev knjige",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -3521,14 +2018,7 @@
         "type": "Delavnica",
         "audience": [
           "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -3552,17 +2042,9 @@
       "specialId": null,
       "series": null,
       "tags": {
-        "type": "Pogovor o knjigi",
+        "type": "Bralna skupina",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -3609,7 +2091,7 @@
     {
       "id": "78aa764010ac1f37",
       "title": "Igrive poteze – Matjaž Mohar",
-      "description": "Na druženju se boste spoznali s pravili sodobnih namiznih iger in jih tudi odigrali. Knjižnica ima v svoji zbirki več kot 100 sodobnih namiznih iger in iger s kartami, ki so raznovrstne po težavnosti, tematikah in mehanikah.",
+      "description": "",
       "start": "2026-12-09T15:00:00.000Z",
       "end": "2026-12-09T18:30:00.000Z",
       "allDay": false,
@@ -3630,20 +2112,14 @@
         "audience": [
           "Mladi",
           "Mladi (12-16)",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
     {
       "id": "038047264e6141fd",
       "title": "Družinska novoletna ustvarjalna čajanka – Tina Kušar",
-      "description": "Na delavnici bomo izdelovali unikatne novoletne voščilnice in popili skodelico toplega čaja. Ustvarjali bomo otroci in odrasli, sami ali vsi skupaj.",
+      "description": "",
       "start": "2026-12-09T16:00:00.000Z",
       "end": "2026-12-09T17:30:00.000Z",
       "allDay": false,
@@ -3665,19 +2141,14 @@
           "Družine",
           "Odrasli",
           "Otroci",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)"
+          "Starejši"
         ]
       }
     },
     {
       "id": "c374b0f81cd5ff83",
       "title": "Okraski za jelko – Ružica Babič",
-      "description": "Vabljeni na ustvarjalno druženje v Knjižnico Šentvid, kjer bomo izdelovali unikatne novoletne okraske za praznično jelko. Z volno, papirjem, storži in stiropornimi kroglicami, ki jih bomo okrasili z decoupage tehniko, bomo ustvarjali izvirne praznične dekoracije. Preizkušali…",
+      "description": "",
       "start": "2026-12-09T16:00:00.000Z",
       "end": "2026-12-09T17:00:00.000Z",
       "allDay": false,
@@ -3690,21 +2161,13 @@
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/okraski-za-jelko-marta-bezensek/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261209T170000/20261209T180000&text=Okraski%20za%20jelko%20%E2%80%93%20Ru%C5%BEica%20Babi%C4%8D&details=Vabljeni+na+ustvarjalno+dru%C5%BEenje+v+Knji%C5%BEnico+%C5%A0entvid%2C+kjer+bomo+izdelovali+unikatne+novoletne+okraske+za+prazni%C4%8Dno+jelko.+Z+volno%2C+papirjem%2C+stor%C5%BEi+in+stiropornimi+kroglicami%2C+ki+jih+bomo+okrasili+z+decoupage+tehniko%2C+bomo+ustvarjali+izvirne+prazni%C4%8Dne+dekoracije.+Preizku%C5%A1ali+bomo+razli%C4%8Dne+materiale%2C+tehnike+in+domiselne+ideje+ter+ustvarili+drobne+okraske%2C+ki+bodo+polep%C5%A1ali+prazni%C4%8Dne+dni+in+v+na%C5%A1e+domove+prinesli+toplino%2C+ustvarjalnost+in+prazni%C4%8Dno+%C4%8Darobnost.%0D%0A%0D%0APrijava%3A+%3Ca+href%3D%22mailto%3Aprireditev%40mklj.si%22%3Eprireditev%40mklj.si%3C%2Fa%3E&location=Knji%C5%BEnica%20%C5%A0entvid&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
         "type": "Delavnica",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -3731,7 +2194,7 @@
     {
       "id": "91e13aada3309fb3",
       "title": "Gorsko pašništvo – tradicija, ki živi – Lucija Gartner",
-      "description": "Letošnja tema mednarodnega leta gora je gorsko pašništvo – kakšna je bila in je njihova vloga pri oblikovanju Alp. Bistveni pri tem so tudi gorski pastirji in živali na planinah v gorah. Gostja je diplomirana geografinja in etnologinja s Kmetije Gartner iz Studorja v Bohinju,…",
+      "description": "",
       "start": "2026-12-09T17:00:00.000Z",
       "end": "2026-12-09T18:30:00.000Z",
       "allDay": false,
@@ -3750,15 +2213,7 @@
       "tags": {
         "type": "Pogovor",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -3784,15 +2239,7 @@
       "tags": {
         "type": "Bralna skupina",
         "audience": [
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Mladi"
         ]
       }
     },
@@ -3819,21 +2266,14 @@
         "type": "Pogovor o knjigi",
         "audience": [
           "Odrasli",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
     {
       "id": "5cefae37235017b1",
       "title": "Spoved – Taubi",
-      "description": "Kako postaneš klošar? Zakaj bi si nekdo želel živeti tako? Vse, kar vas zanima ali vznemirja v zvezi s klošarstvom in vašim kritičnim pogledom nanj. Taubi vam bo na voljo na večernem pogovoru z osebnimi pojasnili in s svojo knjigo Spoved (Beletrina, 2026). Takole se v knjigi…",
+      "description": "",
       "start": "2026-12-09T17:00:00.000Z",
       "end": "2026-12-09T18:30:00.000Z",
       "allDay": false,
@@ -3852,15 +2292,7 @@
       "tags": {
         "type": "Predstavitev knjige",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -3886,15 +2318,7 @@
       "tags": {
         "type": "Bralna skupina",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -3918,17 +2342,9 @@
       "specialId": null,
       "series": null,
       "tags": {
-        "type": "Pogovor o knjigi",
+        "type": "Bralna skupina",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -3953,40 +2369,6 @@
       "series": null
     },
     {
-      "id": "0d52e343fbcbdfd0",
-      "title": "Little Summer Studio: Žabe in druge zgodbe. Odprtje razstave ilustracij – Edma",
-      "description": "Edmine ilustracije nas vabijo v svet domišljije, poezije in drobnih zgodb. Žabice raziskujejo ljubljanske kotičke in jih spreminjajo v igrive pravljične prizore. Nočne podobe ob jezeru pripovedujejo o sanjah, tišini in čustvih. Ilustrirane misli v različnih jezikih pa nas…",
-      "start": "2026-12-09T18:30:00.000Z",
-      "end": "2026-12-09T20:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Šiška – pritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/little-summer-studio-zabe-in-druge-zgodbe-odprtje-razstave-ilustracij-edma/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Nastop",
-        "audience": [
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
-        ]
-      }
-    },
-    {
       "id": "cec1aac0b3f28237",
       "title": "Bralna skupina Zalog: Vse silno, popolnoma brez mej",
       "description": "V decembru bo tema našega srečanja izbor avtobiografske kratke proze Zofke Kvedrove, pisateljice, publicistke in borke za pravice žensk.",
@@ -4009,21 +2391,14 @@
         "type": "Bralna skupina",
         "audience": [
           "Odrasli",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
     {
       "id": "ec0f64a55ccb7d38",
       "title": "ChatGPT: Z manj skrbi skozi praznike – Rudi Majerle",
-      "description": "Kako si lahko s ChatGPT olajšamo praznične priprave? Poiskali bomo ideje za primerna darila, sestavili praznični jedilnik in nakupovalni seznam, oblikovali osebna voščila ter načrtovali obisk prazničnih prireditev. Ob praktičnih primerih bomo preizkusili, kako z dobro…",
+      "description": "",
       "start": "2026-12-10T15:00:00.000Z",
       "end": "2026-12-10T16:30:00.000Z",
       "allDay": false,
@@ -4036,21 +2411,14 @@
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/chatgpt-z-manj-skrbi-skozi-praznike-rudi-majerle/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261210T160000/20261210T173000&text=ChatGPT%3A%20Z%20manj%20skrbi%20skozi%20praznike%20%E2%80%93%20Rudi%20Majerle&details=Kako+si+lahko+s+ChatGPT+olaj%C5%A1amo+prazni%C4%8Dne+priprave%3F+Poiskali+bomo+ideje+za+primerna+darila%2C+sestavili+prazni%C4%8Dni+jedilnik+in+nakupovalni+seznam%2C+oblikovali+osebna+vo%C5%A1%C4%8Dila+ter+na%C4%8Drtovali+obisk+prazni%C4%8Dnih+prireditev.+Ob+prakti%C4%8Dnih+primerih+bomo+preizkusili%2C+kako+z+dobro+zasnovanimi+navodili+priti+do+predlogov+in+informacij%2C+ki+nam+prihranijo+%C4%8Das+in+olaj%C5%A1ajo+odlo%C4%8Ditve.%0D%0APrijava%3A+%3Ca+href%3D%22mailto%3Aprireditev%40mklj.si%22%3Eprireditev%40mklj.si%3C%2Fa%3E&location=Knji%C5%BEnica%20Otona%20%C5%BDupan%C4%8Di%C4%8Da,%201.%20nadstropje,%20ra%C4%8Dunalni%C5%A1ka%20u%C4%8Dilnica&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
         "type": "Delavnica",
         "audience": [
           "Odrasli",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
@@ -4077,7 +2445,7 @@
     {
       "id": "e515be0e676ce32a",
       "title": "Družinska novoletna ustvarjalna čajanka – Nataša Kamnikar",
-      "description": "Na delavnici bomo izdelovali unikatne novoletne voščilnice in popili skodelico toplega čaja. Ustvarjali bomo otroci in odrasli, sami ali vsi skupaj.",
+      "description": "",
       "start": "2026-12-10T16:00:00.000Z",
       "end": "2026-12-10T17:30:00.000Z",
       "allDay": false,
@@ -4099,12 +2467,7 @@
           "Družine",
           "Odrasli",
           "Otroci",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)"
+          "Starejši"
         ]
       }
     },
@@ -4129,43 +2492,9 @@
       "series": null
     },
     {
-      "id": "3e759ab762a58cac",
-      "title": "Pisane voščilnice – KUD Galerija C.C.U.",
-      "description": "Na praznični delavnici bomo v različnih likovnih tehnikah izdelovali unikatne voščilnice, ki razveselijo prav vse. Delavnico vodi Mateja Herbst.",
-      "start": "2026-12-10T16:00:00.000Z",
-      "end": "2026-12-10T18:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Polje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "creative",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/pisane-voscilnice-kud-galerija-c-c-u/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Otroci",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
-        ]
-      }
-    },
-    {
       "id": "5b11d6a4b14abb3f",
       "title": "ZAPOLNJENO – Šivanje s šivalnim strojem – Kristina Beganović",
-      "description": "Vabljeni na delavnico šivanja s šivalnim strojem, kjer bomo izdelali bombažno vrečko za v knjižnico ali trgovino. Material in šivalne stroje priskrbi knjižnica, predznanje ni potrebno. Prijava: [email protected]",
+      "description": "",
       "start": "2026-12-10T16:00:00.000Z",
       "end": "2026-12-10T18:00:00.000Z",
       "allDay": false,
@@ -4178,28 +2507,20 @@
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/sivanje-s-sivalnim-strojem-kristina-beganovic-6/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261210T170000/20261210T190000&text=ZAPOLNJENO%20%26%238211%3B%20%C5%A0ivanje%20s%20%C5%A1ivalnim%20strojem%20%E2%80%93%20Kristina%20Beganovi%C4%87&details=Vabljeni+na+delavnico+%C5%A1ivanja+s+%C5%A1ivalnim+strojem%2C+kjer+bomo+izdelali+bomba%C5%BEno+vre%C4%8Dko+za+v+knji%C5%BEnico+ali+trgovino.+Material+in+%C5%A1ivalne+stroje+priskrbi+knji%C5%BEnica%2C+predznanje+ni+potrebno.%0D%0APrijava%3A+%3Ca+href%3D%22mailto%3Arog%40mklj.si%22%3Erog%40mklj.si%3C%2Fa%3E&location=Knji%C5%BEnica%20Rog,%20Trubarjeva%2072,%20Ljubljana,%201000,%20Slovenia&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
         "type": "Delavnica",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
     {
       "id": "3268bcc66da3a660",
       "title": "Ljubljana moje mladosti – Ivan Bratko",
-      "description": "Inženir, raziskovalec, profesor in redni član SAZU dr. Ivan Bratko (rojen leta 1946) že od sedemdesetih let 20. stoletja utira pot razvoju umetne inteligence v slovenskem in mednarodnem prostoru. Leta 1985 je na Fakulteti za računalništvo in informatiko ustanovil Laboratorij za…",
+      "description": "",
       "start": "2026-12-10T17:00:00.000Z",
       "end": "2026-12-10T18:30:00.000Z",
       "allDay": false,
@@ -4220,13 +2541,7 @@
         "audience": [
           "Mladi",
           "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
@@ -4273,7 +2588,7 @@
     {
       "id": "af268b46f7051f5f",
       "title": "Angleška bralna čajanka – Špela Jurak",
-      "description": "Vabljeni na delavnice, na katerih ob čaju beremo angleška besedila in se nato o njih pogovarjamo. Tokrat si bomo zavrteli tudi kakšno lepo pesem, saj bo tema, s katero bomo zaključili koledarsko leto, glasba. Za sodelovanje v pogovoru je potrebno znanje angleščine na ravni B2…",
+      "description": "",
       "start": "2026-12-11T16:00:00.000Z",
       "end": "2026-12-11T17:30:00.000Z",
       "allDay": false,
@@ -4286,21 +2601,14 @@
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/angleska-bralna-cajanka-spela-jurak-28/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261211T170000/20261211T183000&text=Angle%C5%A1ka%20bralna%20%C4%8Dajanka%20%E2%80%93%20%C5%A0pela%20Jurak&details=%3Cp+data-start%3D%2293%22+data-end%3D%22384%22%3EVabljeni+na+delavnice%2C+na+katerih+ob+%C4%8Daju+beremo+angle%C5%A1ka+besedila+in+se+nato+o+njih+pogovarjamo.+Tokrat+si+bomo+zavrteli+tudi+kak%C5%A1no+lepo+pesem%2C+saj+bo+tema%2C+s+katero+bomo+zaklju%C4%8Dili+koledarsko+leto%2C+glasba.+Za+sodelovanje+v+pogovoru+je+potrebno+znanje+angle%C5%A1%C4%8Dine+na+ravni+B2+ali+vi%C5%A1je.%3C%2Fp%3E+%0D%0A%0D%0A%3Cdiv%3E%0D%0A%0D%0APrijava%3A+%3Ca+href%3D%22mailto%3Abezigrad%40mklj.si%22%3Ebezigrad%40mklj.si%3C%2Fa%3E.%0D%0A%0D%0A%3C%2Fdiv%3E&location=Knji%C5%BEnica%20Be%C5%BEigrad,%20podpritli%C4%8Dje&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
         "type": "Delavnica",
         "audience": [
           "Odrasli",
-          "Tujci",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Mladi (12-16)",
-          "Družine"
+          "Tujci"
         ]
       }
     },
@@ -4403,74 +2711,6 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
-    },
-    {
-      "id": "42984a43e7e0bf2b",
-      "title": "Broške",
-      "description": "Iz starih revij bomo izrezali zanimive motive in iz njih ustvarili čisto svojo, unikatno broško. Lahko pa si motiv narišete tudi sami! Z broško si boste lahko okrasili majico ali torbo. Dogodek poteka ob sejmu ARTish v Centru Rog.",
-      "start": "2026-12-12T09:00:00.000Z",
-      "end": "2026-12-12T11:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Rog",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/broske-2/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Družine",
-          "Osnovnošolski otroci (6-15)",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)"
-        ]
-      }
-    },
-    {
-      "id": "e6fbe66be5eea409",
-      "title": "Zaključni kviz Bralnega vlaka",
-      "description": "Pozor, pozor, v soboto, 12. decembra, se bo iskrilo! Napenjale se bodo sive celice, posvečene knjigam in branju! Bi radi tudi sami razdrli kakšno knjižno uganko? Navijali za svojega favorita? Se preprosto pozabavali v dobri družbi drugih knjigožercev ter poklepetali o knjigah…",
-      "start": "2026-12-12T09:00:00.000Z",
-      "end": "2026-12-12T11:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, 3. nadstropje, dvorana",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/zakljucni-kviz-bralnega-vlaka/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Drugo",
-        "audience": [
-          "Družine",
-          "Otroci",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)"
-        ]
-      }
     },
     {
       "id": "d197779c839a78bb",
@@ -4635,7 +2875,7 @@
     {
       "id": "c0439b136e1b1e5c",
       "title": "Windows 11: Kje je moja datoteka? – Rudi Majerle",
-      "description": "Dokumenti, fotografije, računi, recepti… V računalniku se hitro nabere veliko različnih datotek. Kako ločimo datoteko od mape, prepoznamo vrste datotek (npr. PDF in JPG) in najdemo tisto, ki jo iščemo? Na delavnici bomo v Windows 11 ustvarjali mape, iskali, kopirali in…",
+      "description": "",
       "start": "2026-12-14T09:00:00.000Z",
       "end": "2026-12-14T11:00:00.000Z",
       "allDay": false,
@@ -4644,25 +2884,18 @@
       "price": 0,
       "isFree": true,
       "priceText": "Free (library)",
-      "category": "culinary",
+      "category": "reading",
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/windows-11-kje-je-moja-datoteka-rudi-majerle/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261214T100000/20261214T120000&text=Windows%2011%3A%20Kje%20je%20moja%20datoteka%3F%20%E2%80%93%20Rudi%20Majerle&details=Dokumenti%2C+fotografije%2C+ra%C4%8Duni%2C+recepti%E2%80%A6+V+ra%C4%8Dunalniku+se+hitro+nabere+veliko+razli%C4%8Dnih+datotek.+Kako+lo%C4%8Dimo+datoteko+od+mape%2C+prepoznamo+vrste+datotek+%28npr.+PDF+in+JPG%29+in+najdemo+tisto%2C+ki+jo+i%C5%A1%C4%8Demo%3F+Na+delavnici+bomo+v+Windows+11+ustvarjali+mape%2C+iskali%2C+kopirali+in+preimenovali+datoteke+ter+spoznali+%C5%A1e+ve%C4%8D+uporabnih+nasvetov+in+trikov+za+u%C4%8Dinkovitej%C5%A1e+delo.%0D%0APrijava%3A+%3Ca+href%3D%22mailto%3Aprireditev%40mklj.si%22%3Eprireditev%40mklj.si%3C%2Fa%3E&location=Knji%C5%BEnica%20Otona%20%C5%BDupan%C4%8Di%C4%8Da,%201.%20nadstropje,%20ra%C4%8Dunalni%C5%A1ka%20u%C4%8Dilnica&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
         "type": "Delavnica",
         "audience": [
           "Odrasli",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
@@ -4689,7 +2922,7 @@
     {
       "id": "e3c1b075f461d3cc",
       "title": "Okraski za novoletno jelko – Ružica Babič",
-      "description": "Na ustvarjalni delavnici bomo iz volne, papirja, storžev in stiropornih kroglic z decoupage tehniko izdelovali unikatne novoletne okraske. S kančkom domišljije in ustvarjalnosti bomo ustvarili čudovite praznične dekoracije, ki bodo v dom prinesle toplino, domačnost in čarobnost.",
+      "description": "",
       "start": "2026-12-14T15:00:00.000Z",
       "end": "2026-12-14T17:00:00.000Z",
       "allDay": false,
@@ -4702,28 +2935,20 @@
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/okraski-za-novoletno-jelko-ruzica-babic-2/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261214T160000/20261214T180000&text=Okraski%20za%20novoletno%20jelko%20%E2%80%93%20Ru%C5%BEica%20Babi%C4%8D&details=Na+ustvarjalni+delavnici+bomo+iz+volne%2C+papirja%2C+stor%C5%BEev+in+stiropornih+kroglic+z+decoupage+tehniko+izdelovali+unikatne+novoletne+okraske.+S+kan%C4%8Dkom+domi%C5%A1ljije+in+ustvarjalnosti+bomo+ustvarili+%C4%8Dudovite+prazni%C4%8Dne+dekoracije%2C+ki+bodo+v+dom+prinesle+toplino%2C+doma%C4%8Dnost+in+%C4%8Darobnost.%0D%0A%0D%0APrijava%3A+%3Ca+href%3D%22mailto%3Aprireditev%40mklj.si%22%3Eprireditev%40mklj.si%3C%2Fa%3E%0D%0A%0D%0A%26nbsp%3B&location=Knji%C5%BEnica%20Otona%20%C5%BDupan%C4%8Di%C4%8Da,%20podpritli%C4%8Dje&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
         "type": "Delavnica",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
     {
       "id": "59f76a74f9fd01d2",
       "title": "Po odpravi suženjstva – Seku M. Condé, Cocou Marius Mensah, Max Zimani in Ana Samobor",
-      "description": "Ob mednarodnem dnevu za odpravo suženjstva Društvo Afriški center in Zavod Global pripravljata večer pogovora, poezije in glasbe. S prepletom umetniškega izražanja in razmisleka bomo obudili spomin na žrtve čezatlantskega zasužnjevanja ter odprli vprašanja zgodovinskega…",
+      "description": "",
       "start": "2026-12-14T15:00:00.000Z",
       "end": "2026-12-14T16:30:00.000Z",
       "allDay": false,
@@ -4742,22 +2967,14 @@
       "tags": {
         "type": "Pogovor",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
     {
       "id": "ca84341a793066a4",
       "title": "Spinozova Etika – Marko Ogris",
-      "description": "Tokratna iztočnica naše diskusije bo temeljno delo novoveškega filozofa Barucha Spinoze, Etika, v katerem v matematični obliki razvije svojo razlago Boga, narave, človeka, uma in čustev. Delo, ki je postavilo temelje modernemu razsvetljenstvu in močno vplivalo na poznejše…",
+      "description": "",
       "start": "2026-12-14T16:30:00.000Z",
       "end": "2026-12-14T18:00:00.000Z",
       "allDay": false,
@@ -4776,22 +2993,14 @@
       "tags": {
         "type": "Predavanje",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
     {
       "id": "51bb6c06ecbc9ed1",
       "title": "Nemški pogovorni klub: Besede brez meja",
-      "description": "Razumete nemško, a vam primanjkuje priložnosti za pogovor? Ostanete brez besed, ko bi radi nekaj povedali? Prav zato vas v Knjižnici Polje vabimo v Nemški pogovorni klub: Besede brez meja, kjer bomo v sproščenem vzdušju osvežili znanje ter nemščini dali nov zagon. Neobremenjeno…",
+      "description": "",
       "start": "2026-12-14T17:00:00.000Z",
       "end": "2026-12-14T18:30:00.000Z",
       "allDay": false,
@@ -4804,28 +3013,21 @@
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/nemski-pogovorni-klub-besede-brez-meja/2026-12-14/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261214T180000/20261214T193000&text=Nem%C5%A1ki%20pogovorni%20klub%3A%20Besede%20brez%20meja&details=Razumete+nem%C5%A1ko%2C+a+vam+primanjkuje+prilo%C5%BEnosti+za+pogovor%3F+Ostanete+brez+besed%2C+ko+bi+radi+nekaj+povedali%3F%0D%0A%0D%0APrav+zato+vas+v+Knji%C5%BEnici+Polje+vabimo+v+Nem%C5%A1ki+pogovorni+klub%3A+Besede+brez+meja%2C+kjer+bomo+v+spro%C5%A1%C4%8Denem+vzdu%C5%A1ju+osve%C5%BEili+znanje+ter+nem%C5%A1%C4%8Dini+dali+nov+zagon.+Neobremenjeno+se+bomo+pogovarjali+o+vsakdanjih+temah+in+re%C4%8Deh%2C+ki+nas+zanimajo.%0D%0A%0D%0ASre%C4%8Danja+so+namenjena+vsem+z+znanjem+nem%C5%A1%C4%8Dine+na+ravni+%3Cstrong%3EB1+ali+ve%C4%8D%3C%2Fstrong%3E%2C+ki+si+%C5%BEelite+ve%C4%8D+prilo%C5%BEnosti+za+pogovor.%0D%0A%0D%0AJezikovni+klub+bo+potekal+vsak+drugi+ponedeljek+ob+18%3A00+%E2%80%93+19%3A30.+Prijave+so+obvezne.%0D%0A%0D%0APrijave+in+informacije%3A%0D%0A-+po+telefonu%3A+01+30+85+410%0D%0A-+elektronska+po%C5%A1ta%3A+polje%40mklj.si%0D%0A%0D%0A%3Cstrong%3EPri%C4%8Dnemo+5.+10.+2026+ob+18%3A00.%3C%2Fstrong%3E&location=Knji%C5%BEnica%20Polje&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
         "type": "Delavnica",
         "audience": [
           "Odrasli",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
     {
       "id": "ad0701d5caf429da",
       "title": "3D pisalo: Praznični okraski izpod naših rok – Rudi Majerle",
-      "description": "Običajno z risanjem ustvarimo sliko na papirju. Kaj pa, če bi lahko svojo risbo prijeli v roke in jo obesili na smrečico? S 3D pisalom bomo odkrivali nov način ustvarjanja, izbirali med številnimi barvami ter risali praznične motive. Z nekaj domišljije bomo preproste črte…",
+      "description": "",
       "start": "2026-12-15T09:00:00.000Z",
       "end": "2026-12-15T10:30:00.000Z",
       "allDay": false,
@@ -4838,28 +3040,21 @@
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/3d-pisalo-praznicni-okraski-izpod-nasih-rok-rudi-majerle/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261215T100000/20261215T113000&text=3D%20pisalo%3A%20Prazni%C4%8Dni%20okraski%20izpod%20na%C5%A1ih%20rok%20%E2%80%93%20Rudi%20Majerle&details=Obi%C4%8Dajno+z+risanjem+ustvarimo+sliko+na+papirju.+Kaj+pa%2C+%C4%8De+bi+lahko+svojo+risbo+prijeli+v+roke+in+jo+obesili+na+smre%C4%8Dico%3F+S+3D+pisalom+bomo+odkrivali+nov+na%C4%8Din+ustvarjanja%2C+izbirali+med+%C5%A1tevilnimi+barvami+ter+risali+prazni%C4%8Dne+motive.+Z+nekaj+domi%C5%A1ljije+bomo+preproste+%C4%8Drte+spremenili+v+izvirne+okraske%2C+ki+bodo+popestrili+na%C5%A1+prazni%C4%8Dni+dom.%0D%0A%0D%0APrijava%3A+%3Ca+href%3D%22mailto%3Aprireditev%40mklj.si%22%3Eprireditev%40mklj.si%3C%2Fa%3E&location=Knji%C5%BEnica%20Otona%20%C5%BDupan%C4%8Di%C4%8Da,%201.%20nadstropje,%20ra%C4%8Dunalni%C5%A1ka%20u%C4%8Dilnica&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
         "type": "Delavnica",
         "audience": [
           "Odrasli",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
     {
       "id": "95857480034ff392",
       "title": "Jezikovna kavarna – srečanja za priseljence",
-      "description": "Bi radi klepetali v slovenskem jeziku in se naučili nekaj novih besed? Želite vaditi slovenščino in izboljšati govor? Pridite in se pridružite sproščenim pogovorom. Priporočamo zanje slovenščine vsaj na nivoju A1.",
+      "description": "",
       "start": "2026-12-15T10:00:00.000Z",
       "end": "2026-12-15T11:30:00.000Z",
       "allDay": false,
@@ -4879,21 +3074,14 @@
         "type": "Pogovor",
         "audience": [
           "Odrasli",
-          "Tujci",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Mladi (12-16)",
-          "Družine"
+          "Tujci"
         ]
       }
     },
     {
       "id": "c5c794c5e1b97473",
       "title": "Družinska novoletna ustvarjalna čajanka – Flores Oven",
-      "description": "Na delavnici bomo izdelovali unikatne novoletne voščilnice in popili skodelico toplega čaja. Ustvarjali bomo otroci in odrasli, sami ali vsi skupaj.",
+      "description": "",
       "start": "2026-12-15T16:00:00.000Z",
       "end": "2026-12-15T17:30:00.000Z",
       "allDay": false,
@@ -4915,19 +3103,14 @@
           "Družine",
           "Odrasli",
           "Otroci",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)"
+          "Starejši"
         ]
       }
     },
     {
       "id": "558d0795b0cab2f6",
       "title": "Go: miselna igra – Go zveza Slovenije",
-      "description": "Predznanje ni potrebno, saj bomo začeli z osnovami in vas korak za korakom vodili v svet goja. Delavnica je brezplačna in primerna za vse starosti. Zaradi omejenega števila mest so zaželene predhodne prijave: [email protected].",
+      "description": "",
       "start": "2026-12-15T16:00:00.000Z",
       "end": "2026-12-15T18:00:00.000Z",
       "allDay": false,
@@ -4940,7 +3123,7 @@
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/go-miselna-igra-go-zveza-slovenije/2026-12-15/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261215T170000/20261215T190000&text=Go%3A%20miselna%20igra%20%E2%80%93%20Go%20zveza%20Slovenije&details=Predznanje+ni+potrebno%2C+saj+bomo+za%C4%8Deli+z+osnovami+in+vas+korak+za+korakom+vodili+v+svet+goja.+Delavnica+je+brezpla%C4%8Dna+in+primerna+za+vse+starosti.+Zaradi+omejenega+%C5%A1tevila+mest+so+za%C5%BEelene+predhodne+prijave%3A+%3Ca+href%3D%22mailto%3Ainfo%40go-zveza.si%22%3Einfo%40go-zveza.si%3C%2Fa%3E.&location=Knji%C5%BEnica%20Otona%20%C5%BDupan%C4%8Di%C4%8Da,%20Kersnikova%20ulica%202,%20Ljubljana,%201000,%20Slovenija&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
@@ -4948,13 +3131,7 @@
         "audience": [
           "Mladi",
           "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
@@ -4981,7 +3158,7 @@
     {
       "id": "050c8ba0ae05fa25",
       "title": "Gostilne v Ljubljani, kakor so jih opisovali časniki in pisci spominov – Jurij Primožič",
-      "description": "Gostilno pozna vsak. Takšno ali drugačno. Mnogi so pogosti gostje, drugi jih obiščejo le ob posebnih priložnostih. Nekaterim je celo »drugi dom«. O ljubljanskih gostilnah, krčmah, kavarnah, hotelih, izkuhih, vinotočih in drugih postojankah, kjer so se lačni in žejni lahko…",
+      "description": "",
       "start": "2026-12-15T17:00:00.000Z",
       "end": "2026-12-15T18:30:00.000Z",
       "allDay": false,
@@ -5002,20 +3179,14 @@
         "audience": [
           "Mladi",
           "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
     {
       "id": "4ca039a648bc732a",
       "title": "Kako ostati zbran, ko življenje hiti: mini orodja za lažje dni in jasnejši um – Ana Jagrič, Društvo UP",
-      "description": "V svetu, ki od nas nenehno zahteva več, hitreje in bolje, je umirjenost postala ena najdragocenejših veščin. Udeleženci bodo spoznali preproste strategije, ki dvignejo odpornost na stres, umirijo notranji pritisk in ustvarijo prostor za jasnost, stik s sabo in bolj polno…",
+      "description": "",
       "start": "2026-12-15T17:00:00.000Z",
       "end": "2026-12-15T18:30:00.000Z",
       "allDay": false,
@@ -5034,15 +3205,7 @@
       "tags": {
         "type": "Predavanje",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -5068,22 +3231,14 @@
       "tags": {
         "type": "Bralna skupina",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
     {
       "id": "ee3e3aed0b7b3548",
       "title": "KOŽev popcorn: Oče (Otac)",
-      "description": "Vsak tretji torek v mesecu ste vabljeni na pogovor s knjižničarji o izbranem filmu v prijetnem vzdušju Mediateke v Knjižnici Otona Župančiča. Na srečanjih se bomo pogovarjali o izbranem filmu iz mediatečne zbirke Mestne Knjižnice Ljubljana. Na decembrskem srečanju se bomo…",
+      "description": "",
       "start": "2026-12-15T17:00:00.000Z",
       "end": "2026-12-15T18:30:00.000Z",
       "allDay": false,
@@ -5096,21 +3251,14 @@
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/kozev-popcorn-oce-otac/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261215T180000/20261215T193000&text=KO%C5%BDev%20popcorn%3A%20O%C4%8De%20%28Otac%29&details=Vsak+tretji+torek+v+mesecu+ste+vabljeni+na+pogovor+s+knji%C5%BEni%C4%8Darji+o+izbranem+filmu+v+prijetnem+vzdu%C5%A1ju+Mediateke+v+Knji%C5%BEnici+Otona+%C5%BDupan%C4%8Di%C4%8Da.+Na+sre%C4%8Danjih+se+bomo+pogovarjali+o+izbranem+filmu+iz+mediate%C4%8Dne+zbirke+Mestne+Knji%C5%BEnice+Ljubljana.+Na+decembrskem+sre%C4%8Danju+se+bomo+pogovarjali+o+filmu+%3Ca+href%3D%22https%3A%2F%2Fplus.cobiss.net%2Fcobiss%2Fsi%2Fsl%2Fdata%2Fcobib%2F108679683%2Fmkl%22%3EO%C4%8De+%28Otac%29%3C%2Fa%3E%C2%A0re%C5%BEiserja+Srdana+Golubovi%C4%87a.+O%C4%8De+je+zgodba+o+mo%C5%A1kem%2C+ki+mu+zaradi+rev%C5%A1%C4%8Dine+odvzamejo+otroke.+To+je+zgodba+o+pora%C5%BEencu%2C+izob%C4%8Dencu+in+poni%C5%BEanem+%C4%8Dloveku%2C+ki+se+pe%C5%A1+odpravi+iz+svoje+vasi+na+jugu+Srbije+do+glavnega+mesta%2C+z+enega+konca+dr%C5%BEave+na+drugega%2C+iz+protesta%2C+dostojanstva+in+obupa.%0D%0A%0D%0AVabljeni+vsi+ljubitelji+filmov%2C+stari+med+18+in+35+let%2C+ki+bi+%C5%BEeleli+svoje+do%C5%BEivetje+in+mnenje+deliti+z+drugimi.+Pred+udele%C5%BEbo+si+film+poglejte.+Prijave+na+sre%C4%8Danje+zbiramo+na%3A+%3Cstrong%3E%3Ca+href%3D%22mailto%3Akoz.popcorn%40mklj.si%22%3Ekoz.popcorn%40mklj.si%3C%2Fa%3E%3C%2Fstrong%3E.%0D%0A%0D%0ASre%C4%8Danje+vodita+Biljana+Makuljevi%C4%87+in+%28Oglejte+si+celoten+opis+dogodek+tukaj%3A+https%3A%2F%2Fwww.mklj.si%2Fdogodek%2Fkozev-popcorn-oce-otac%2F%29&location=Knji%C5%BEnica%20Otona%20%C5%BDupan%C4%8Di%C4%8Da,%20podpritli%C4%8Dje&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
         "type": "Pogovor",
         "audience": [
           "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -5137,21 +3285,14 @@
         "type": "Bralna skupina",
         "audience": [
           "Odrasli",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
     {
       "id": "f81bc3a8362bf174",
       "title": "Sumatra in Sulawesi: Potovanje po divji Indoneziji – Matjaž Corel",
-      "description": "Fotograf in popotnik Matjaž Corel nam bo na tokratnem potopisnem predavanju predstavil idilično Indonezijo, ki je s svojimi več kot 15.000 otoki pravi magnet za ljubitelje tropskih destinacij. Potovanje bomo začeli na divji Sumatri, kjer bomo poiskali orangutane, obiskali…",
+      "description": "",
       "start": "2026-12-15T17:00:00.000Z",
       "end": "2026-12-15T18:00:00.000Z",
       "allDay": false,
@@ -5170,22 +3311,14 @@
       "tags": {
         "type": "Predavanje",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
     {
       "id": "21e8d388d5f5e4c7",
       "title": "Trajnostne ideje za obdarovanje – Marcela Horvat, Ekologi brez meja",
-      "description": "Kako lahko praznične obdarovalne navade spremenimo v bolj trajnostne in zmanjšamo količino odpadkov? Skozi razmislek o vsakodnevnih navadah boste spoznali možnosti za bolj odgovorno ravnanje s predmeti. Pozornost bomo namenili podaljševanju njihove uporabnosti, popravilom ter…",
+      "description": "",
       "start": "2026-12-15T18:00:00.000Z",
       "end": "2026-12-15T19:00:00.000Z",
       "allDay": false,
@@ -5204,15 +3337,7 @@
       "tags": {
         "type": "Predavanje",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -5259,7 +3384,7 @@
     {
       "id": "4e638354d7bdca56",
       "title": "Družinska novoletna ustvarjalna čajanka – Petra Kozjan",
-      "description": "Na delavnici bomo izdelovali unikatne novoletne voščilnice in popili skodelico toplega čaja. Ustvarjali bomo otroci in odrasli, sami ali vsi skupaj.",
+      "description": "",
       "start": "2026-12-16T16:00:00.000Z",
       "end": "2026-12-16T17:30:00.000Z",
       "allDay": false,
@@ -5281,19 +3406,14 @@
           "Družine",
           "Odrasli",
           "Otroci",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)"
+          "Starejši"
         ]
       }
     },
     {
       "id": "a5f1cacbe0d64561",
       "title": "Vključujemo in aktiviramo – Društvo distrofikov Slovenije in Javna agencija za knjigo RS",
-      "description": "Zaključni dogodek projekta Vključujemo in aktiviramo 2 bo namenjen predstavitvi utrinkov in dosežkov delavnic ter skupnemu pregledu ustvarjalne poti, ki smo jo zaznamovali z novimi znanji, idejami, zgodbami in prijetnimi druženji. Obudili bomo spomine na skupne izkušnje in…",
+      "description": "",
       "start": "2026-12-16T16:00:00.000Z",
       "end": "2026-12-16T17:30:00.000Z",
       "allDay": false,
@@ -5312,15 +3432,7 @@
       "tags": {
         "type": "Nastop",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -5366,15 +3478,7 @@
       "tags": {
         "type": "Bralna skupina",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -5421,7 +3525,7 @@
     {
       "id": "4250dffe3aaa461e",
       "title": "Excel: Praznični izdatki pod drobnogledom – Rudi Majerle",
-      "description": "Koliko nas v resnici stanejo prazniki? V Excelu bomo izdelali preglednico za spremljanje prihodkov, izdatkov in prihrankov. Raziskali bomo, kateri stroški nas najbolj presenetijo, kako primerjati načrtovano in dejansko porabo ter kako s pomočjo grafov odkriti, za kaj porabimo…",
+      "description": "",
       "start": "2026-12-17T15:00:00.000Z",
       "end": "2026-12-17T16:30:00.000Z",
       "allDay": false,
@@ -5430,32 +3534,25 @@
       "price": 0,
       "isFree": true,
       "priceText": "Free (library)",
-      "category": "creative",
+      "category": "reading",
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/excel-praznicni-izdatki-pod-drobnogledom-rudi-majerle/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261217T160000/20261217T173000&text=Excel%3A%20Prazni%C4%8Dni%20izdatki%20pod%20drobnogledom%20%E2%80%93%20Rudi%20Majerle&details=Koliko+nas+v+resnici+stanejo+prazniki%3F+V+Excelu+bomo+izdelali+preglednico+za+spremljanje+prihodkov%2C+izdatkov+in+prihrankov.+Raziskali+bomo%2C+kateri+stro%C5%A1ki+nas+najbolj+presenetijo%2C+kako+primerjati+na%C4%8Drtovano+in+dejansko+porabo+ter+kako+s+pomo%C4%8Djo+grafov+odkriti%2C+za+kaj+porabimo+najve%C4%8D.+Uporabno+znanje+za+praznike+kot+tudi+skozi+vse+leto.%0D%0A%0D%0APrijava%3A+%3Ca+href%3D%22mailto%3Aprireditev%40mklj.si%22%3Eprireditev%40mklj.si%3C%2Fa%3E&location=Knji%C5%BEnica%20Otona%20%C5%BDupan%C4%8Di%C4%8Da,%201.%20nadstropje,%20ra%C4%8Dunalni%C5%A1ka%20u%C4%8Dilnica&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
         "type": "Delavnica",
         "audience": [
           "Odrasli",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
     {
       "id": "88e0d79f956ad337",
       "title": "Družinska novoletna ustvarjalna čajanka – Špela Setničar",
-      "description": "Na delavnici bomo izdelovali unikatne novoletne voščilnice in popili skodelico toplega čaja. Ustvarjali bomo otroci in odrasli, sami ali vsi skupaj.",
+      "description": "",
       "start": "2026-12-17T16:00:00.000Z",
       "end": "2026-12-17T17:30:00.000Z",
       "allDay": false,
@@ -5477,19 +3574,14 @@
           "Družine",
           "Odrasli",
           "Otroci",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)"
+          "Starejši"
         ]
       }
     },
     {
       "id": "d05bb869e94928d5",
       "title": "Jezikovna kavarna – pogovori v slovenskem jeziku",
-      "description": "V jezikovni kavarni se srečujemo naravni govorci slovenskega jezika in vsi, katerim slovenščina ni materni jezik. Srečanja bodo dvakrat mesečno ob četrtkih. Pridi in spregovori o vsakdanjih temah. Za udeležbo je potrebno znanje slovenščine vsaj na ravni A1.",
+      "description": "",
       "start": "2026-12-17T16:00:00.000Z",
       "end": "2026-12-17T17:30:00.000Z",
       "allDay": false,
@@ -5508,22 +3600,14 @@
       "tags": {
         "type": "Drugo",
         "audience": [
-          "Tujci",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Mladi (12-16)",
-          "Družine"
+          "Tujci"
         ]
       }
     },
     {
       "id": "a5b85f6be705eca3",
       "title": "Praznično drevo malo drugače",
-      "description": "Izdelali boste trajnostno praznično drevo, ki ne potrebuje zalivanja in bo vaš dom krasilo vse praznike. Preživite večer v prijetni družbi, obkroženi z vonjem po gozdu in praznikih. Končano drevesce boste odnesli domov, kjer mu boste z dodatkom prazničnih lučk in drobnih…",
+      "description": "",
       "start": "2026-12-17T16:00:00.000Z",
       "end": "2026-12-17T17:30:00.000Z",
       "allDay": false,
@@ -5532,25 +3616,17 @@
       "price": 0,
       "isFree": true,
       "priceText": "Free (library)",
-      "category": "creative",
+      "category": "reading",
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/praznicno-drevo-malo-drugace/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261217T170000/20261217T183000&text=Prazni%C4%8Dno%20drevo%20malo%20druga%C4%8De&details=Izdelali+boste+trajnostno+prazni%C4%8Dno+drevo%2C+ki+ne+potrebuje+zalivanja+in+bo+va%C5%A1+dom+krasilo+vse+praznike.+Pre%C5%BEivite+ve%C4%8Der+v+prijetni+dru%C5%BEbi%2C+obkro%C5%BEeni+z+vonjem+po+gozdu+in+praznikih.%0D%0A%3Cdiv%3E%0D%0A%0D%0AKon%C4%8Dano+drevesce+boste+odnesli+domov%2C+kjer+mu+boste+z+dodatkom+prazni%C4%8Dnih+lu%C4%8Dk+in+drobnih+okraskov+vdahnili+pravi+bo%C5%BEi%C4%8Dni+sijaj.%0D%0A%0D%0AZaradi+omejenega+%C5%A1tevila+mest+so+potrebne+prijave+na+e-naslov+%3Ca+href%3D%22mailto%3Afuzine%40mklj.si%22%3E%3Cstrong%3Efuzine%40mklj.si%3C%2Fstrong%3E%3C%2Fa%3E+ali+po+telefonu+%3Cstrong%3E01+308+54+20%3C%2Fstrong%3E.%0D%0A%0D%0ADelavnico+bo+vodila+%3Cstrong%3ESimona+Planteu%3C%2Fstrong%3E.%0D%0A%0D%0A%3C%2Fdiv%3E&location=Knji%C5%BEnica%20Fu%C5%BEine&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
         "type": "Delavnica",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -5596,22 +3672,14 @@
       "tags": {
         "type": "Bralna skupina",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
     {
       "id": "f58f1bd4aad2e2a0",
       "title": "Izgorelost: na polno do praznega? – Matej Lukman",
-      "description": "Kje je meja med običajno utrujenostjo, stresom in izgorelostjo? Kako prepoznati opozorilne znake pri sebi in drugih ter pravočasno ukrepati? Skozi strokovno razlago, življenjske primere in praktične vaje boste spoznali vzroke in znake izgorelosti ter konkretne načine za njeno…",
+      "description": "",
       "start": "2026-12-17T17:00:00.000Z",
       "end": "2026-12-17T18:30:00.000Z",
       "allDay": false,
@@ -5630,22 +3698,14 @@
       "tags": {
         "type": "Delavnica",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
     {
       "id": "dc436d431ea8d12a",
       "title": "Moda, slog in zgodbe življenja – Jožica Brodarič",
-      "description": "Kaj nam moda pove o času, v katerem živimo, in kako se skozi slog izraža posameznikova osebnost? Na pogovornem večeru bomo spoznavali svet mode, oblikovanja in vizualne kulture. Spregovorili bomo o modnih trendih, estetiki, ustvarjalnosti in spremembah v modni industriji ter o…",
+      "description": "",
       "start": "2026-12-17T17:00:00.000Z",
       "end": "2026-12-17T18:30:00.000Z",
       "allDay": false,
@@ -5664,22 +3724,14 @@
       "tags": {
         "type": "Pogovor",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
     {
       "id": "485fade5fc48b4b4",
       "title": "Strip akademija. Oči v stripih – Janez Grm",
-      "description": "Vidike očesa in pogleda v stripu bo skušal premotriti Janez Grm, literarni kritik in komparativist. Oči stripovskih likov služijo ne le komunikaciji z drugimi liki, temveč tudi s stripovskim bralstvom. Kotaleč se med posnemanjem in simboliziranjem, nam sporočajo vse mogoče o…",
+      "description": "",
       "start": "2026-12-17T17:00:00.000Z",
       "end": "2026-12-17T18:30:00.000Z",
       "allDay": false,
@@ -5698,15 +3750,7 @@
       "tags": {
         "type": "Predavanje",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -5733,21 +3777,14 @@
         "type": "Delavnica",
         "audience": [
           "Odrasli",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
     {
       "id": "755cdf07392d1e00",
       "title": "Kdo sem zdaj? – Ciril Frlan",
-      "description": "Vsak človek prej ali slej pride do točke, ko tisto, kar ga je doslej držalo skupaj, ne drži več. Upokojitev, izgorelost, ločitev, izguba bližnjega — prehodi, ki jih ni izbral, a jih mora prehoditi. Ciril Frlan, life coach in spremljevalec na Caminu, je v knjigi Kdo sem zdaj?…",
+      "description": "",
       "start": "2026-12-17T18:00:00.000Z",
       "end": "2026-12-17T19:00:00.000Z",
       "allDay": false,
@@ -5766,15 +3803,7 @@
       "tags": {
         "type": "Predstavitev knjige",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -5800,15 +3829,7 @@
       "tags": {
         "type": "Predavanje",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -5875,7 +3896,7 @@
     {
       "id": "45b96358a6c9aadd",
       "title": "Jezikovna kavarna: pogovori v slovenskem jeziku",
-      "description": "Bi radi klepetali v slovenskem jeziku in se naučili nekaj novih besed? Pridite in se pridružite sproščenim pogovorom, srečujemo se vsak mesec v knjižnici. Priporočamo zanje slovenščine vsaj na ravni A1. Would you like to chat in Slovene and learn some new words? Join us for…",
+      "description": "",
       "start": "2026-12-18T10:00:00.000Z",
       "end": "2026-12-18T11:30:00.000Z",
       "allDay": false,
@@ -5894,15 +3915,7 @@
       "tags": {
         "type": "Pogovor",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -5946,17 +3959,11 @@
       "specialId": null,
       "series": null,
       "tags": {
-        "type": "Pogovor o knjigi",
+        "type": "Bralna skupina",
         "audience": [
           "Mladi",
           "Odrasli",
-          "Tujci",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Mladi (12-16)",
-          "Družine"
+          "Tujci"
         ]
       }
     },
@@ -5983,7 +3990,7 @@
     {
       "id": "45ab164883a9bd9a",
       "title": "Magija vsakodnevnega življenja 10. Lekcija za mutante – Luka Fekonja",
-      "description": "Cikel predavanj Magija vsakodnevnega življenja temelji na raziskovanju besedil, ki jih morda sami nikoli ne bi izbrali. Ta besedila niso zgolj zgodbe ali teorije, temveč povabila k razmisleku o jeziku, svetu in nas samih. Tokrat bomo nadaljevali branje Psihomagije Alejandra…",
+      "description": "",
       "start": "2026-12-18T16:30:00.000Z",
       "end": "2026-12-18T18:00:00.000Z",
       "allDay": false,
@@ -6002,15 +4009,7 @@
       "tags": {
         "type": "Predavanje",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -6197,7 +4196,7 @@
     {
       "id": "5fbcf4fbc786d7ab",
       "title": "Izdelajmo keramični cvet – Majda Oblak",
-      "description": "Vabljeni na ustvarjalno delavnico, kjer bomo spoznavali čarobni svet oblikovanja gline in izdelali svoj unikaten keramični cvet. Z rokami bomo oblikovali cvetne liste, sestavili cvet in mu dodali osebni pečat z različnimi vzorci in teksturami. Skozi ustvarjalni proces bomo…",
+      "description": "",
       "start": "2026-12-21T15:00:00.000Z",
       "end": "2026-12-21T17:00:00.000Z",
       "allDay": false,
@@ -6210,28 +4209,20 @@
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/izdelajmo-keramicni-cvet-majda-oblak/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261221T160000/20261221T180000&text=Izdelajmo%20kerami%C4%8Dni%20cvet%20%20%E2%80%93%20Majda%20Oblak&details=Vabljeni+na+ustvarjalno+delavnico%2C+kjer+bomo+spoznavali+%C4%8Darobni+svet+oblikovanja+gline+in+izdelali+svoj+unikaten+kerami%C4%8Dni+cvet.+Z+rokami+bomo+oblikovali+cvetne+liste%2C+sestavili+cvet+in+mu+dodali+osebni+pe%C4%8Dat+z+razli%C4%8Dnimi+vzorci+in+teksturami.+Skozi+ustvarjalni+proces+bomo+razvijali+ro%C4%8Dne+spretnosti%2C+domi%C5%A1ljijo+in+ob%C4%8Dutek+za+oblikovanje.+Nastali+bodo+unikatni+cvetovi%2C+ki+bodo+lep+okras+doma.%0D%0A%0D%0APrijava%3A+%3Ca+href%3D%22mailto%3Aprireditev%40mklj.si%22%3Eprireditev%40mklj.si%3C%2Fa%3E&location=Knji%C5%BEnica%20Otona%20%C5%BDupan%C4%8Di%C4%8Da,%20podpritli%C4%8Dje&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
         "type": "Delavnica",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
     {
       "id": "cf8fe841ddf602f1",
       "title": "Vsaka zgodba šteje – izbrana srečanja z Mirelo Smajić",
-      "description": "Vabljene na prijetna mesečna srečanja za ženske priseljenke, kjer bomo ob čaju ali kavi spoznavale druga drugo, ustvarjale varen prostor zaupanja ter si izmenjevale zgodbe, besede, recepte, običaje in spomine. Po navdihu bomo tudi pisale, se pogovarjale, druga drugo spodbujale…",
+      "description": "",
       "start": "2026-12-21T16:00:00.000Z",
       "end": "2026-12-21T17:30:00.000Z",
       "allDay": false,
@@ -6250,6 +4241,7 @@
       "tags": {
         "type": "Drugo",
         "audience": [
+          "Odrasli",
           "Tujci"
         ]
       }
@@ -6275,43 +4267,9 @@
       "series": null
     },
     {
-      "id": "7fb048754937a251",
-      "title": "Šahovska šola za osnovnošolce",
-      "description": "Vabljeni vsi otroci, ki bi se radi naučili igrati šah! Delavnico vodi mednarodni šahovski mojster Niko Praznik.",
-      "start": "2026-12-22T15:30:00.000Z",
-      "end": "2026-12-22T16:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Fužine",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/sahovska-sola-za-osnovnosolce-34/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Osnovnošolski otroci (6-15)",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
-        ]
-      }
-    },
-    {
       "id": "1c340eecc85dbe06",
       "title": "Go: miselna igra – Go zveza Slovenije",
-      "description": "Predznanje ni potrebno, saj bomo začeli z osnovami in vas korak za korakom vodili v svet goja. Delavnica je brezplačna in primerna za vse starosti. Zaradi omejenega števila mest so zaželene predhodne prijave: [email protected].",
+      "description": "",
       "start": "2026-12-22T16:00:00.000Z",
       "end": "2026-12-22T18:00:00.000Z",
       "allDay": false,
@@ -6324,7 +4282,7 @@
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/go-miselna-igra-go-zveza-slovenije/2026-12-22/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261222T170000/20261222T190000&text=Go%3A%20miselna%20igra%20%E2%80%93%20Go%20zveza%20Slovenije&details=Predznanje+ni+potrebno%2C+saj+bomo+za%C4%8Deli+z+osnovami+in+vas+korak+za+korakom+vodili+v+svet+goja.+Delavnica+je+brezpla%C4%8Dna+in+primerna+za+vse+starosti.+Zaradi+omejenega+%C5%A1tevila+mest+so+za%C5%BEelene+predhodne+prijave%3A+%3Ca+href%3D%22mailto%3Ainfo%40go-zveza.si%22%3Einfo%40go-zveza.si%3C%2Fa%3E.&location=Knji%C5%BEnica%20Otona%20%C5%BDupan%C4%8Di%C4%8Da,%20Kersnikova%20ulica%202,%20Ljubljana,%201000,%20Slovenija&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
@@ -6332,20 +4290,14 @@
         "audience": [
           "Mladi",
           "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
     {
       "id": "5cd20e833157397d",
       "title": "Šah v knjižnici",
-      "description": "Vas zanima šah? Pridružite se nam v knjižnici in odigrajte partijo z mednarodnim šahovskim mojstrom. Delavnico bo vodil Niko Praznik, mednarodni šahovski mojster.",
+      "description": "",
       "start": "2026-12-22T16:00:00.000Z",
       "end": "2026-12-22T17:00:00.000Z",
       "allDay": false,
@@ -6364,15 +4316,7 @@
       "tags": {
         "type": "Delavnica",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -6399,7 +4343,7 @@
     {
       "id": "3cced22fdcdcf26a",
       "title": "Tarok v knjižnici",
-      "description": "Tarok je družabna miselna igra, ki izvira iz Italije in sega v prvo polovico 15. stoletja. Na srečanjih bomo spoznali osnove igre, pridobljeno znanje pa nadgradili z igranjem v prijetni družbi.",
+      "description": "",
       "start": "2026-12-22T17:00:00.000Z",
       "end": "2026-12-22T18:30:00.000Z",
       "allDay": false,
@@ -6419,14 +4363,7 @@
         "type": "Delavnica",
         "audience": [
           "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -6453,7 +4390,7 @@
     {
       "id": "eb15208775d27abb",
       "title": "Igrive poteze – Matjaž Mohar",
-      "description": "Na druženju se boste spoznali s pravili sodobnih namiznih iger in jih tudi odigrali. Knjižnica ima v svoji zbirki več kot 100 sodobnih namiznih iger in iger s kartami, ki so raznovrstne po težavnosti, tematikah in mehanikah.",
+      "description": "",
       "start": "2026-12-23T15:00:00.000Z",
       "end": "2026-12-23T18:30:00.000Z",
       "allDay": false,
@@ -6474,13 +4411,7 @@
         "audience": [
           "Mladi",
           "Mladi (12-16)",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -6707,7 +4638,7 @@
     {
       "id": "47e02272a9db29a2",
       "title": "Go: miselna igra – Go zveza Slovenije",
-      "description": "Predznanje ni potrebno, saj bomo začeli z osnovami in vas korak za korakom vodili v svet goja. Delavnica je brezplačna in primerna za vse starosti. Zaradi omejenega števila mest so zaželene predhodne prijave: [email protected].",
+      "description": "",
       "start": "2026-12-29T16:00:00.000Z",
       "end": "2026-12-29T18:00:00.000Z",
       "allDay": false,
@@ -6720,7 +4651,7 @@
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/go-miselna-igra-go-zveza-slovenije/2026-12-29/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261229T170000/20261229T190000&text=Go%3A%20miselna%20igra%20%E2%80%93%20Go%20zveza%20Slovenije&details=Predznanje+ni+potrebno%2C+saj+bomo+za%C4%8Deli+z+osnovami+in+vas+korak+za+korakom+vodili+v+svet+goja.+Delavnica+je+brezpla%C4%8Dna+in+primerna+za+vse+starosti.+Zaradi+omejenega+%C5%A1tevila+mest+so+za%C5%BEelene+predhodne+prijave%3A+%3Ca+href%3D%22mailto%3Ainfo%40go-zveza.si%22%3Einfo%40go-zveza.si%3C%2Fa%3E.&location=Knji%C5%BEnica%20Otona%20%C5%BDupan%C4%8Di%C4%8Da,%20Kersnikova%20ulica%202,%20Ljubljana,%201000,%20Slovenija&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
@@ -6728,13 +4659,7 @@
         "audience": [
           "Mladi",
           "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
@@ -6961,7 +4886,7 @@
     {
       "id": "01071df1916762ea",
       "title": "Go: miselna igra – Go zveza Slovenije",
-      "description": "Predznanje ni potrebno, saj bomo začeli z osnovami in vas korak za korakom vodili v svet goja. Delavnica je brezplačna in primerna za vse starosti. Zaradi omejenega števila mest so zaželene predhodne prijave: [email protected].",
+      "description": "",
       "start": "2027-01-05T16:00:00.000Z",
       "end": "2027-01-05T18:00:00.000Z",
       "allDay": false,
@@ -6974,7 +4899,7 @@
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/go-miselna-igra-go-zveza-slovenije/2027-01-05/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20270105T170000/20270105T190000&text=Go%3A%20miselna%20igra%20%E2%80%93%20Go%20zveza%20Slovenije&details=Predznanje+ni+potrebno%2C+saj+bomo+za%C4%8Deli+z+osnovami+in+vas+korak+za+korakom+vodili+v+svet+goja.+Delavnica+je+brezpla%C4%8Dna+in+primerna+za+vse+starosti.+Zaradi+omejenega+%C5%A1tevila+mest+so+za%C5%BEelene+predhodne+prijave%3A+%3Ca+href%3D%22mailto%3Ainfo%40go-zveza.si%22%3Einfo%40go-zveza.si%3C%2Fa%3E.&location=Knji%C5%BEnica%20Otona%20%C5%BDupan%C4%8Di%C4%8Da,%20Kersnikova%20ulica%202,%20Ljubljana,%201000,%20Slovenija&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
@@ -6982,13 +4907,7 @@
         "audience": [
           "Mladi",
           "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
@@ -7054,15 +4973,7 @@
       "tags": {
         "type": "Bralna skupina",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -7127,43 +5038,9 @@
       "series": null
     },
     {
-      "id": "2c824ae696130528",
-      "title": "O starki Zimi in njenih pomočnikih – Gledališče Bičikleta",
-      "description": "Starka Zima, ko so jesenski plodovi pobrani in topli puloverji sešiti, pripravlja mrzle, zasnežene in z ledom prekrite zimske dni. Dela je vsako leto zelo veliko, zato si vsakih trideset dni poišče pomoč. Najprej se pri njej zglasi krojač Gruden, nato za delo poprime zidar…",
-      "start": "2027-01-11T16:30:00.000Z",
-      "end": "2027-01-11T17:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Jurij Vega",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/o-starki-zimi-in-njenih-pomocnikih-gledalisce-bicikleta/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Gledališka predstava",
-        "audience": [
-          "Družine",
-          "Otroci",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)"
-        ]
-      }
-    },
-    {
       "id": "bea54d7f73ae601f",
       "title": "Nemški pogovorni klub: Besede brez meja",
-      "description": "Razumete nemško, a vam primanjkuje priložnosti za pogovor? Ostanete brez besed, ko bi radi nekaj povedali? Prav zato vas v Knjižnici Polje vabimo v Nemški pogovorni klub: Besede brez meja, kjer bomo v sproščenem vzdušju osvežili znanje ter nemščini dali nov zagon. Neobremenjeno…",
+      "description": "",
       "start": "2027-01-11T17:00:00.000Z",
       "end": "2027-01-11T18:30:00.000Z",
       "allDay": false,
@@ -7176,28 +5053,21 @@
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/nemski-pogovorni-klub-besede-brez-meja/2027-01-11/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20270111T180000/20270111T193000&text=Nem%C5%A1ki%20pogovorni%20klub%3A%20Besede%20brez%20meja&details=Razumete+nem%C5%A1ko%2C+a+vam+primanjkuje+prilo%C5%BEnosti+za+pogovor%3F+Ostanete+brez+besed%2C+ko+bi+radi+nekaj+povedali%3F%0D%0A%0D%0APrav+zato+vas+v+Knji%C5%BEnici+Polje+vabimo+v+Nem%C5%A1ki+pogovorni+klub%3A+Besede+brez+meja%2C+kjer+bomo+v+spro%C5%A1%C4%8Denem+vzdu%C5%A1ju+osve%C5%BEili+znanje+ter+nem%C5%A1%C4%8Dini+dali+nov+zagon.+Neobremenjeno+se+bomo+pogovarjali+o+vsakdanjih+temah+in+re%C4%8Deh%2C+ki+nas+zanimajo.%0D%0A%0D%0ASre%C4%8Danja+so+namenjena+vsem+z+znanjem+nem%C5%A1%C4%8Dine+na+ravni+%3Cstrong%3EB1+ali+ve%C4%8D%3C%2Fstrong%3E%2C+ki+si+%C5%BEelite+ve%C4%8D+prilo%C5%BEnosti+za+pogovor.%0D%0A%0D%0AJezikovni+klub+bo+potekal+vsak+drugi+ponedeljek+ob+18%3A00+%E2%80%93+19%3A30.+Prijave+so+obvezne.%0D%0A%0D%0APrijave+in+informacije%3A%0D%0A-+po+telefonu%3A+01+30+85+410%0D%0A-+elektronska+po%C5%A1ta%3A+polje%40mklj.si%0D%0A%0D%0A%3Cstrong%3EPri%C4%8Dnemo+5.+10.+2026+ob+18%3A00.%3C%2Fstrong%3E&location=Knji%C5%BEnica%20Polje&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
         "type": "Delavnica",
         "audience": [
           "Odrasli",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
     {
       "id": "0ae8aeb8c99bd9f4",
       "title": "Go: miselna igra – Go zveza Slovenije",
-      "description": "Predznanje ni potrebno, saj bomo začeli z osnovami in vas korak za korakom vodili v svet goja. Delavnica je brezplačna in primerna za vse starosti. Zaradi omejenega števila mest so zaželene predhodne prijave: [email protected].",
+      "description": "",
       "start": "2027-01-12T16:00:00.000Z",
       "end": "2027-01-12T18:00:00.000Z",
       "allDay": false,
@@ -7210,7 +5080,7 @@
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/go-miselna-igra-go-zveza-slovenije/2027-01-12/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20270112T170000/20270112T190000&text=Go%3A%20miselna%20igra%20%E2%80%93%20Go%20zveza%20Slovenije&details=Predznanje+ni+potrebno%2C+saj+bomo+za%C4%8Deli+z+osnovami+in+vas+korak+za+korakom+vodili+v+svet+goja.+Delavnica+je+brezpla%C4%8Dna+in+primerna+za+vse+starosti.+Zaradi+omejenega+%C5%A1tevila+mest+so+za%C5%BEelene+predhodne+prijave%3A+%3Ca+href%3D%22mailto%3Ainfo%40go-zveza.si%22%3Einfo%40go-zveza.si%3C%2Fa%3E.&location=Knji%C5%BEnica%20Otona%20%C5%BDupan%C4%8Di%C4%8Da,%20Kersnikova%20ulica%202,%20Ljubljana,%201000,%20Slovenija&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
@@ -7218,13 +5088,7 @@
         "audience": [
           "Mladi",
           "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
@@ -7251,14 +5115,7 @@
         "type": "Bralna skupina",
         "audience": [
           "Odrasli",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
@@ -7304,15 +5161,7 @@
       "tags": {
         "type": "Razstava",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -7339,7 +5188,7 @@
     {
       "id": "30b35de676fcbe64",
       "title": "Bralna skupina Zalog",
-      "description": "Skupino vodi Mojca Marn. Vabljeni!",
+      "description": "",
       "start": "2027-01-14T08:30:00.000Z",
       "end": "2027-01-14T09:30:00.000Z",
       "allDay": false,
@@ -7359,48 +5208,7 @@
         "type": "Bralna skupina",
         "audience": [
           "Odrasli",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
-        ]
-      }
-    },
-    {
-      "id": "2ea9d1ff848aa74b",
-      "title": "Talismani za srečo – KUD Galerija C.C.U.",
-      "description": "Na ustvarjalnici bomo z recikliranjem lepenke in plute izdelovali amulete v obliki živali in domišljijskih bitij, ki nas bodo razveseljevali in nam prinašali srečo v novem letu. Delavnico vodi Mateja Herbst.",
-      "start": "2027-01-14T16:00:00.000Z",
-      "end": "2027-01-14T18:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Polje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "creative",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/talismani-za-sreco-kud-galerija-c-c-u/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Otroci",
-          "Mladi",
-          "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
@@ -7527,7 +5335,7 @@
     {
       "id": "68eae73d665344e8",
       "title": "Vsaka zgodba šteje – izbrana srečanja z Mirelo Smajić",
-      "description": "Vabljene na prijetna mesečna srečanja za ženske priseljenke, kjer bomo ob čaju ali kavi spoznavale druga drugo, ustvarjale varen prostor zaupanja ter si izmenjevale zgodbe, besede, recepte, običaje in spomine. Po navdihu bomo tudi pisale, se pogovarjale, druga drugo spodbujale…",
+      "description": "",
       "start": "2027-01-18T16:00:00.000Z",
       "end": "2027-01-18T17:30:00.000Z",
       "allDay": false,
@@ -7546,6 +5354,7 @@
       "tags": {
         "type": "Drugo",
         "audience": [
+          "Odrasli",
           "Tujci"
         ]
       }
@@ -7553,7 +5362,7 @@
     {
       "id": "d6106f4e6b77c6b3",
       "title": "Go: miselna igra – Go zveza Slovenije",
-      "description": "Predznanje ni potrebno, saj bomo začeli z osnovami in vas korak za korakom vodili v svet goja. Delavnica je brezplačna in primerna za vse starosti. Zaradi omejenega števila mest so zaželene predhodne prijave: [email protected].",
+      "description": "",
       "start": "2027-01-19T16:00:00.000Z",
       "end": "2027-01-19T18:00:00.000Z",
       "allDay": false,
@@ -7566,7 +5375,7 @@
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/go-miselna-igra-go-zveza-slovenije/2027-01-19/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20270119T170000/20270119T190000&text=Go%3A%20miselna%20igra%20%E2%80%93%20Go%20zveza%20Slovenije&details=Predznanje+ni+potrebno%2C+saj+bomo+za%C4%8Deli+z+osnovami+in+vas+korak+za+korakom+vodili+v+svet+goja.+Delavnica+je+brezpla%C4%8Dna+in+primerna+za+vse+starosti.+Zaradi+omejenega+%C5%A1tevila+mest+so+za%C5%BEelene+predhodne+prijave%3A+%3Ca+href%3D%22mailto%3Ainfo%40go-zveza.si%22%3Einfo%40go-zveza.si%3C%2Fa%3E.&location=Knji%C5%BEnica%20Otona%20%C5%BDupan%C4%8Di%C4%8Da,%20Kersnikova%20ulica%202,%20Ljubljana,%201000,%20Slovenija&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
@@ -7574,20 +5383,14 @@
         "audience": [
           "Mladi",
           "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
     {
       "id": "ec6e5e0c63cf47e3",
       "title": "Naredi si sam: Nakit iz papirja",
-      "description": "Na ustvarjalni delavnici bomo s poslikavo papirnatih trakov ustvarjali prav poseben nakit za vse priložnosti in okuse. Delavnico vodi Simon Drofelnik.",
+      "description": "",
       "start": "2027-01-19T16:00:00.000Z",
       "end": "2027-01-19T17:30:00.000Z",
       "allDay": false,
@@ -7600,13 +5403,14 @@
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/naredi-si-sam-nakit-iz-papirja/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20270119T170000/20270119T183000&text=Naredi%20si%20sam%3A%20Nakit%20iz%20papirja&details=Na+ustvarjalni+delavnici+bomo+s+poslikavo+papirnatih+trakov+ustvarjali+prav+poseben+nakit+za+vse+prilo%C5%BEnosti+in+okuse.+Delavnico+vodi+Simon+Drofelnik.%0D%0A%0D%0AVabljeni+mladi+od+15.+leta+dalje%21%0D%0A%0D%0A%C5%A0tevilo+mest+je+omejeno.+%2810%29%0D%0A%0D%0APrijave+sprejemamo%3A%0D%0A%3Cul%3E%0D%0A+%09%3Cli%3Eosebno+v+Knji%C5%BEnici+Polje%2C%3C%2Fli%3E%0D%0A+%09%3Cli%3Epo+telefonu+01+308+54+10+in%3C%2Fli%3E%0D%0A+%09%3Cli%3Eprek+elektronske+po%C5%A1te%3A+%3Ca+href%3D%22mailto%3Apolje%40mklj.si%22%3Epolje%40mklj.si%3C%2Fa%3E%3C%2Fli%3E%0D%0A%3C%2Ful%3E&location=Knji%C5%BEnica%20Polje&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
         "type": "Delavnica",
         "audience": [
-          "Mladi"
+          "Mladi",
+          "Odrasli"
         ]
       }
     },
@@ -7713,7 +5517,7 @@
     {
       "id": "568064ddb834cf60",
       "title": "Skrita Indonezija: Sumba & Sulawesi – Matjaž Corel",
-      "description": "Matjaž Corel, fotograf in popotnik, vas bo na tokratnem potopisnem predavanju popeljal v osrčje »skrite Indonezije«. Skupaj z njim bomo raziskovali mistični otok Sumba in kulturno bogati Sulavezi. Čaka vas vizualno potovanje med starodavna ljudstva, edinstveno arhitekturo…",
+      "description": "",
       "start": "2027-01-21T18:30:00.000Z",
       "end": "2027-01-21T19:30:00.000Z",
       "allDay": false,
@@ -7732,15 +5536,7 @@
       "tags": {
         "type": "Predavanje",
         "audience": [
-          "Odrasli",
-          "Mladi",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Odrasli"
         ]
       }
     },
@@ -7847,7 +5643,7 @@
     {
       "id": "3f7f19e65130c5e4",
       "title": "Nemški pogovorni klub: Besede brez meja",
-      "description": "Razumete nemško, a vam primanjkuje priložnosti za pogovor? Ostanete brez besed, ko bi radi nekaj povedali? Prav zato vas v Knjižnici Polje vabimo v Nemški pogovorni klub: Besede brez meja, kjer bomo v sproščenem vzdušju osvežili znanje ter nemščini dali nov zagon. Neobremenjeno…",
+      "description": "",
       "start": "2027-01-25T17:00:00.000Z",
       "end": "2027-01-25T18:30:00.000Z",
       "allDay": false,
@@ -7860,28 +5656,21 @@
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/nemski-pogovorni-klub-besede-brez-meja/2027-01-25/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20270125T180000/20270125T193000&text=Nem%C5%A1ki%20pogovorni%20klub%3A%20Besede%20brez%20meja&details=Razumete+nem%C5%A1ko%2C+a+vam+primanjkuje+prilo%C5%BEnosti+za+pogovor%3F+Ostanete+brez+besed%2C+ko+bi+radi+nekaj+povedali%3F%0D%0A%0D%0APrav+zato+vas+v+Knji%C5%BEnici+Polje+vabimo+v+Nem%C5%A1ki+pogovorni+klub%3A+Besede+brez+meja%2C+kjer+bomo+v+spro%C5%A1%C4%8Denem+vzdu%C5%A1ju+osve%C5%BEili+znanje+ter+nem%C5%A1%C4%8Dini+dali+nov+zagon.+Neobremenjeno+se+bomo+pogovarjali+o+vsakdanjih+temah+in+re%C4%8Deh%2C+ki+nas+zanimajo.%0D%0A%0D%0ASre%C4%8Danja+so+namenjena+vsem+z+znanjem+nem%C5%A1%C4%8Dine+na+ravni+%3Cstrong%3EB1+ali+ve%C4%8D%3C%2Fstrong%3E%2C+ki+si+%C5%BEelite+ve%C4%8D+prilo%C5%BEnosti+za+pogovor.%0D%0A%0D%0AJezikovni+klub+bo+potekal+vsak+drugi+ponedeljek+ob+18%3A00+%E2%80%93+19%3A30.+Prijave+so+obvezne.%0D%0A%0D%0APrijave+in+informacije%3A%0D%0A-+po+telefonu%3A+01+30+85+410%0D%0A-+elektronska+po%C5%A1ta%3A+polje%40mklj.si%0D%0A%0D%0A%3Cstrong%3EPri%C4%8Dnemo+5.+10.+2026+ob+18%3A00.%3C%2Fstrong%3E&location=Knji%C5%BEnica%20Polje&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
         "type": "Delavnica",
         "audience": [
           "Odrasli",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
     {
       "id": "3ac37fa526556a50",
       "title": "Go: miselna igra – Go zveza Slovenije",
-      "description": "Predznanje ni potrebno, saj bomo začeli z osnovami in vas korak za korakom vodili v svet goja. Delavnica je brezplačna in primerna za vse starosti. Zaradi omejenega števila mest so zaželene predhodne prijave: [email protected].",
+      "description": "",
       "start": "2027-01-26T16:00:00.000Z",
       "end": "2027-01-26T18:00:00.000Z",
       "allDay": false,
@@ -7894,7 +5683,7 @@
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/go-miselna-igra-go-zveza-slovenije/2027-01-26/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20270126T170000/20270126T190000&text=Go%3A%20miselna%20igra%20%E2%80%93%20Go%20zveza%20Slovenije&details=Predznanje+ni+potrebno%2C+saj+bomo+za%C4%8Deli+z+osnovami+in+vas+korak+za+korakom+vodili+v+svet+goja.+Delavnica+je+brezpla%C4%8Dna+in+primerna+za+vse+starosti.+Zaradi+omejenega+%C5%A1tevila+mest+so+za%C5%BEelene+predhodne+prijave%3A+%3Ca+href%3D%22mailto%3Ainfo%40go-zveza.si%22%3Einfo%40go-zveza.si%3C%2Fa%3E.&location=Knji%C5%BEnica%20Otona%20%C5%BDupan%C4%8Di%C4%8Da,%20Kersnikova%20ulica%202,%20Ljubljana,%201000,%20Slovenija&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "registrationUrl": null,
       "specialId": null,
       "series": null,
       "tags": {
@@ -7902,13 +5691,7 @@
         "audience": [
           "Mladi",
           "Odrasli",
-          "Starejši",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
@@ -7935,14 +5718,7 @@
         "type": "Bralna skupina",
         "audience": [
           "Odrasli",
-          "Starejši",
-          "Mladi",
-          "Osnovnošolski otroci (6-15)",
-          "Otroci",
-          "Predšolski otroci (2-6)",
-          "Tujci",
-          "Mladi (12-16)",
-          "Družine"
+          "Starejši"
         ]
       }
     },
