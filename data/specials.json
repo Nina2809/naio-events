@@ -3,66 +3,6 @@
   "timeZone": "Europe/Ljubljana",
   "specials": [
     {
-      "id": "dc26eadd0018",
-      "title": "34th Young Virtuosi",
-      "kind": "season",
-      "start": "2026-10-01",
-      "end": "2027-04-01",
-      "organizer": "Festival Ljubljana",
-      "venues": [
-        "Križanke"
-      ],
-      "description": "",
-      "url": "https://www.ljubljanafestival.si/en/events/young-virtuosi/34th-young-virtuosi/",
-      "image": null,
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "source": "Festival Ljubljana",
-      "linkedEventIds": [
-        "151f5d159dc08389",
-        "446794df05885561"
-      ]
-    },
-    {
-      "id": "0ef63328a2ee",
-      "title": "Ljubljana Festival Christmas Concerts",
-      "kind": "festival",
-      "start": "2026-11-23",
-      "end": "2026-12-17",
-      "organizer": "Festival Ljubljana",
-      "venues": [
-        "Križanke"
-      ],
-      "description": "",
-      "url": "https://www.ljubljanafestival.si/en/events/festival-ljubljana-christmas-concerts/",
-      "image": null,
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "source": "Festival Ljubljana",
-      "linkedEventIds": [
-        "459561fb5091c6ca",
-        "8b98ae734aa8489d",
-        "219ac2dc943c5b3c",
-        "0b14ba1e1d96134d",
-        "d00d75c5e14edd74",
-        "2d32aa449fa0cfa7",
-        "35cdb74869a98ca1",
-        "a715eae3f933951b",
-        "8c64694c34c3d54a",
-        "bd7a91a7f75557b0",
-        "8e90040e2bdac393",
-        "1c6539384efb0dae",
-        "1ee1185b214d130d",
-        "9fa96630ef4f715b",
-        "ea6d2c1b4586facc",
-        "32ea30d4e149fc35",
-        "cd819dd2da46fd09",
-        "35448f5214a77c43"
-      ]
-    },
-    {
       "id": "cofestival",
       "title": "CoFestival",
       "kind": "festival",
@@ -102,6 +42,7 @@
       "isFree": true,
       "priceText": "Free",
       "source": "specials.curated.json",
+      "groupBy": "venue",
       "linkedEventIds": [
         "3935a52471c575b9"
       ]
@@ -168,27 +109,6 @@
       "priceText": "Price unknown",
       "source": "Center Rog",
       "linkedEventIds": []
-    },
-    {
-      "id": "75d7a476c210",
-      "title": "Kino-uho",
-      "kind": "month",
-      "start": "2026-12-10",
-      "end": "2026-12-30",
-      "organizer": "Slovenska kinoteka",
-      "venues": [
-        "Slovenska kinoteka"
-      ],
-      "description": "",
-      "url": "https://kinoteka.si/cikel/kino-uho-2/",
-      "image": "https://kinoteka.si/wp-content/uploads/2026/11/Birtija-1-e1795589660146.jpg",
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "source": "Slovenska kinoteka",
-      "linkedEventIds": [
-        "ceaee1468474626e"
-      ]
     }
   ]
 }
