@@ -108,6 +108,8 @@ export type Special = {
   priceText: string;
   linkedEventIds: string[];
   source: string;
+  /** "venue": the app groups this special's events by venue (the December squares). */
+  groupBy?: 'venue';
 };
 
 export type Http = {

@@ -6,6 +6,7 @@ import { addDays, dedupe, ljubljanaToday, normalize, WINDOW_DAYS, type Rejection
 import { buildSpecials, validateCurated } from './specials.ts';
 import { adapters } from './sources.ts';
 import { lastScan } from './adapters/mklj.ts';
+import { lastStatus as decemberStatus } from './adapters/december-squares.ts';
 import { rules, rulesHash, RULES_TEXT } from './relevance.ts';
 import { mkljCoverage } from './coverage.ts';
 import { CATEGORIES, type AdapterResult, type NormalizedEvent, type RawSpecial } from './types.ts';
@@ -33,6 +34,7 @@ type SourceReport = {
   dropped: Partial<Record<Rejection, number>>;
   specials: number;
   error?: string;
+  diagnostics?: Record<string, unknown>;
   ms: number;
 };
 
@@ -81,6 +83,7 @@ async function main() {
       report.pagesFetched = client.pages();
       report.ms = Date.now() - started;
       for (const [reason, n] of Object.entries(result.dropped ?? {})) if (n) report.dropped[reason as Rejection] = n;
+      if (result.diagnostics) report.diagnostics = result.diagnostics;
       console.log(`  ${report.ok ? '✓' : '✗'} ${adapter.id} done in ${Math.round(report.ms / 1000)} s`);
       return { adapter, report, result };
     }),
@@ -201,6 +204,8 @@ async function main() {
     excludedByRule,
     specials: { total: specials.length, runningNow: specials.filter((s) => s.start <= today && s.end >= today).length, ...skipped },
     problems,
+    // Short status lines for things that are fine but worth knowing, e.g. "december-squares: waiting for current programme".
+    notices: decemberStatus ? [`december-squares: ${decemberStatus.status}`] : [],
     coverage: coverage ? { mklj: coverage } : {},
     sources: reports,
   };

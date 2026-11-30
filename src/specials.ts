@@ -24,6 +24,8 @@ export type CuratedSpecial = {
   aliases?: string[];
   /** When the dates were last checked, and where. */
   verified?: string;
+  /** "venue": the app lists this special's events grouped by venue (one header per square). */
+  groupBy?: 'venue';
   /** Free text for whoever edits the file next ("usually the first two weeks of June"). */
   note?: string;
 };
@@ -91,6 +93,7 @@ export function buildSpecials(
       image: c.image ?? null,
       ...parsePrice(c.priceText ?? ''),
       source: 'specials.curated.json',
+      ...(c.groupBy === 'venue' ? { groupBy: 'venue' as const } : null),
       aliases: [c.title, ...(c.aliases ?? [])],
     });
   }

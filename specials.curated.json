@@ -11,6 +11,7 @@
     "url": "https://www.ljubljana.si/sl/aktualno/novice/ljubljana-s-prizigom-luci-vstopa-v-praznicni-cas-2",
     "priceText": "Brezplačno",
     "aliases": ["December v Ljubljani", "Praznični december", "Festive Ljubljana"],
+    "groupBy": "venue",
     "verified": "2026-11-29, ljubljana.si news 'Ljubljana s prižigom luči vstopa v praznični čas'"
   },
   {

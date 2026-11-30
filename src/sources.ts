@@ -16,6 +16,7 @@ import { festivalLjubljana } from './adapters/festival-ljubljana.ts';
 import { kinoteka } from './adapters/kinoteka.ts';
 import { mklj } from './adapters/mklj.ts';
 import { stozice } from './adapters/stozice.ts';
+import { decemberSquares } from './adapters/december-squares.ts';
 
 /** Priority order: when two sources list the same event, the earlier one is kept. */
 export const adapters: Adapter[] = [
@@ -36,4 +37,5 @@ export const adapters: Adapter[] = [
   cvetlicarna,
   stozice,
   kinoteka,
+  decemberSquares,
 ];
