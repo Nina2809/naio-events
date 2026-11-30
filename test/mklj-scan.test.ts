@@ -78,3 +78,21 @@ describe('quality gate', () => {
     assert.ok(gate.failures.some((f) => f.startsWith('same event page on 12 dates')), gate.failures.join('\n'));
   });
 });
+
+describe('MKLJ dates from the page itself', () => {
+  it('reads occurrence URLs and JSON-LD start dates, ignoring the page URL date', async () => {
+    const { parseMkljDay } = await import('../src/adapters/mklj.ts');
+    const html = `<html><head><script type="application/ld+json">[{"@context":"http://schema.org","@type":"Event",
+      "name":"Izgorelost","url":"https://www.mklj.si/dogodek/izgorelost-na-polno-do-praznega-matej-lukman/",
+      "startDate":"2026-12-17T18:00:00+01:00"}]</script></head><body><main>
+      ${card('izgorelost-na-polno-do-praznega-matej-lukman', 'Izgorelost: na polno do praznega', '18.00 - 19.30')}
+      <article class="event"><h3><a href="/dogodek/slovenske-pogovorne-ure/2026-12-21/">Slovenske pogovorne ure</a></h3>
+      <span>9.00</span><div class="tags"><span>Delavnica</span> <span>Odrasli, Tujci</span></div></article>
+      </main></body></html>`;
+    const { events } = parseMkljDay(html, '2026-11-30');
+    assert.deepEqual(events.map((e) => [e.title, e.date, e.time, e.dateFromCard]), [
+      ['Izgorelost: na polno do praznega', '2026-12-17', '18:00', true],
+      ['Slovenske pogovorne ure', '2026-12-21', '09:00', true],
+    ]);
+  });
+});

@@ -37,6 +37,11 @@ const AUDIENCE_KEYS = new Map<string, string>([
   ['predsolski otroci', 'Predšolski otroci (2-6)'],
 ]);
 const SEPARATORS = /,|;|·|\||\//;
+/** A date written out with its year ("17. 12. 2026", "17. decembra 2026"); never guesses the year. */
+const fullDate = (text: string) => {
+  const m = /\b\d{1,2}\.\s*(?:\d{1,2}\.|[a-zA-ZčšžČŠŽ]{3,10})\s*\d{4}\b/.exec(text);
+  return m ? parseDate(m[0], '2000-01-01') : null;
+};
 
 /**
  * Links to an event's own page: https://www.mklj.si/dogodek/<slug>/. The previous adapter accepted
@@ -44,7 +49,36 @@ const SEPARATORS = /,|;|·|\||\//;
  * page. That is why "Izgorelost: na polno do praznega" and every other MKLJ event were missing.
  */
 export const isEventLink = (href: string) =>
-  /^\/dogodek\/[^/?#]+\/?(?:[?#].*)?$/.test(href.replace(/^https?:\/\/(?:www\.)?mklj\.si/, ''));
+  /^\/dogodek\/[^/?#]+\/?(?:\d{4}-\d{2}-\d{2}\/?)?(?:[?#].*)?$/.test(href.replace(/^https?:\/\/(?:www\.)?mklj\.si/, ''));
+/** The date in an occurrence URL of a recurring event: /dogodek/<slug>/2026-12-17/. */
+export const occurrenceDate = (url: string) => /\/dogodek\/[^/]+\/(\d{4}-\d{2}-\d{2})\/?(?:[?#]|$)/.exec(url)?.[1] ?? null;
+const normUrl = (url: string) => url.replace(/[?#].*$/, '').replace(/\/?$/, '/');
+
+/**
+ * Event start times from a page's JSON-LD (The Events Calendar writes one schema.org Event per
+ * listed event, and one on each event page): url → { date, time }.
+ */
+export function jsonLdStarts($: CheerioAPI) {
+  const out = new Map<string, { date: string; time: string | null }>();
+  const visit = (node: unknown) => {
+    if (Array.isArray(node)) return node.forEach(visit);
+    if (!node || typeof node !== 'object') return;
+    const n = node as Record<string, unknown>;
+    if (n['@graph']) visit(n['@graph']);
+    const type = n['@type'];
+    const isEvent = type === 'Event' || (Array.isArray(type) && type.includes('Event'));
+    const m = typeof n.startDate === 'string' ? /^(\d{4}-\d{2}-\d{2})(?:T(\d{2}:\d{2}))?/.exec(n.startDate) : null;
+    if (isEvent && m && typeof n.url === 'string') out.set(normUrl(n.url), { date: m[1]!, time: m[2] ?? null });
+  };
+  $('script[type="application/ld+json"]').each((_, el) => {
+    try {
+      visit(JSON.parse($(el).text()));
+    } catch {
+      /* not JSON */
+    }
+  });
+  return out;
+}
 
 /** Visible text with a space between elements, so adjacent tags ("Pogovor", "Odrasli") stay separate words. */
 function spacedText(node: Cheerio<AnyNode>) {
@@ -151,6 +185,7 @@ export type MkljDayStats = { links: number; cards: number };
  */
 export function parseMkljDay(page: string, date: string): { events: MkljCard[]; stats: MkljDayStats } {
   const $ = load(page);
+  const starts = jsonLdStarts($);
   const events = new Map<string, MkljCard>();
   const links = new Set<string>();
   $('a[href]').each((_, a) => {
@@ -176,8 +211,10 @@ export function parseMkljDay(page: string, date: string): { events: MkljCard[]; 
     if (!title) return;
     const tags = found?.tags ?? { typeTag: null, audienceTags: [] };
     const rest = raw.replace(title, ' ');
-    // The card's own date ("pon, 30. 11.", "17. 12. 2026"); the page URL's date is only a fallback.
-    const cardDate = parseDate(rest, date);
+    // The event's own date: occurrence URL, the page's JSON-LD, or a full date on the card.
+    // The page URL's date is only a fallback (it is ignored by the site's list view).
+    const ld = starts.get(normUrl(url));
+    const cardDate = occurrenceDate(url) ?? ld?.date ?? fullDate(rest);
     const venue =
       clean(card.find('[class*="location"], [class*="venue"], [class*="place"], [class*="lokacija"], [class*="branch"]').first().text()) ||
       /((?:Knjižnica|Bralnica) [A-ZČŠŽ][\wčšžćđČŠŽĆĐ.-]+(?: [A-ZČŠŽ][\wčšžćđČŠŽĆĐ.-]+){0,3}|Slovanska knjižnica|Potujoča knjižnica)/.exec(rest)?.[1];
@@ -185,7 +222,7 @@ export function parseMkljDay(page: string, date: string): { events: MkljCard[]; 
       title,
       date: cardDate ?? date,
       dateFromCard: !!cardDate,
-      time: parseTime(rest),
+      time: ld?.time ?? parseTime(rest),
       endTime: parseEndTime(rest),
       venue: venue ? `MKLJ · ${clean(venue)}` : 'Mestna knjižnica Ljubljana',
       ...(tags.typeTag ? { typeTag: tags.typeTag, label: tags.typeTag } : null),
@@ -251,8 +288,10 @@ function labelledFields($: CheerioAPI, root: Cheerio<AnyNode>) {
 }
 
 /** Reads an event page (https://www.mklj.si/dogodek/<slug>/): tags, description, branch/room, facilitator, registration, price. */
-export function parseMkljDetail(page: string, today = new Date().toISOString().slice(0, 10)): MkljDetail {
+export function parseMkljDetail(page: string): MkljDetail {
   const $ = load(page);
+  // Before scripts are stripped below.
+  const ldDate = [...jsonLdStarts($).values()][0] ?? null;
   const main = $('main, article, .entry-content, #content').first();
   const root = main.length ? main : $('body');
   root.find('nav, header, footer, script, style, form, aside').remove();
@@ -274,7 +313,12 @@ export function parseMkljDetail(page: string, today = new Date().toISOString().s
   const paid = /\d+(?:[.,]\d+)?\s*(?:€|eur\b)|kotizacij|vstopnin/i.test(text) && !/brez kotizacije|brezplačn/i.test(text);
   return {
     ...tags,
-    date: parseDate(when, today) ?? parseDate(text, today),
+    // Structured first (JSON-LD, the calendar's start-date markup), then a "Datum:" field with a year.
+    date:
+      ldDate?.date ??
+      (/^\d{4}-\d{2}-\d{2}/.exec($('[class*="start-date"][title], abbr.dtstart[title]').first().attr('title') ?? '')?.[0] ||
+        fullDate(when) ||
+        null),
     description: paragraphs.join(' '),
     venue: field(['Lokacija', 'Prizorišče', 'Kraj']),
     room: field(['Prostor', 'Dvorana', 'Soba']),
@@ -283,7 +327,7 @@ export function parseMkljDetail(page: string, today = new Date().toISOString().s
     ]),
     registration: registrationLink ? absolute(registrationLink, BASE) : field(['Prijave', 'Prijava', 'Obvezne prijave'], 160),
     priceText: paid ? parsePrice(text).priceText : null,
-    time: parseTime(when),
+    time: ldDate?.time ?? parseTime(when),
     endTime: parseEndTime(when),
     series: field(['Cikel', 'Sklop', 'Serija'], 60),
   };
@@ -328,6 +372,10 @@ export type MkljScan = {
   dateLinks: string[];
   /** Cards dropped because no date could be found for them. */
   undated: number;
+  /** The Events Calendar REST API: events read, pages, category names seen, or the error. */
+  api: { events: number; pages: number; categories: string[]; error: string | null };
+  /** Per list page: event links, cards read, new URLs, date range. */
+  listPages: { n: number; links: number; cards: number; fresh: number; from: string | null; to: string | null }[];
 };
 
 export const isBookClubType = (type: string | undefined) => !!type && BOOK_CLUB_TYPES.includes(type);
@@ -394,8 +442,11 @@ export async function scanMklj(
   const scan: MkljScan = {
     events: [], bookClubs: [], days: [], detailPages: 0, failedDays: 0, lastError: '',
     mode: 'day-pages', dayTemplate: null, dateLinks: [], undated: 0,
+    api: { events: 0, pages: 0, categories: [], error: null }, listPages: [],
   };
-  const lastDay = addDays(opts.from, r.horizonDays.bookClubs);
+  // 0. The Events Calendar REST API: authoritative start dates for every occurrence.
+  const api = await readApi(http, opts.from, lastDayFor(opts.from, r), scan);
+  const lastDay = lastDayFor(opts.from, r);
   const seen = new Set<string>();
   const details = new Map<string, MkljDetail | null>();
   const detail = async (url: string) => {
@@ -403,7 +454,7 @@ export async function scanMklj(
     if (scan.detailPages >= MAX_DETAILS) return null;
     scan.detailPages += 1;
     try {
-      const page = parseMkljDetail(await http.text(url), opts.from);
+      const page = parseMkljDetail(await http.text(url));
       details.set(url, page);
       return page;
     } catch {
@@ -418,6 +469,8 @@ export async function scanMklj(
     if (seen.has(card0.url)) return;
     seen.add(card0.url);
     let card = card0;
+    const known = api.get(normUrl(card.url));
+    if (known && !card.dateFromCard) card = { ...card, date: known.date, time: known.time ?? card.time, dateFromCard: true };
     const needsDate = !card.dateFromCard && !pageDateTrusted;
     if (card.incomplete || needsDate || isBookClubType(card.typeTag)) {
       const page = await detail(card.url);
@@ -498,14 +551,100 @@ export async function scanMklj(
         break;
       }
       if (!parsed.events.length) break;
+      const fresh = parsed.events.filter((c) => !seen.has(c.url)).length;
       for (const card of parsed.events) await take(card, false);
       const dated = parsed.events.filter((c) => c.dateFromCard);
+      const days = dated.map((c) => c.date).sort();
+      scan.listPages.push({ n, links: parsed.stats.links, cards: parsed.stats.cards, fresh, from: days[0] ?? null, to: days.at(-1) ?? null });
+      // A page that brings nothing new means the list repeats itself.
+      if (!fresh) break;
       // The list runs by date; three pages past the horizon in a row = done.
       beyond = dated.length && dated.every((c) => c.date > lastDay) ? beyond + 1 : 0;
       if (beyond >= 3 || scan.detailPages >= MAX_DETAILS) break;
     }
   }
+  // 3. Occurrences the API lists but no HTML page showed: build them from the API (+ detail page).
+  for (const [url, start] of api) {
+    if (seen.has(url) || start.date < opts.from || start.date > lastDay) continue;
+    if (start.date > opts.eventsTo && !/bralna|bralni|knjig|krozek|krožek|bere/i.test(url)) continue;
+    if (scan.detailPages >= MAX_DETAILS && !(start.type && start.audience.length)) continue;
+    const card: MkljCard = {
+      title: start.title,
+      date: start.date,
+      time: start.time,
+      endTime: start.endTime,
+      venue: start.venue ? `MKLJ · ${start.venue}` : 'Mestna knjižnica Ljubljana',
+      ...(start.type ? { typeTag: start.type, label: start.type } : null),
+      audienceTags: start.audience,
+      priceText: 'Free (library)',
+      description: start.description,
+      url,
+      incomplete: !start.type || !start.audience.length,
+      dateFromCard: true,
+    };
+    await take(card, true);
+  }
   return scan;
+}
+
+const lastDayFor = (from: string, r: Rules) => addDays(from, r.horizonDays.bookClubs);
+const decode = (html: string) => clean(load(`<p>${html}</p>`)('p').text());
+
+type ApiStart = {
+  date: string;
+  time: string | null;
+  endTime: string | null;
+  title: string;
+  venue: string;
+  description: string;
+  type: string | null;
+  audience: string[];
+};
+/**
+ * Reads https://www.mklj.si/wp-json/tribe/events/v1/events for the window (The Events Calendar's
+ * public REST API). Types and audiences are taken from its categories/tags when they use MKLJ's
+ * names. Any failure just leaves the map empty; the HTML pages still work.
+ */
+async function readApi(http: Http, from: string, to: string, scan: MkljScan) {
+  const out = new Map<string, ApiStart>();
+  const names = new Set<string>();
+  try {
+    for (let n = 1; n <= 80; n++) {
+      const json = await http.json<{ events?: Record<string, unknown>[]; next_rest_url?: string; total_pages?: number }>(
+        `${BASE}/wp-json/tribe/events/v1/events?start_date=${from}%2000:00:00&end_date=${to}%2023:59:59&per_page=50&page=${n}`,
+      );
+      scan.api.pages = n;
+      for (const e of json.events ?? []) {
+        const url = typeof e.url === 'string' ? normUrl(e.url) : '';
+        const m = typeof e.start_date === 'string' ? /^(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2})/.exec(e.start_date) : null;
+        if (!url || !m) continue;
+        const end = typeof e.end_date === 'string' ? /^\d{4}-\d{2}-\d{2} (\d{2}:\d{2})/.exec(e.end_date)?.[1] ?? null : null;
+        const labels = [...((e.categories as { name?: string }[]) ?? []), ...((e.tags as { name?: string }[]) ?? [])]
+          .map((c) => decode(c?.name ?? ''))
+          .filter(Boolean);
+        labels.forEach((l) => names.add(l));
+        const type = labels.map((l) => TYPE_KEYS.get(tagKey(l))).find(Boolean) ?? null;
+        const audience = [...new Set(labels.map((l) => AUDIENCE_KEYS.get(tagKey(l))).filter((a): a is string => !!a))];
+        const venue = e.venue && typeof e.venue === 'object' ? decode(String((e.venue as { venue?: string }).venue ?? '')) : '';
+        out.set(url, {
+          date: m[1]!,
+          time: e.all_day === true ? null : m[2]!,
+          endTime: e.all_day === true ? null : end,
+          title: decode(String(e.title ?? '')),
+          venue,
+          description: decode(String(e.description ?? '')).slice(0, 600),
+          type,
+          audience,
+        });
+      }
+      if (!json.next_rest_url || (json.total_pages && n >= json.total_pages)) break;
+    }
+  } catch (error) {
+    scan.api.error = (error as Error).message.slice(0, 200);
+  }
+  scan.api.events = out.size;
+  scan.api.categories = [...names].slice(0, 40);
+  return out;
 }
 
 /** The last full scan, read by index.ts for book clubs and the coverage report. */
@@ -527,7 +666,10 @@ export const mklj: Adapter = {
     return {
       events: scan.events.filter((e) => !e.incomplete).map(({ incomplete: _i, dateFromCard: _d, ...e }) => e),
       dropped: { parse: scan.events.filter((e) => e.incomplete).length + scan.undated },
-      diagnostics: { mode: scan.mode, dayTemplate: scan.dayTemplate, dateLinks: scan.dateLinks, undated: scan.undated, detailPages: scan.detailPages },
+      diagnostics: {
+        mode: scan.mode, dayTemplate: scan.dayTemplate, api: scan.api, listPages: scan.listPages.slice(0, 20),
+        dateLinks: scan.dateLinks, undated: scan.undated, detailPages: scan.detailPages,
+      },
     };
   },
 };
