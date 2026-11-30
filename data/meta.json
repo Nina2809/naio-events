@@ -4,7 +4,7 @@
   "rulesHash": "fb2d69b8",
   "status": "ok",
   "fetchedAt": "2026-11-30T16:34:35.344Z",
-  "checkedAt": "2026-11-30T16:43:34.030Z",
+  "checkedAt": "2026-11-30T17:39:20.115Z",
   "window": {
     "from": "2026-11-30",
     "to": "2027-01-31"
@@ -56,7 +56,7 @@
   "specials": {
     "total": 5,
     "runningNow": 3,
-    "undated": 17,
+    "undated": 16,
     "past": 1,
     "blocked": 2
   },
@@ -100,7 +100,7 @@
         "duplicate": 1
       },
       "specials": 0,
-      "ms": 443407,
+      "ms": 551147,
       "diagnostics": {
         "mode": "list",
         "dayTemplate": null,
@@ -160,8 +160,8 @@
         "listPages": [
           {
             "n": 1,
-            "links": 73,
-            "cards": 73,
+            "links": 74,
+            "cards": 74,
             "fresh": 6,
             "from": "2026-10-27",
             "to": "2026-12-02"
@@ -170,7 +170,7 @@
             "n": 2,
             "links": 77,
             "cards": 76,
-            "fresh": 9,
+            "fresh": 8,
             "from": "2026-10-27",
             "to": "2026-12-02"
           },
@@ -192,9 +192,9 @@
           },
           {
             "n": 5,
-            "links": 76,
-            "cards": 76,
-            "fresh": 8,
+            "links": 77,
+            "cards": 77,
+            "fresh": 9,
             "from": "2026-10-27",
             "to": "2026-12-03"
           },
@@ -204,7 +204,7 @@
             "cards": 77,
             "fresh": 9,
             "from": "2026-10-27",
-            "to": "2026-12-02"
+            "to": "2026-12-07"
           },
           {
             "n": 7,
@@ -228,7 +228,7 @@
             "cards": 77,
             "fresh": 10,
             "from": "2026-10-27",
-            "to": "2026-12-08"
+            "to": "2026-12-09"
           },
           {
             "n": 10,
@@ -276,7 +276,7 @@
             "cards": 77,
             "fresh": 10,
             "from": "2026-10-27",
-            "to": "2026-12-15"
+            "to": "2026-12-16"
           },
           {
             "n": 16,
@@ -346,17 +346,17 @@
       "url": "https://center-rog.si/program/",
       "ok": true,
       "required": true,
-      "pagesFetched": 27,
-      "found": 24,
+      "pagesFetched": 26,
+      "found": 23,
       "kept": 6,
       "published": 6,
       "dropped": {
-        "price": 8,
+        "price": 7,
         "category": 7,
         "audience": 3
       },
-      "specials": 4,
-      "ms": 43830
+      "specials": 3,
+      "ms": 41330
     },
     {
       "id": "mglc",
@@ -372,7 +372,7 @@
         "category": 3
       },
       "specials": 0,
-      "ms": 6985
+      "ms": 7198
     },
     {
       "id": "mgml",
@@ -388,7 +388,7 @@
         "duplicate": 3
       },
       "specials": 0,
-      "ms": 68543
+      "ms": 68787
     },
     {
       "id": "moderna-galerija",
@@ -405,7 +405,7 @@
         "category": 2
       },
       "specials": 0,
-      "ms": 4155
+      "ms": 3217
     },
     {
       "id": "kersnikova",
@@ -421,7 +421,7 @@
         "window": 23
       },
       "specials": 0,
-      "ms": 2927
+      "ms": 2450
     },
     {
       "id": "etno-muzej",
@@ -435,7 +435,7 @@
       "published": 1,
       "dropped": {},
       "specials": 0,
-      "ms": 33389
+      "ms": 32387
     },
     {
       "id": "ljubljanski-grad",
@@ -452,7 +452,7 @@
         "audience": 7
       },
       "specials": 0,
-      "ms": 2285
+      "ms": 1680
     },
     {
       "id": "cankarjev-dom",
@@ -479,7 +479,7 @@
         "duplicate": 2
       },
       "specials": 0,
-      "ms": 8334
+      "ms": 7761
     },
     {
       "id": "kino-siska",
@@ -495,7 +495,7 @@
         "category": 5
       },
       "specials": 2,
-      "ms": 21480
+      "ms": 20629
     },
     {
       "id": "kinodvor",
@@ -509,7 +509,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 2284,
+      "ms": 1415,
       "error": "HTTP 403 for https://www.kinodvor.org/spored/"
     },
     {
@@ -526,7 +526,7 @@
         "audience": 2
       },
       "specials": 0,
-      "ms": 96879
+      "ms": 96413
     },
     {
       "id": "ljubljana-si",
@@ -542,7 +542,7 @@
         "rule:classical:orkester": 1
       },
       "specials": 0,
-      "ms": 12361
+      "ms": 11604
     },
     {
       "id": "festival-ljubljana",
@@ -559,7 +559,7 @@
         "rule:series:mladi-virtuozi": 4
       },
       "specials": 2,
-      "ms": 40407
+      "ms": 39766
     },
     {
       "id": "cvetlicarna",
@@ -573,7 +573,7 @@
       "published": 12,
       "dropped": {},
       "specials": 0,
-      "ms": 4431
+      "ms": 3586
     },
     {
       "id": "stozice",
@@ -590,7 +590,7 @@
         "audience": 1
       },
       "specials": 0,
-      "ms": 4329
+      "ms": 3628
     },
     {
       "id": "kinoteka",
@@ -606,7 +606,7 @@
         "category": 62
       },
       "specials": 1,
-      "ms": 4528
+      "ms": 3747
     },
     {
       "id": "december-squares",
@@ -620,7 +620,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 7692,
+      "ms": 7051,
       "error": "all 4 December pages failed: HTTP 403 for https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/concerts-at-pogacarjev-trg-square | HTTP 403 for https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-kongresni-trg-square | HTTP 403 for https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg | HTTP 403 for https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/silvestrovanja-na-prostem"
     }
   ]
