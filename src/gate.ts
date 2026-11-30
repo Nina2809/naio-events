@@ -10,6 +10,8 @@ export type GateResult = {
   counts: Record<string, number>;
 };
 
+/** More dates than this for one event URL fails the gate. */
+const MAX_DATES_PER_URL = 10;
 const SOURCE_IDS: Record<string, string> = { 'Mestna knjižnica Ljubljana': 'mklj' };
 
 /**
@@ -36,6 +38,11 @@ export function qualityGate(
       if (!decision.keep) failures.push(`blocked ${decision.reason} in output (${decision.rule}): ${e.title}`);
     }
   }
+  // One event page on many dates means the dates were not read from the source (30 Nov 2026: MKLJ).
+  const datesPerUrl = new Map<string, Set<string>>();
+  for (const e of events) datesPerUrl.set(e.url, (datesPerUrl.get(e.url) ?? new Set()).add(e.start.slice(0, 10)));
+  for (const [url, dates] of datesPerUrl)
+    if (dates.size > MAX_DATES_PER_URL) failures.push(`same event page on ${dates.size} dates (dates not read from the source): ${url}`);
   for (const s of specials) {
     const rule = specialBlockedBy(s.title, s.organizer, r);
     if (rule) failures.push(`blocked special in output (${rule}): ${s.title}`);

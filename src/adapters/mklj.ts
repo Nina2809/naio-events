@@ -1,7 +1,7 @@
 import { load, type Cheerio, type CheerioAPI } from 'cheerio';
 import type { AnyNode, Element } from 'domhandler';
 import type { Adapter, Http, RawEvent } from '../types.ts';
-import { addDays, clean, parseEndTime, parsePrice, parseTime } from '../rules.ts';
+import { addDays, clean, parseDate, parseEndTime, parsePrice, parseTime } from '../rules.ts';
 import { fold, rules, type Rules } from '../relevance.ts';
 import { absolute } from './util.ts';
 
@@ -137,6 +137,8 @@ function cardOf($: CheerioAPI, link: Cheerio<AnyNode>, url: string) {
 
 export type MkljCard = RawEvent & {
   audienceTags: string[];
+  /** True when the date was read from the card itself, not taken from the page URL. */
+  dateFromCard: boolean;
   /** True when the card lacked a tag, so the detail page is needed. */
   incomplete: boolean;
 };
@@ -174,12 +176,15 @@ export function parseMkljDay(page: string, date: string): { events: MkljCard[]; 
     if (!title) return;
     const tags = found?.tags ?? { typeTag: null, audienceTags: [] };
     const rest = raw.replace(title, ' ');
+    // The card's own date ("pon, 30. 11.", "17. 12. 2026"); the page URL's date is only a fallback.
+    const cardDate = parseDate(rest, date);
     const venue =
       clean(card.find('[class*="location"], [class*="venue"], [class*="place"], [class*="lokacija"], [class*="branch"]').first().text()) ||
       /((?:Knjižnica|Bralnica) [A-ZČŠŽ][\wčšžćđČŠŽĆĐ.-]+(?: [A-ZČŠŽ][\wčšžćđČŠŽĆĐ.-]+){0,3}|Slovanska knjižnica|Potujoča knjižnica)/.exec(rest)?.[1];
     events.set(url, {
       title,
-      date,
+      date: cardDate ?? date,
+      dateFromCard: !!cardDate,
       time: parseTime(rest),
       endTime: parseEndTime(rest),
       venue: venue ? `MKLJ · ${clean(venue)}` : 'Mestna knjižnica Ljubljana',
@@ -202,6 +207,8 @@ export function parseMkljDay(page: string, date: string): { events: MkljCard[]; 
 }
 
 export type MkljDetail = Tags & {
+  /** The event's date from its page (YYYY-MM-DD), or null. */
+  date: string | null;
   description: string;
   venue: string | null;
   room: string | null;
@@ -244,7 +251,7 @@ function labelledFields($: CheerioAPI, root: Cheerio<AnyNode>) {
 }
 
 /** Reads an event page (https://www.mklj.si/dogodek/<slug>/): tags, description, branch/room, facilitator, registration, price. */
-export function parseMkljDetail(page: string): MkljDetail {
+export function parseMkljDetail(page: string, today = new Date().toISOString().slice(0, 10)): MkljDetail {
   const $ = load(page);
   const main = $('main, article, .entry-content, #content').first();
   const root = main.length ? main : $('body');
@@ -267,6 +274,7 @@ export function parseMkljDetail(page: string): MkljDetail {
   const paid = /\d+(?:[.,]\d+)?\s*(?:€|eur\b)|kotizacij|vstopnin/i.test(text) && !/brez kotizacije|brezplačn/i.test(text);
   return {
     ...tags,
+    date: parseDate(when, today) ?? parseDate(text, today),
     description: paragraphs.join(' '),
     venue: field(['Lokacija', 'Prizorišče', 'Kraj']),
     room: field(['Prostor', 'Dvorana', 'Soba']),
@@ -285,8 +293,11 @@ export function parseMkljDetail(page: string): MkljDetail {
 export function withDetail(card: MkljCard, detail: MkljDetail): MkljCard {
   const typeTag = card.typeTag ?? detail.typeTag ?? undefined;
   const audienceTags = card.audienceTags.length ? card.audienceTags : detail.audienceTags;
+  const date = card.dateFromCard ? card.date : (detail.date ?? card.date);
   return {
     ...card,
+    date,
+    dateFromCard: card.dateFromCard || !!detail.date,
     ...(typeTag ? { typeTag, label: typeTag } : null),
     audienceTags,
     time: card.time ?? detail.time,
@@ -301,7 +312,7 @@ export function withDetail(card: MkljCard, detail: MkljDetail): MkljCard {
 
 export type MkljDay = { date: string; links: number; cards: number; adult: number };
 export type MkljScan = {
-  /** Every card in the main window (normalize() applies the rules). */
+  /** Every card in the main window, once per URL (normalize() applies the rules). */
   events: MkljCard[];
   /** Adult book-club meetings up to the book-club horizon, with their detail pages. */
   bookClubs: { card: MkljCard; detail: MkljDetail | null }[];
@@ -309,6 +320,14 @@ export type MkljScan = {
   detailPages: number;
   failedDays: number;
   lastError: string;
+  /** How dates were found: a date-specific day URL, or the paginated list with per-card dates. */
+  mode: 'day-pages' | 'list';
+  /** The day URL template that really filters by date (`{date}` = YYYY-MM-DD), if one was found. */
+  dayTemplate: string | null;
+  /** Hrefs on the first page that contain a date (structure only), to help fix the adapter. */
+  dateLinks: string[];
+  /** Cards dropped because no date could be found for them. */
+  undated: number;
 };
 
 export const isBookClubType = (type: string | undefined) => !!type && BOOK_CLUB_TYPES.includes(type);
@@ -316,65 +335,175 @@ const isAdult = (card: MkljCard, r: Rules) => {
   const keep = r.audience.keep.map(tagKey);
   return card.audienceTags.some((t) => keep.includes(tagKey(t)));
 };
-/** At most this many detail pages for cards without tags, so one markup change cannot make a run take an hour. */
-const MAX_TAG_DETAILS = 150;
+/** At most this many detail pages per run, so one markup change cannot make a run take an hour. */
+const MAX_DETAILS = 400;
+const LIST_PAGES = 60;
+
+/** Day-URL formats to try when /dogodki/YYYY-MM-DD/ turns out to ignore the date. */
+export const DAY_TEMPLATES = [
+  `${BASE}/dogodki/{date}/`,
+  `${BASE}/dogodki/?datum={date}`,
+  `${BASE}/dogodki/?date={date}`,
+  `${BASE}/dogodki/?dan={date}`,
+  `${BASE}/dogodki/datum/{date}/`,
+  `${BASE}/dogodki/{y}/{m}/{d}/`,
+  `${BASE}/dogodki/?od={date}&do={date}`,
+];
+export const fillTemplate = (template: string, day: string) => {
+  const [y, m, d] = day.split('-');
+  return template.replaceAll('{date}', day).replaceAll('{y}', y!).replaceAll('{m}', m!).replaceAll('{d}', d!);
+};
+/** Date-bearing hrefs on a page, turned into templates for `day` ("…?datum=2026-12-01" → "…?datum={date}"). */
+export function dateLinkTemplates(page: string, day: string) {
+  const $ = load(page);
+  const [y, m, d] = day.split('-') as [string, string, string];
+  const forms: [string, string][] = [
+    [day, '{date}'],
+    [`${y}/${m}/${d}`, '{y}/{m}/{d}'],
+    [`${d}.${m}.${y}`, '{d}.{m}.{y}'],
+    [`${d}-${m}-${y}`, '{d}-{m}-{y}'],
+  ];
+  const all = new Set<string>();
+  const templates = new Set<string>();
+  $('a[href]').each((_, a) => {
+    const href = absolute($(a).attr('href'), BASE);
+    if (!href.startsWith(BASE) || isEventLink(href)) return;
+    if (/\d{4}-\d{2}-\d{2}|\d{4}\/\d{2}\/\d{2}|\d{1,2}\.\d{1,2}\.\d{4}/.test(href)) all.add(href);
+    for (const [form, slot] of forms) if (href.includes(form)) templates.add(href.replace(form, slot));
+  });
+  return { links: [...all].slice(0, 15), templates: [...templates] };
+}
+const urlSet = (cards: MkljCard[]) => new Set(cards.map((c) => c.url));
+const sameSet = (a: Set<string>, b: Set<string>) => a.size === b.size && [...a].every((x) => b.has(x));
 
 /**
- * Scans day pages from `from`: every event up to `eventsTo`; after that only book clubs, up to the
- * book-club horizon or until `bookClubsStopAfterEmptyDays` days in a row without any event (= the
- * end of the published programme). `bookClubsOnly` is the light hourly scan (bookclubs.yml).
+ * Scans MKLJ from `from`: every event up to `eventsTo`, then book clubs only, up to the book-club
+ * horizon or until `bookClubsStopAfterEmptyDays` days in a row without a new event.
+ *
+ * On 30 Nov 2026 /dogodki/YYYY-MM-DD/ returned the same list for every date, so a page's date is
+ * never trusted alone: the adapter first checks that the next day's page lists different events,
+ * tries other day-URL formats (and date links found on the page), and otherwise pages through the
+ * list (/dogodki/seznam/stran/N/). Each card's own date wins; a card without one gets the date from
+ * its detail page, or is dropped. Every event URL is read once.
  */
 export async function scanMklj(
   http: Http,
   opts: { from: string; eventsTo: string; bookClubsOnly?: boolean },
   r: Rules = rules,
 ): Promise<MkljScan> {
-  const scan: MkljScan = { events: [], bookClubs: [], days: [], detailPages: 0, failedDays: 0, lastError: '' };
-  const lastDay = addDays(opts.from, r.horizonDays.bookClubs);
-  let empty = 0;
-  let tagDetails = 0;
-  const detail = async (url: string) => {
-    scan.detailPages += 1;
-    return parseMkljDetail(await http.text(url));
+  const scan: MkljScan = {
+    events: [], bookClubs: [], days: [], detailPages: 0, failedDays: 0, lastError: '',
+    mode: 'day-pages', dayTemplate: null, dateLinks: [], undated: 0,
   };
-  for (let day = opts.from; day <= lastDay; day = addDays(day, 1)) {
-    let parsed: ReturnType<typeof parseMkljDay>;
+  const lastDay = addDays(opts.from, r.horizonDays.bookClubs);
+  const seen = new Set<string>();
+  const details = new Map<string, MkljDetail | null>();
+  const detail = async (url: string) => {
+    if (details.has(url)) return details.get(url)!;
+    if (scan.detailPages >= MAX_DETAILS) return null;
+    scan.detailPages += 1;
     try {
-      parsed = parseMkljDay(await http.text(`${BASE}/dogodki/${day}/`), day);
-    } catch (error) {
-      scan.failedDays += 1;
-      scan.lastError = (error as Error).message;
-      continue;
+      const page = parseMkljDetail(await http.text(url), opts.from);
+      details.set(url, page);
+      return page;
+    } catch {
+      details.set(url, null);
+      return null;
     }
-    empty = parsed.stats.links ? 0 : empty + 1;
-    if (day > opts.eventsTo && empty >= r.horizonDays.bookClubsStopAfterEmptyDays) break;
-    const inEventWindow = day <= opts.eventsTo && !opts.bookClubsOnly;
-    let adult = 0;
-    for (let card of parsed.events) {
-      // Outside the event window only cards that might be book clubs need their tags.
-      const worth = inEventWindow || !card.typeTag || isBookClubType(card.typeTag);
-      if (card.incomplete && worth && tagDetails < MAX_TAG_DETAILS) {
-        tagDetails += 1;
-        try {
-          card = withDetail(card, await detail(card.url));
-        } catch {
-          /* stays incomplete: counted as a parse error */
+  };
+  const fetchDay = async (template: string, day: string) => parseMkljDay(await http.text(fillTemplate(template, day)), day);
+
+  /** Completes, dates and files one card; returns false when it is outside the scan. */
+  const take = async (card0: MkljCard, pageDateTrusted: boolean) => {
+    if (seen.has(card0.url)) return;
+    seen.add(card0.url);
+    let card = card0;
+    const needsDate = !card.dateFromCard && !pageDateTrusted;
+    if (card.incomplete || needsDate || isBookClubType(card.typeTag)) {
+      const page = await detail(card.url);
+      if (page) card = withDetail(card, page);
+    }
+    if (!card.dateFromCard && !pageDateTrusted) {
+      scan.undated += 1;
+      return;
+    }
+    if (card.date < opts.from || card.date > lastDay) return;
+    if (card.date <= opts.eventsTo && !opts.bookClubsOnly) scan.events.push(card);
+    if (isBookClubType(card.typeTag) && isAdult(card, r)) scan.bookClubs.push({ card, detail: details.get(card.url) ?? null });
+  };
+
+  // 1. Which day URL really filters by date?
+  let first: ReturnType<typeof parseMkljDay> | null = null;
+  try {
+    const page0 = await http.text(fillTemplate(DAY_TEMPLATES[0]!, opts.from));
+    first = parseMkljDay(page0, opts.from);
+    const found = dateLinkTemplates(page0, addDays(opts.from, 1));
+    scan.dateLinks = found.links;
+    const set0 = urlSet(first.events);
+    for (const template of [...DAY_TEMPLATES, ...found.templates]) {
+      try {
+        const next = await fetchDay(template, addDays(opts.from, 1));
+        if (next.stats.links && !sameSet(urlSet(next.events), set0)) {
+          scan.dayTemplate = template;
+          break;
         }
-      }
-      if (isAdult(card, r)) adult += 1;
-      if (inEventWindow) scan.events.push(card);
-      if (isBookClubType(card.typeTag) && isAdult(card, r)) {
-        let page: MkljDetail | null = null;
-        try {
-          page = await detail(card.url);
-          card = withDetail(card, page);
-        } catch {
-          /* keep the card without its details */
-        }
-        scan.bookClubs.push({ card, detail: page });
+      } catch {
+        /* this format does not exist */
       }
     }
-    scan.days.push({ date: day, links: parsed.stats.links, cards: parsed.stats.cards, adult });
+  } catch (error) {
+    scan.failedDays += 1;
+    scan.lastError = (error as Error).message;
+  }
+
+  if (scan.dayTemplate) {
+    // 2a. Day pages: the page's date counts for cards without their own.
+    let empty = 0;
+    for (let day = opts.from; day <= lastDay; day = addDays(day, 1)) {
+      let parsed: ReturnType<typeof parseMkljDay>;
+      try {
+        parsed = await fetchDay(scan.dayTemplate, day);
+      } catch (error) {
+        scan.failedDays += 1;
+        scan.lastError = (error as Error).message;
+        continue;
+      }
+      const fresh = parsed.events.filter((c) => !seen.has(c.url));
+      empty = fresh.length ? 0 : empty + 1;
+      if (day > opts.eventsTo && empty >= r.horizonDays.bookClubsStopAfterEmptyDays) break;
+      const before = scan.events.length;
+      for (const card of parsed.events) await take(card, true);
+      scan.days.push({
+        date: day,
+        links: parsed.stats.links,
+        cards: parsed.stats.cards,
+        adult: scan.events.slice(before).filter((c) => isAdult(c, r)).length,
+      });
+    }
+  } else {
+    // 2b. No date-specific page: today's page, then the paginated list, with per-card dates.
+    scan.mode = 'list';
+    if (first) {
+      for (const card of first.events) await take(card, false);
+      scan.days.push({ date: opts.from, links: first.stats.links, cards: first.stats.cards, adult: 0 });
+    }
+    let beyond = 0;
+    for (let n = 1; n <= LIST_PAGES; n++) {
+      let parsed: ReturnType<typeof parseMkljDay>;
+      try {
+        parsed = parseMkljDay(await http.text(`${BASE}/dogodki/seznam/stran/${n}/`), opts.from);
+      } catch (error) {
+        scan.failedDays += 1;
+        scan.lastError = (error as Error).message;
+        break;
+      }
+      if (!parsed.events.length) break;
+      for (const card of parsed.events) await take(card, false);
+      const dated = parsed.events.filter((c) => c.dateFromCard);
+      // The list runs by date; three pages past the horizon in a row = done.
+      beyond = dated.length && dated.every((c) => c.date > lastDay) ? beyond + 1 : 0;
+      if (beyond >= 3 || scan.detailPages >= MAX_DETAILS) break;
+    }
   }
   return scan;
 }
@@ -394,10 +523,11 @@ export const mklj: Adapter = {
   async fetch(http, window) {
     const scan = await scanMklj(http, { from: window.from, eventsTo: window.to });
     lastScan = scan;
-    if (scan.failedDays && !scan.days.length) throw new Error(`all ${scan.failedDays} day pages failed: ${scan.lastError}`);
+    if (scan.failedDays && !scan.days.length && !scan.events.length) throw new Error(`MKLJ pages failed: ${scan.lastError}`);
     return {
-      events: scan.events.filter((e) => !e.incomplete).map(({ incomplete: _i, ...e }) => e),
-      dropped: { parse: scan.events.filter((e) => e.incomplete).length },
+      events: scan.events.filter((e) => !e.incomplete).map(({ incomplete: _i, dateFromCard: _d, ...e }) => e),
+      dropped: { parse: scan.events.filter((e) => e.incomplete).length + scan.undated },
+      diagnostics: { mode: scan.mode, dayTemplate: scan.dayTemplate, dateLinks: scan.dateLinks, undated: scan.undated, detailPages: scan.detailPages },
     };
   },
 };

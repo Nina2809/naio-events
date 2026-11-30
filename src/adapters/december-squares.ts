@@ -189,7 +189,8 @@ export const decemberSquares: Adapter = {
         }
       }
     }
-    if (errors && errors === pages.length) throw new Error(`all ${errors} December pages failed`);
+    if (errors && errors === pages.length)
+      throw new Error(`all ${errors} December pages failed: ${pages.map((p) => p.status.replace(/^error: /, '')).join(' | ')}`);
     const status = events.size ? 'current programme' : pages.some((p) => p.status === 'waiting') ? 'waiting for current programme' : 'no programme found';
     lastStatus = { status, pages };
     return { events: [...events.values()], diagnostics: { status, pages } };
