@@ -20,7 +20,8 @@
       "priceText": "Price unknown",
       "source": "Festival Ljubljana",
       "linkedEventIds": [
-        "151f5d159dc08389"
+        "151f5d159dc08389",
+        "446794df05885561"
       ]
     },
     {
@@ -41,7 +42,6 @@
       "priceText": "Price unknown",
       "source": "Festival Ljubljana",
       "linkedEventIds": [
-        "c4dcbfb3844a6f98",
         "459561fb5091c6ca",
         "8b98ae734aa8489d",
         "219ac2dc943c5b3c",
@@ -119,7 +119,7 @@
       ],
       "description": "International animated film festival: competition programmes, retrospectives, two exhibitions and seven workshops.",
       "url": "https://www.animateka.si/2026/",
-      "image": null,
+      "image": "https://kinoteka.si/wp-content/uploads/2026/11/animateka-2026_banner_basic_1920x1080-2.jpg",
       "price": null,
       "isFree": false,
       "priceText": "Price unknown",
@@ -168,6 +168,27 @@
       "priceText": "Price unknown",
       "source": "Center Rog",
       "linkedEventIds": []
+    },
+    {
+      "id": "75d7a476c210",
+      "title": "Kino-uho",
+      "kind": "month",
+      "start": "2026-12-10",
+      "end": "2026-12-30",
+      "organizer": "Slovenska kinoteka",
+      "venues": [
+        "Slovenska kinoteka"
+      ],
+      "description": "",
+      "url": "https://kinoteka.si/cikel/kino-uho-2/",
+      "image": "https://kinoteka.si/wp-content/uploads/2026/11/Birtija-1-e1795589660146.jpg",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "source": "Slovenska kinoteka",
+      "linkedEventIds": [
+        "ceaee1468474626e"
+      ]
     }
   ]
 }

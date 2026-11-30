@@ -1,24 +1,24 @@
 {
   "schemaVersion": 2,
   "status": "ok",
-  "fetchedAt": "2026-11-29T20:28:02.127Z",
-  "checkedAt": "2026-11-29T20:28:02.127Z",
+  "fetchedAt": "2026-11-30T04:38:06.235Z",
+  "checkedAt": "2026-11-30T04:38:06.235Z",
   "window": {
-    "from": "2026-11-29",
-    "to": "2027-01-13"
+    "from": "2026-11-30",
+    "to": "2027-01-14"
   },
-  "total": 132,
-  "found": 132,
+  "total": 162,
+  "found": 162,
   "byCategory": {
-    "creative": 7,
-    "culinary": 3,
-    "reading": 52,
-    "concerts": 70
+    "creative": 28,
+    "culinary": 11,
+    "reading": 54,
+    "concerts": 69
   },
   "specials": {
-    "total": 7,
-    "runningNow": 4,
-    "undated": 17,
+    "total": 8,
+    "runningNow": 5,
+    "undated": 16,
     "past": 1
   },
   "problems": [
@@ -37,7 +37,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 96822
+      "ms": 88706
     },
     {
       "id": "center-rog",
@@ -45,17 +45,17 @@
       "url": "https://center-rog.si/program/",
       "ok": true,
       "required": true,
-      "pagesFetched": 27,
-      "found": 24,
+      "pagesFetched": 26,
+      "found": 23,
       "kept": 6,
       "published": 6,
       "dropped": {
-        "price": 7,
-        "category": 8,
+        "price": 8,
+        "category": 6,
         "audience": 3
       },
-      "specials": 4,
-      "ms": 44360
+      "specials": 3,
+      "ms": 42273
     },
     {
       "id": "mglc",
@@ -71,7 +71,7 @@
         "category": 3
       },
       "specials": 0,
-      "ms": 7106
+      "ms": 7063
     },
     {
       "id": "mgml",
@@ -79,15 +79,15 @@
       "url": "https://mgml.si/sl/dogodki/",
       "ok": true,
       "required": true,
-      "pagesFetched": 37,
-      "found": 36,
-      "kept": 36,
-      "published": 33,
+      "pagesFetched": 36,
+      "found": 35,
+      "kept": 35,
+      "published": 32,
       "dropped": {
         "duplicate": 3
       },
       "specials": 0,
-      "ms": 56078
+      "ms": 54502
     },
     {
       "id": "moderna-galerija",
@@ -96,15 +96,15 @@
       "ok": true,
       "required": false,
       "pagesFetched": 2,
-      "found": 6,
+      "found": 5,
       "kept": 2,
       "published": 2,
       "dropped": {
-        "window": 2,
+        "window": 1,
         "category": 2
       },
       "specials": 0,
-      "ms": 4127
+      "ms": 3941
     },
     {
       "id": "kersnikova",
@@ -120,7 +120,7 @@
         "window": 23
       },
       "specials": 0,
-      "ms": 2960
+      "ms": 2594
     },
     {
       "id": "etno-muzej",
@@ -134,7 +134,7 @@
       "published": 1,
       "dropped": {},
       "specials": 0,
-      "ms": 33601
+      "ms": 32904
     },
     {
       "id": "ljubljanski-grad",
@@ -152,7 +152,7 @@
         "window": 1
       },
       "specials": 0,
-      "ms": 2153
+      "ms": 1921
     },
     {
       "id": "cankarjev-dom",
@@ -161,16 +161,16 @@
       "ok": true,
       "required": true,
       "pagesFetched": 4,
-      "found": 88,
-      "kept": 44,
+      "found": 86,
+      "kept": 43,
       "published": 41,
       "dropped": {
-        "category": 40,
+        "category": 39,
         "audience": 4,
-        "duplicate": 3
+        "duplicate": 2
       },
       "specials": 0,
-      "ms": 6523
+      "ms": 6455
     },
     {
       "id": "kino-siska",
@@ -186,7 +186,7 @@
         "category": 2
       },
       "specials": 2,
-      "ms": 15173
+      "ms": 15366
     },
     {
       "id": "kinodvor",
@@ -200,7 +200,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 1822,
+      "ms": 2016,
       "error": "HTTP 403 for https://www.kinodvor.org/spored/"
     },
     {
@@ -210,12 +210,14 @@
       "ok": true,
       "required": false,
       "pagesFetched": 46,
-      "found": 0,
-      "kept": 0,
-      "published": 0,
-      "dropped": {},
+      "found": 25,
+      "kept": 23,
+      "published": 23,
+      "dropped": {
+        "audience": 2
+      },
       "specials": 0,
-      "ms": 70196
+      "ms": 71409
     },
     {
       "id": "ljubljana-si",
@@ -229,7 +231,7 @@
       "published": 6,
       "dropped": {},
       "specials": 0,
-      "ms": 12360
+      "ms": 12047
     },
     {
       "id": "festival-ljubljana",
@@ -243,7 +245,7 @@
       "published": 20,
       "dropped": {},
       "specials": 2,
-      "ms": 37618
+      "ms": 37664
     },
     {
       "id": "cvetlicarna",
@@ -257,7 +259,7 @@
       "published": 10,
       "dropped": {},
       "specials": 0,
-      "ms": 4196
+      "ms": 4600
     },
     {
       "id": "stozice",
@@ -274,7 +276,7 @@
         "audience": 1
       },
       "specials": 0,
-      "ms": 4342
+      "ms": 4237
     },
     {
       "id": "kinoteka",
@@ -283,12 +285,14 @@
       "ok": true,
       "required": false,
       "pagesFetched": 1,
-      "found": 0,
-      "kept": 0,
-      "published": 0,
-      "dropped": {},
-      "specials": 0,
-      "ms": 4043
+      "found": 70,
+      "kept": 8,
+      "published": 8,
+      "dropped": {
+        "category": 62
+      },
+      "specials": 2,
+      "ms": 4697
     }
   ]
 }
