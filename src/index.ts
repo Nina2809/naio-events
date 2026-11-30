@@ -5,6 +5,8 @@ import { counting, http, USER_AGENT } from './http.ts';
 import { addDays, dedupe, ljubljanaToday, normalize, WINDOW_DAYS, type Rejection } from './rules.ts';
 import { buildSpecials, validateCurated } from './specials.ts';
 import { adapters } from './sources.ts';
+import { lastScan } from './adapters/mklj.ts';
+import { mkljCoverage } from './coverage.ts';
 import { CATEGORIES, type AdapterResult, type NormalizedEvent, type RawSpecial } from './types.ts';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -117,6 +119,12 @@ async function main() {
         (r.specials ? ` · specials ${r.specials}` : '') +
         (r.ok ? ` · dropped ${JSON.stringify(r.dropped)}` : ` · ${r.error}`),
     );
+  const coverage = lastScan ? mkljCoverage(lastScan, events, window) : null;
+  if (coverage) {
+    console.log(`\nMKLJ coverage (adult events on the day page vs in the feed): ${coverage.match ? 'match' : 'MISMATCH'}`);
+    for (const d of coverage.sample)
+      console.log(`  ${d.date}  links ${String(d.links).padStart(3)} · cards ${String(d.cards).padStart(3)} · adult on site ${String(d.onSite).padStart(3)} · in feed ${String(d.inFeed).padStart(3)}`);
+  }
   const byCategory = Object.fromEntries(CATEGORIES.map((c) => [c, events.filter((e) => e.category === c).length]));
   console.log(`\n${events.length} events after de-duplication · ${specials.length} specials (${skipped.undated} undated, ${skipped.past} outside the window)`);
   console.log('per category:', byCategory);
@@ -180,6 +188,7 @@ async function main() {
     byCategory,
     specials: { total: specials.length, runningNow: specials.filter((s) => s.start <= today && s.end >= today).length, ...skipped },
     problems,
+    coverage: coverage ? { mklj: coverage } : {},
     sources: reports,
   };
   await writeFile(join(DATA, 'meta.json'), JSON.stringify(meta, null, 2) + '\n');

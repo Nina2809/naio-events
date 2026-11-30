@@ -22,7 +22,7 @@ const event = (id: string, title: string, day: string, specialName?: string): No
   sourceUrl: 'https://example.org',
   url: `https://example.org/${id}`,
   registrationUrl: null,
-  specialId: null,
+  specialId: null, series: null,
   ...(specialName ? { specialName } : null),
 });
 const curated: CuratedSpecial[] = [

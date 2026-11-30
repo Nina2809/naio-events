@@ -1,0 +1,118 @@
+{
+  "$comment": "Relevance rules for an adult aged 25–30 in Ljubljana (UPDATES-2 §0). The scraper, the tests and the NAIO app all read this file; the scraper copies it to data/rules.json. Bump `version` on every change: the app re-filters its saved events when it changes. Keywords are matched case- and diacritics-insensitively at the start of a word (\"filharmoni\" matches \"Filharmonija\", \"filharmonije\").",
+  "version": "2026-11-30.1",
+  "horizonDays": {
+    "events": 62,
+    "bookClubs": 120,
+    "bookClubsStopAfterEmptyDays": 21,
+    "specialsAhead": 60
+  },
+  "audience": {
+    "keep": ["Odrasli", "Mladi"],
+    "keepWhenOnly": ["Tujci"],
+    "block": [
+      "Družine",
+      "Mladi (12-16)",
+      "Otroci",
+      "Osnovnošolski otroci (6-15)",
+      "Predšolski otroci (2-6)",
+      "Starejši"
+    ]
+  },
+  "blockedTypes": ["Ura pravljic", "Igralna ura s knjigo", "Voden obisk knjižnice"],
+  "typeCategories": {
+    "Bralna skupina": "bookclubs",
+    "Pogovor o knjigi": "bookclubs",
+    "Predavanje": "reading",
+    "Pogovor": "reading",
+    "Predstavitev knjige": "reading",
+    "Sprehod z ogledom": "reading",
+    "Delavnica": "workshop",
+    "Projekcija": "reading",
+    "Razstava": "reading",
+    "Nastop": "reading",
+    "Gledališka predstava": "reading",
+    "Drugo": "reading"
+  },
+  "workshopKeywords": {
+    "culinary": ["kuh", "kulinar", "peci", "pece", "peka", "recept", "ferment", "degustac", "cooking", "tasting"],
+    "creative": [
+      "ustvarjaln", "keramik", "risanj", "risb", "slikanj", "akvarel", "sivanj", "kvackanj", "pletenj", "vezenj",
+      "nakit", "kaligraf", "grafik", "linorez", "sitotis", "kolaz", "fotograf", "ilustrac", "izdel", "voscilnic",
+      "okrask", "origami", "papir", "tekstil", "craft", "drawing", "painting", "sewing"
+    ]
+  },
+  "blockedKeywords": [
+    {
+      "id": "classical",
+      "description": "Classical music: orchestras, chamber music, recitals, opera, philharmonic.",
+      "appliesTo": "concerts",
+      "words": [
+        "orkester", "orkestr", "simfoni", "filharmoni", "komorn", "kvartet", "kvintet", "recital",
+        "klavirski vecer", "klavir", "violin", "violoncel", "viola", "opera", "opern", "sopran", "bariton",
+        "baroc", "mladi virtuozi", "young virtuosi", "klasicn", "classical", "symphony", "symphonic",
+        "chamber", "philharmonic", "pihalni orkester", "godba", "godbe", "koncertni atelje",
+        "drustva slovenskih skladateljev", "cellofest"
+      ]
+    },
+    {
+      "id": "school",
+      "description": "Music schools, school and children's choirs.",
+      "appliesTo": "concerts",
+      "words": [
+        "glasbena sola", "glasbene sole", "glasbeni soli", "gs ", "music school", "music atelier", "vocal school",
+        "pevski zbor", "otroski zbor", "mladinski zbor", "zborcek", "osnovnosolc", "primary school", "children's choir"
+      ]
+    }
+  ],
+  "childrenKeywords": [
+    "za otroke", "otrok", "otrosk", "za druzine", "druzinsk", "druzine", "pravljic", "za starejse", "seniorj",
+    "starejsi obcani", "upokojen", "vrtc", "malck", "dojenck", "osnovnosol", "solark", "solarj", "za sole",
+    "for children", "for kids", "kids", "family", "families", "seniors", "lutkov", "dedek mraz", "dedka mraza",
+    "kinobalon", "kino v plenicah", "prvic v kino", "mali mojster", "malega mojstra", "primary school pupils"
+  ],
+  "blockedSeries": [
+    {
+      "id": "festival-ljubljana-christmas-concerts",
+      "description": "Festival Ljubljana Christmas Concerts (music schools, Križanke).",
+      "source": "festival-ljubljana",
+      "match": ["christmas concert", "bozicni koncert"]
+    },
+    {
+      "id": "mladi-virtuozi",
+      "description": "Festival Ljubljana Young Virtuosi cycle.",
+      "match": ["mladi virtuozi", "young virtuosi"]
+    },
+    { "id": "cellofest", "description": "Cellofest.", "match": ["cellofest"] },
+    {
+      "id": "slovenska-filharmonija",
+      "description": "Slovenska filharmonija subscription series (Kromatika, FKK) and its orchestra.",
+      "match": ["kromatika", "fkk ", "slovenska filharmonija", "slovenske filharmonije"]
+    },
+    {
+      "id": "ne-klasicno",
+      "description": "(Ne)Klasično: borderline series, excluded by default (DECISIONS.md).",
+      "match": ["(ne)klasicno", "ne klasicno"]
+    }
+  ],
+  "allowedVenues": [
+    "Kino Šiška", "Cvetličarna", "Arena Stožice", "Dvorana Stožice", "Orto bar", "Channel Zero", "Gala hala",
+    "Menza pri koritu", "Klub K4", "K4", "Tobačna 001", "Pritličje", "Pogačarjev trg", "Kongresni trg", "Novi trg",
+    "Mestni trg", "Trg francoske revolucije", "Prešernov trg"
+  ],
+  "minimums": {
+    "$comment": "Per-source minimum of published events in the next `days` days. Below it, the run keeps the last good data.",
+    "days": 30,
+    "sources": { "mklj": 20 }
+  },
+  "decemberSquares": {
+    "$comment": "Visit Ljubljana pages with a day-by-day programme per square (EN). The adapter also follows each page's Slovenian alternate link. Add a URL here when a new square page appears.",
+    "special": "December v Ljubljani",
+    "pages": [
+      { "square": "Pogačarjev trg", "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/concerts-at-pogacarjev-trg-square" },
+      { "square": "Kongresni trg", "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-kongresni-trg-square" },
+      { "square": "Novi trg", "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg" },
+      { "square": null, "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/silvestrovanja-na-prostem" }
+    ]
+  }
+}

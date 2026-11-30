@@ -1,5 +1,6 @@
-export type Category = 'creative' | 'culinary' | 'reading' | 'concerts';
-export const CATEGORIES: Category[] = ['creative', 'culinary', 'reading', 'concerts'];
+/** "reading" is shown as "Talks & learning" in the app (UPDATES-2 §1.3); the key stays for older app versions. */
+export type Category = 'creative' | 'culinary' | 'reading' | 'bookclubs' | 'concerts';
+export const CATEGORIES: Category[] = ['creative', 'culinary', 'reading', 'bookclubs', 'concerts'];
 export type SpecialKind = 'week' | 'month' | 'festival' | 'season';
 
 /** What an adapter extracts. Dates are Ljubljana wall time. */
@@ -29,6 +30,10 @@ export type RawEvent = {
   category?: Category;
   /** Name of the festival / series / programme the source says this event belongs to. */
   special?: string;
+  /** A recurring series that is not a special (e.g. MKLJ "Borza zdravja"); used by "Hide this series". */
+  series?: string;
+  /** Organiser, when the source names one separately from the venue. */
+  organizer?: string;
   description?: string;
   url: string;
   registrationUrl?: string | null;
@@ -54,6 +59,8 @@ export type AdapterResult = {
   events: RawEvent[];
   specials?: RawSpecial[];
   dropped?: Partial<Record<'parse' | 'category' | 'audience', number>>;
+  /** Extra per-source facts for meta.json (e.g. MKLJ coverage). */
+  diagnostics?: Record<string, unknown>;
 };
 
 /** The published shape, read by the NAIO app. */
@@ -78,6 +85,8 @@ export type NormalizedEvent = {
   registrationUrl: string | null;
   /** The special (festival, programme) this event belongs to, if any. */
   specialId: string | null;
+  /** Series name for "Hide this series" in the app: the special's or the source's series, else null. */
+  series: string | null;
   /** Internal: the raw special name, resolved to specialId and then removed. */
   specialName?: string;
 };
