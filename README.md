@@ -133,6 +133,9 @@ plus each page's Slovenian alternate). Lines like "5 December – Natalija Verbo
 page header (e.g. 19:30), linked to the special *December v Ljubljani*. The app lists them in that special grouped by
 square. Children's and school items on these pages are dropped.
 
+**From GitHub Actions, visitljubljana.com answers HTTP 403** (like Kinodvor), so the square concerts reach the feed
+only from a local run (`npm run scrape`, then push `data/`). `meta.json → problems` names each refused page.
+
 **Season check:** the year comes from the page header ("5 Dec – 30 Dec 2025"). If a page still shows **last year's**
 programme, nothing is imported, `meta.json → notices` says `december-squares: waiting for current programme`, and every
 run tries again. Outside November–January the adapter does nothing. When Visit Ljubljana adds a page (e.g. Mestni trg),
@@ -156,7 +159,7 @@ node src/index.ts --only=cvetlicarna,stozice --verbose   # try a few sources; pr
 
 | Source | How it is read |
 | --- | --- |
-| [Mestna knjižnica Ljubljana](https://www.mklj.si/dogodki/) | One **day page** per day (`/dogodki/YYYY-MM-DD/`), today + 62 days, and book clubs to +120. Event pages are `/dogodek/<slug>/`. Type (*Vrsta*) and audience (*Ciljna skupina*) tags decide; a card without tags is completed from its detail page. |
+| [Mestna knjižnica Ljubljana](https://www.mklj.si/dogodki/) | WordPress + The Events Calendar. `/dogodki/YYYY-MM-DD/` ignores the date (checked on every run), so the adapter pages through `/dogodki/seznam/stran/N/` (~10 events, about one day, per page) and reads the REST API `/wp-json/tribe/events/v1/events`. Dates come only from occurrence URLs (`/dogodek/<slug>/<date>/`), JSON-LD, the API or a written date with a year. Type (*Vrsta*) and audience (*Ciljna skupina*) tags decide; a card without tags is completed from its detail page. `meta.json → sources[mklj].diagnostics` shows the mode, `datedBy`, list pages and the API result. |
 | [Center Rog](https://center-rog.si/program/) | Workshop + event listings, then each detail page; multi-day programmes become Specials. |
 | [MGLC](https://mglc.si/sl/dogodki/), [MGML](https://mgml.si/sl/dogodki/), [Moderna galerija](https://www.mg-lj.si/si/dogodki/), [Etnografski muzej](https://www.etno-muzej.si/sl/dogodki/delavnice), [Ljubljanski grad](https://www.ljubljanskigrad.si/sl/dogodki/), [Kersnikova](https://kersnikova.org/) | Listings + detail pages. |
 | [Cankarjev dom](https://www.cd-cc.si/koledar) | Calendar JSON API; concerts → Concerts (classical removed by the rules). |

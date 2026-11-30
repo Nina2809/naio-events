@@ -398,7 +398,8 @@ const isAdult = (card: MkljCard, r: Rules) => {
 };
 /** At most this many detail pages per run, so one markup change cannot make a run take an hour. */
 const MAX_DETAILS = 400;
-const LIST_PAGES = 60;
+/** About one day of events per list page (10 events), so 130 pages reach the 120-day book-club horizon. */
+const LIST_PAGES = 130;
 
 /** Day-URL formats to try when /dogodki/YYYY-MM-DD/ turns out to ignore the date. */
 export const DAY_TEMPLATES = [
