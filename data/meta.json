@@ -3,19 +3,19 @@
   "rulesVersion": "2026-11-30.1",
   "rulesHash": "fb2d69b8",
   "status": "ok",
-  "fetchedAt": "2026-11-30T15:55:28.567Z",
+  "fetchedAt": "2026-11-30T15:56:45.000Z",
   "checkedAt": "2026-11-30T15:55:28.567Z",
   "window": {
     "from": "2026-11-30",
     "to": "2027-01-31"
   },
-  "total": 2233,
-  "found": 2233,
+  "total": 154,
+  "found": 154,
   "byCategory": {
-    "creative": 154,
+    "creative": 28,
     "culinary": 12,
-    "reading": 1578,
-    "bookclubs": 441,
+    "reading": 66,
+    "bookclubs": 0,
     "concerts": 48
   },
   "excludedByRule": {
@@ -62,7 +62,8 @@
   },
   "problems": [
     "kinodvor: HTTP 403 for https://www.kinodvor.org/spored/",
-    "december-squares: all 4 December pages failed"
+    "december-squares: all 4 December pages failed",
+    "mklj: withheld by hand on 2026-11-30 — the day pages returned the same list for every date, so dates were wrong; the adapter is being fixed."
   ],
   "notices": [],
   "coverage": {
@@ -134,7 +135,7 @@
       "pagesFetched": 968,
       "found": 3339,
       "kept": 2457,
-      "published": 2079,
+      "published": 0,
       "dropped": {
         "audience": 819,
         "type": 63,
