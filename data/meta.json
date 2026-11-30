@@ -3,24 +3,24 @@
   "rulesVersion": "2026-11-30.1",
   "rulesHash": "fb2d69b8",
   "status": "ok",
-  "fetchedAt": "2026-11-30T15:56:45.000Z",
-  "checkedAt": "2026-11-30T15:55:28.567Z",
+  "fetchedAt": "2026-11-30T16:07:43.324Z",
+  "checkedAt": "2026-11-30T16:07:43.324Z",
   "window": {
     "from": "2026-11-30",
     "to": "2027-01-31"
   },
-  "total": 154,
-  "found": 154,
+  "total": 265,
+  "found": 265,
   "byCategory": {
-    "creative": 28,
-    "culinary": 12,
-    "reading": 66,
-    "bookclubs": 0,
+    "creative": 55,
+    "culinary": 13,
+    "reading": 129,
+    "bookclubs": 20,
     "concerts": 48
   },
   "excludedByRule": {
-    "audience": 836,
-    "type": 63,
+    "audience": 52,
+    "type": 9,
     "classical:godba": 1,
     "classical:klavir": 1,
     "series:slovenska-filharmonija": 4,
@@ -37,9 +37,9 @@
   "gate": {
     "ok": true,
     "counts": {
-      "mklj": 1023,
+      "mklj": 100,
       "ljubljana-si": 4,
-      "mladi-zmaji": 23,
+      "mladi-zmaji": 26,
       "etno-muzej": 1,
       "cvetlicarna": 9,
       "cankarjev-dom": 25,
@@ -56,14 +56,13 @@
   "specials": {
     "total": 5,
     "runningNow": 3,
-    "undated": 16,
+    "undated": 17,
     "past": 1,
     "blocked": 2
   },
   "problems": [
     "kinodvor: HTTP 403 for https://www.kinodvor.org/spored/",
-    "december-squares: all 4 December pages failed",
-    "mklj: withheld by hand on 2026-11-30 — the day pages returned the same list for every date, so dates were wrong; the adapter is being fixed."
+    "december-squares: all 4 December pages failed: HTTP 403 for https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/concerts-at-pogacarjev-trg-square | HTTP 403 for https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-kongresni-trg-square | HTTP 403 for https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg | HTTP 403 for https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/silvestrovanja-na-prostem"
   ],
   "notices": [],
   "coverage": {
@@ -73,55 +72,13 @@
           "date": "2026-11-30",
           "links": 53,
           "cards": 53,
-          "onSite": 39,
-          "inFeed": 33
-        },
-        {
-          "date": "2026-12-09",
-          "links": 53,
-          "cards": 53,
-          "onSite": 39,
-          "inFeed": 33
-        },
-        {
-          "date": "2026-12-18",
-          "links": 53,
-          "cards": 53,
-          "onSite": 39,
-          "inFeed": 33
-        },
-        {
-          "date": "2026-12-27",
-          "links": 53,
-          "cards": 53,
-          "onSite": 39,
-          "inFeed": 33
-        },
-        {
-          "date": "2027-01-05",
-          "links": 53,
-          "cards": 53,
-          "onSite": 39,
-          "inFeed": 33
-        },
-        {
-          "date": "2027-01-14",
-          "links": 53,
-          "cards": 53,
-          "onSite": 39,
-          "inFeed": 33
-        },
-        {
-          "date": "2027-01-23",
-          "links": 53,
-          "cards": 53,
-          "onSite": 39,
-          "inFeed": 33
+          "onSite": 113,
+          "inFeed": 99
         }
       ],
       "match": false,
-      "daysScanned": 121,
-      "detailPages": 847,
+      "daysScanned": 1,
+      "detailPages": 174,
       "failedDays": 0
     }
   },
@@ -132,17 +89,40 @@
       "url": "https://www.mklj.si/dogodki/",
       "ok": true,
       "required": false,
-      "pagesFetched": 968,
-      "found": 3339,
-      "kept": 2457,
-      "published": 0,
+      "pagesFetched": 243,
+      "found": 166,
+      "kept": 122,
+      "published": 108,
       "dropped": {
-        "audience": 819,
-        "type": 63,
-        "duplicate": 378
+        "audience": 35,
+        "type": 9,
+        "duplicate": 14
       },
       "specials": 0,
-      "ms": 1532472
+      "ms": 506810,
+      "diagnostics": {
+        "mode": "list",
+        "dayTemplate": null,
+        "dateLinks": [
+          "https://www.mklj.si/dogodki/2026-10-26/?shortcode=tribe-widget-events-month--1",
+          "https://www.mklj.si/dogodek/ura-pravljic-z-igranjem-2-6/2026-10-27/",
+          "https://www.mklj.si/dogodki/2026-10-27/?shortcode=tribe-widget-events-month--1",
+          "https://www.mklj.si/dogodki/2026-10-28/?shortcode=tribe-widget-events-month--1",
+          "https://www.mklj.si/dogodki/2026-10-29/?shortcode=tribe-widget-events-month--1",
+          "https://www.mklj.si/dogodek/ura-pravljic-279/2026-11-02/",
+          "https://www.mklj.si/dogodek/ura-pravljic-267/2026-11-02/",
+          "https://www.mklj.si/dogodki/2026-11-02/?shortcode=tribe-widget-events-month--1",
+          "https://www.mklj.si/dogodki/2026-11-03/?shortcode=tribe-widget-events-month--1",
+          "https://www.mklj.si/dogodek/ura-pravljic-v-nemskem-jeziku-5/2026-11-04/",
+          "https://www.mklj.si/dogodki/2026-11-04/?shortcode=tribe-widget-events-month--1",
+          "https://www.mklj.si/dogodki/2026-11-05/?shortcode=tribe-widget-events-month--1",
+          "https://www.mklj.si/dogodki/2026-11-09/?shortcode=tribe-widget-events-month--1",
+          "https://www.mklj.si/dogodek/ura-pravljic-z-igranjem-2-6/2026-11-10/",
+          "https://www.mklj.si/dogodki/2026-11-10/?shortcode=tribe-widget-events-month--1"
+        ],
+        "undated": 0,
+        "detailPages": 174
+      }
     },
     {
       "id": "center-rog",
@@ -150,17 +130,17 @@
       "url": "https://center-rog.si/program/",
       "ok": true,
       "required": true,
-      "pagesFetched": 26,
-      "found": 23,
+      "pagesFetched": 27,
+      "found": 24,
       "kept": 6,
       "published": 6,
       "dropped": {
         "price": 7,
-        "category": 7,
+        "category": 8,
         "audience": 3
       },
-      "specials": 3,
-      "ms": 42295
+      "specials": 4,
+      "ms": 44387
     },
     {
       "id": "mglc",
@@ -176,7 +156,7 @@
         "category": 3
       },
       "specials": 0,
-      "ms": 6915
+      "ms": 6911
     },
     {
       "id": "mgml",
@@ -192,7 +172,7 @@
         "duplicate": 3
       },
       "specials": 0,
-      "ms": 67940
+      "ms": 68424
     },
     {
       "id": "moderna-galerija",
@@ -209,7 +189,7 @@
         "category": 2
       },
       "specials": 0,
-      "ms": 3500
+      "ms": 3351
     },
     {
       "id": "kersnikova",
@@ -225,7 +205,7 @@
         "window": 23
       },
       "specials": 0,
-      "ms": 2348
+      "ms": 2281
     },
     {
       "id": "etno-muzej",
@@ -239,7 +219,7 @@
       "published": 1,
       "dropped": {},
       "specials": 0,
-      "ms": 32990
+      "ms": 32811
     },
     {
       "id": "ljubljanski-grad",
@@ -256,7 +236,7 @@
         "audience": 7
       },
       "specials": 0,
-      "ms": 1721
+      "ms": 1716
     },
     {
       "id": "cankarjev-dom",
@@ -283,7 +263,7 @@
         "duplicate": 2
       },
       "specials": 0,
-      "ms": 7565
+      "ms": 7773
     },
     {
       "id": "kino-siska",
@@ -299,7 +279,7 @@
         "category": 5
       },
       "specials": 2,
-      "ms": 21125
+      "ms": 20788
     },
     {
       "id": "kinodvor",
@@ -313,7 +293,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 2402,
+      "ms": 1579,
       "error": "HTTP 403 for https://www.kinodvor.org/spored/"
     },
     {
@@ -323,14 +303,14 @@
       "ok": true,
       "required": false,
       "pagesFetched": 63,
-      "found": 25,
-      "kept": 23,
-      "published": 23,
+      "found": 28,
+      "kept": 26,
+      "published": 26,
       "dropped": {
         "audience": 2
       },
       "specials": 0,
-      "ms": 96525
+      "ms": 96306
     },
     {
       "id": "ljubljana-si",
@@ -346,7 +326,7 @@
         "rule:classical:orkester": 1
       },
       "specials": 0,
-      "ms": 11992
+      "ms": 11364
     },
     {
       "id": "festival-ljubljana",
@@ -363,7 +343,7 @@
         "rule:series:mladi-virtuozi": 4
       },
       "specials": 2,
-      "ms": 40154
+      "ms": 39824
     },
     {
       "id": "cvetlicarna",
@@ -377,7 +357,7 @@
       "published": 12,
       "dropped": {},
       "specials": 0,
-      "ms": 3906
+      "ms": 3573
     },
     {
       "id": "stozice",
@@ -394,7 +374,7 @@
         "audience": 1
       },
       "specials": 0,
-      "ms": 3683
+      "ms": 3335
     },
     {
       "id": "kinoteka",
@@ -410,7 +390,7 @@
         "category": 62
       },
       "specials": 1,
-      "ms": 4064
+      "ms": 3774
     },
     {
       "id": "december-squares",
@@ -424,8 +404,8 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 7197,
-      "error": "all 4 December pages failed"
+      "ms": 6932,
+      "error": "all 4 December pages failed: HTTP 403 for https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/concerts-at-pogacarjev-trg-square | HTTP 403 for https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-kongresni-trg-square | HTTP 403 for https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg | HTTP 403 for https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/silvestrovanja-na-prostem"
     }
   ]
 }
