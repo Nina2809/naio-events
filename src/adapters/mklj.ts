@@ -130,6 +130,7 @@ export function readTags($: CheerioAPI, root: Cheerio<AnyNode>): Tags {
       rest = rest.slice(hit.length);
     }
   }
+  const leafAudiences = new Set<string>();
   root
     .find('*')
     .addBack()
@@ -144,8 +145,10 @@ export function readTags($: CheerioAPI, root: Cheerio<AnyNode>): Tags {
         return;
       }
       const parts = leaf.split(SEPARATORS).map((p) => AUDIENCE_KEYS.get(tagKey(p)));
-      if (parts.every(Boolean)) for (const a of parts) audiences.add(a!);
+      if (parts.every(Boolean)) for (const a of parts) leafAudiences.add(a!);
     });
+  // Six or more audiences from separate elements is a filter list on the page, not this event's tags.
+  if (leafAudiences.size < 6) for (const a of leafAudiences) audiences.add(a);
   return { typeTag, audienceTags: [...audiences] };
 }
 
@@ -372,6 +375,8 @@ export type MkljScan = {
   dateLinks: string[];
   /** Cards dropped because no date could be found for them. */
   undated: number;
+  /** How the kept cards got their date. */
+  datedBy: Record<'card' | 'api' | 'detail' | 'page', number>;
   /** The Events Calendar REST API: events read, pages, category names seen, or the error. */
   api: { events: number; pages: number; categories: string[]; error: string | null };
   /** Per list page: event links, cards read, new URLs, date range. */
@@ -443,6 +448,7 @@ export async function scanMklj(
     events: [], bookClubs: [], days: [], detailPages: 0, failedDays: 0, lastError: '',
     mode: 'day-pages', dayTemplate: null, dateLinks: [], undated: 0,
     api: { events: 0, pages: 0, categories: [], error: null }, listPages: [],
+    datedBy: { card: 0, api: 0, detail: 0, page: 0 },
   };
   // 0. The Events Calendar REST API: authoritative start dates for every occurrence.
   const api = await readApi(http, opts.from, lastDayFor(opts.from, r), scan);
@@ -469,18 +475,27 @@ export async function scanMklj(
     if (seen.has(card0.url)) return;
     seen.add(card0.url);
     let card = card0;
+    let how: keyof MkljScan['datedBy'] = card.dateFromCard ? 'card' : 'page';
     const known = api.get(normUrl(card.url));
-    if (known && !card.dateFromCard) card = { ...card, date: known.date, time: known.time ?? card.time, dateFromCard: true };
+    if (known && !card.dateFromCard) {
+      card = { ...card, date: known.date, time: known.time ?? card.time, dateFromCard: true };
+      how = 'api';
+    }
     const needsDate = !card.dateFromCard && !pageDateTrusted;
     if (card.incomplete || needsDate || isBookClubType(card.typeTag)) {
       const page = await detail(card.url);
-      if (page) card = withDetail(card, page);
+      if (page) {
+        const dated = card.dateFromCard;
+        card = withDetail(card, page);
+        if (!dated && card.dateFromCard) how = 'detail';
+      }
     }
     if (!card.dateFromCard && !pageDateTrusted) {
       scan.undated += 1;
       return;
     }
     if (card.date < opts.from || card.date > lastDay) return;
+    scan.datedBy[how] += 1;
     if (card.date <= opts.eventsTo && !opts.bookClubsOnly) scan.events.push(card);
     if (isBookClubType(card.typeTag) && isAdult(card, r)) scan.bookClubs.push({ card, detail: details.get(card.url) ?? null });
   };
@@ -493,10 +508,13 @@ export async function scanMklj(
     const found = dateLinkTemplates(page0, addDays(opts.from, 1));
     scan.dateLinks = found.links;
     const set0 = urlSet(first.events);
+    // A format filters by date only if two different days give two different lists (and neither is today's).
     for (const template of [...DAY_TEMPLATES, ...found.templates]) {
       try {
-        const next = await fetchDay(template, addDays(opts.from, 1));
-        if (next.stats.links && !sameSet(urlSet(next.events), set0)) {
+        const a = await fetchDay(template, addDays(opts.from, 2));
+        if (!a.stats.links || sameSet(urlSet(a.events), set0)) continue;
+        const b = await fetchDay(template, addDays(opts.from, 3));
+        if (b.stats.links && !sameSet(urlSet(a.events), urlSet(b.events))) {
           scan.dayTemplate = template;
           break;
         }
@@ -667,7 +685,7 @@ export const mklj: Adapter = {
       events: scan.events.filter((e) => !e.incomplete).map(({ incomplete: _i, dateFromCard: _d, ...e }) => e),
       dropped: { parse: scan.events.filter((e) => e.incomplete).length + scan.undated },
       diagnostics: {
-        mode: scan.mode, dayTemplate: scan.dayTemplate, api: scan.api, listPages: scan.listPages.slice(0, 20),
+        mode: scan.mode, dayTemplate: scan.dayTemplate, datedBy: scan.datedBy, api: scan.api, listPages: scan.listPages.slice(0, 20),
         dateLinks: scan.dateLinks, undated: scan.undated, detailPages: scan.detailPages,
       },
     };

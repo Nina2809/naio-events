@@ -52,7 +52,7 @@ describe('MKLJ scan when the day URL ignores the date (as on 30 Nov 2026)', () =
 describe('MKLJ scan when a day URL filters by date', () => {
   const http = fakeHttp((url) => {
     const day = /datum=(\d{4}-\d{2}-\d{2})/.exec(url)?.[1];
-    if (day) return day <= '2026-12-02' ? page(card(`p-${day}`, `Predavanje ${day}`, '18.00')) : page('');
+    if (day) return day <= '2026-12-04' ? page(card(`p-${day}`, `Predavanje ${day}`, '18.00')) : page('');
     if (url.endsWith('/dogodki/2026-11-30/')) return page(card('p-2026-11-30', 'Predavanje 2026-11-30', '18.00'));
     if (url.includes('/dogodki/')) return page(card('p-2026-11-30', 'Predavanje 2026-11-30', '18.00'));
     return '<main></main>';
@@ -62,7 +62,8 @@ describe('MKLJ scan when a day URL filters by date', () => {
     const scan = await scanMklj(http, { from: '2026-11-30', eventsTo: '2026-12-10' });
     assert.equal(scan.mode, 'day-pages');
     assert.equal(scan.dayTemplate, 'https://www.mklj.si/dogodki/?datum={date}');
-    assert.deepEqual(scan.events.map((e) => e.date), ['2026-11-30', '2026-12-01', '2026-12-02']);
+    assert.deepEqual(scan.events.map((e) => e.date), ['2026-11-30', '2026-12-01', '2026-12-02', '2026-12-03', '2026-12-04']);
+    assert.deepEqual(scan.datedBy, { card: 0, api: 0, detail: 0, page: 5 });
   });
 });
 

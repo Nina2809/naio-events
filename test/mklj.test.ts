@@ -106,3 +106,14 @@ describe('decideByTags', () => {
     assert.equal(decideByTags('Neznana vrsta', ['Odrasli'], 'X').keep, true, 'an unknown type still keeps an adult event');
   });
 });
+
+describe('MKLJ detail page with a filter list', () => {
+  it('ignores a list of all audiences (a filter widget) and keeps the labelled one', () => {
+    const page = `<main><article><h1>Domačica. Nekadilci brez otrok</h1>
+      <p>Vrsta: Bralna skupina</p><p>Ciljna skupina: Odrasli</p>
+      <ul class="filters">${['Družine', 'Mladi', 'Mladi (12-16)', 'Odrasli', 'Otroci', 'Osnovnošolski otroci (6-15)', 'Predšolski otroci (2-6)', 'Starejši', 'Tujci']
+        .map((a) => `<li><a href="?cs=${a}">${a}</a></li>`)
+        .join('')}</ul></article></main>`;
+    assert.deepEqual(parseMkljDetail(page).audienceTags, ['Odrasli']);
+  });
+});
