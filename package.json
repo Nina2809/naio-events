@@ -2,7 +2,7 @@
   "name": "naio-events",
   "version": "0.1.0",
   "private": true,
-  "description": "Daily scraper for free and cheap (≤ 15 €) creative, culinary and reading/talk events in Ljubljana.",
+  "description": "Scraper for free and cheap events in Ljubljana for adults aged 25–30 (workshops, talks, book clubs, non-classical concerts, specials), plus hourly book-club alerts.",
   "type": "module",
   "license": "MIT",
   "engines": {
@@ -11,7 +11,10 @@
   "scripts": {
     "scrape": "node src/index.ts",
     "test": "node --test \"test/**/*.test.ts\"",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "bookclubs": "node src/bookclubs-run.ts scan",
+    "bookclubs:notify": "node src/bookclubs-run.ts notify",
+    "bookclubs:test-notify": "node src/bookclubs-run.ts test-notify"
   },
   "dependencies": {
     "cheerio": "^1.1.2"

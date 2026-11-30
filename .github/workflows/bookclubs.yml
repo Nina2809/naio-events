@@ -1,0 +1,74 @@
+name: Book clubs
+
+# Hourly: scan only MKLJ book clubs (light), rebuild data/bookclubs.json, and push a notification
+# through ntfy for every meeting that was not there before (README → "Book-club notifications").
+on:
+  schedule:
+    # Every hour at :25, away from the 6-hourly scrape at :00.
+    - cron: '25 * * * *'
+  # Manual run: Actions → Book clubs → Run workflow (or `gh workflow run bookclubs.yml`).
+  workflow_dispatch:
+    inputs:
+      test_notification:
+        description: 'Only send a test notification to the ntfy topic'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+# Its own group: this job writes only data/bookclubs.json, which the 6-hourly scrape never writes,
+# so the two can never overwrite each other's files. A shared group would let GitHub cancel a
+# pending scrape whenever a newer book-club run queued up.
+concurrency:
+  group: bookclubs
+  cancel-in-progress: false
+
+jobs:
+  bookclubs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Test notification
+        if: ${{ inputs.test_notification }}
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: npm run bookclubs:test-notify
+
+      - name: Scan MKLJ book clubs
+        if: ${{ !inputs.test_notification }}
+        run: npm run bookclubs
+
+      - name: Commit data/bookclubs.json if it changed
+        if: ${{ !inputs.test_notification }}
+        run: |
+          if git diff --quiet -- data/bookclubs.json && [ -z "$(git ls-files --others --exclude-standard data/bookclubs.json)" ]; then
+            echo "No changes in data/bookclubs.json."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add data/bookclubs.json
+          git commit -m "data: book clubs $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          # The 6-hourly scrape may have pushed meanwhile; it never touches this file, so a rebase is clean.
+          for attempt in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep $((attempt * 10))
+          done
+          exit 1
+
+      # Only after the push, so a failed run cannot announce the same meeting twice.
+      - name: Notify new meetings (ntfy)
+        if: ${{ !inputs.test_notification }}
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: npm run bookclubs:notify
