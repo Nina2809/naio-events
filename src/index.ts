@@ -9,10 +9,13 @@ import { lastScan } from './adapters/mklj.ts';
 import { lastStatus as decemberStatus } from './adapters/december-squares.ts';
 import { rules, rulesHash, RULES_TEXT } from './relevance.ts';
 import { mkljCoverage } from './coverage.ts';
+import { qualityGate } from './gate.ts';
 import { CATEGORIES, type AdapterResult, type NormalizedEvent, type RawSpecial } from './types.ts';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(ROOT, 'data');
+/** This run's output before the gate decides; `npm run test:relevance` checks it. */
+const CANDIDATE = join(ROOT, '.cache', 'candidate');
 const verbose = process.argv.includes('--verbose');
 const list = (flag: string) => process.argv.find((a) => a.startsWith(`--${flag}=`))?.slice(flag.length + 3).split(',');
 const only = list('only');
@@ -141,6 +144,16 @@ async function main() {
   console.log('per category:', byCategory);
   if (verbose) for (const s of specials) console.log(`    ★ ${s.start} → ${s.end} [${s.kind}] ${s.title} · ${s.linkedEventIds.length} events · ${s.source}`);
 
+  // ---- quality gate (UPDATES-2 §5.3) ----
+  const sourceIds = Object.fromEntries(adapters.map((a) => [a.name, a.id]));
+  const gate = qualityGate(events, specials, today, sourceIds);
+  console.log(`\nquality gate: ${gate.ok ? 'passed' : 'FAILED'} · next ${rules.minimums.days} days per source:`, gate.counts);
+  for (const f of gate.failures.slice(0, 30)) console.log(`  ✗ ${f}`);
+  await mkdir(CANDIDATE, { recursive: true });
+  await writeFile(join(CANDIDATE, 'events.json'), JSON.stringify({ version: 2, timeZone: 'Europe/Ljubljana', events }, null, 2) + '\n');
+  await writeFile(join(CANDIDATE, 'specials.json'), JSON.stringify({ version: 1, timeZone: 'Europe/Ljubljana', specials }, null, 2) + '\n');
+  await writeFile(join(CANDIDATE, 'gate.json'), JSON.stringify({ today, sourceIds, ...gate }, null, 2) + '\n');
+
   if (only) return console.log('(--only run: data/ not written)');
 
   // ---- keep the last good data ----
@@ -162,6 +175,10 @@ async function main() {
     status = 'partial';
     publish = false;
     problems.push(`Required source failed (${requiredDown.join(', ')}); the previous events are kept.`);
+  } else if (!gate.ok) {
+    status = 'partial';
+    publish = false;
+    problems.push(`Quality gate failed (${gate.failures.length}): ${gate.failures.slice(0, 5).join(' | ')}; the previous events are kept.`);
   } else if (previousTotal > 0 && events.length < previousTotal * MIN_SHARE) {
     status = 'partial';
     publish = false;
@@ -202,6 +219,9 @@ async function main() {
     found: events.length,
     byCategory,
     excludedByRule,
+    // Every run rebuilds events.json and specials.json from scratch (no merging with earlier output).
+    rebuilt: true,
+    gate: { ok: gate.ok, counts: gate.counts, failures: gate.failures.slice(0, 50) },
     specials: { total: specials.length, runningNow: specials.filter((s) => s.start <= today && s.end >= today).length, ...skipped },
     problems,
     // Short status lines for things that are fine but worth knowing, e.g. "december-squares: waiting for current programme".

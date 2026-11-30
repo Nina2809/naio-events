@@ -10,6 +10,8 @@ on:
 permissions:
   contents: write
 
+# Writes data/events.json, specials.json, rules.json and meta.json. The hourly Book clubs workflow
+# writes only data/bookclubs.json (its own concurrency group), so the two never write the same file.
 concurrency:
   group: scrape
   cancel-in-progress: false
@@ -17,8 +19,8 @@ concurrency:
 jobs:
   scrape:
     runs-on: ubuntu-latest
-    # More sources, and MKLJ asks for 20 s between its day pages (~15 min on its own).
-    timeout-minutes: 25
+    # MKLJ: ~120 day pages (62 days of events, book clubs up to 120) plus detail pages.
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
@@ -29,13 +31,28 @@ jobs:
 
       - run: npm ci
 
-      - run: npm test
+      - name: Unit tests
+        run: npm test
 
-      # Writes data/events.json + data/specials.json only when they changed and the run looks complete
-      # (otherwise the previous events are kept and meta.json says status "partial").
-      # data/meta.json is rewritten on every run, so checkedAt always shows the last check.
+      # Rebuilds events.json + specials.json from scratch. They are written to data/ only when the run
+      # looks complete and passes the quality gate; otherwise the previous data is kept and meta.json
+      # says why (status "partial"). This run's output is always in .cache/candidate/.
       - name: Scrape
         run: npm run scrape
+
+      # UPDATES-2 §5.3: relevance fixtures + live assertion on this run's output. Must pass before
+      # data/ is committed.
+      - name: Quality gate (test:relevance)
+        id: gate
+        continue-on-error: true
+        run: npm run test:relevance
+
+      - name: Keep the previous data if the gate failed
+        if: steps.gate.outcome == 'failure'
+        run: |
+          git checkout -- data/events.json data/specials.json
+          git checkout -- data/rules.json 2>/dev/null || rm -f data/rules.json
+          node src/record-gate-failure.ts
 
       - name: Commit data/ if it changed
         run: |
@@ -47,5 +64,15 @@ jobs:
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
           git add data/
           git commit -m "data: update $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-          git pull --rebase --autostash
-          git push
+          # The hourly book-club job may have pushed meanwhile; it only writes data/bookclubs.json.
+          for attempt in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep $((attempt * 10))
+          done
+          exit 1
+
+      - name: Fail the run when the quality gate failed
+        if: steps.gate.outcome == 'failure'
+        run: |
+          echo "::error::Quality gate (npm run test:relevance) failed; the previous events were kept. See the Quality gate step."
+          exit 1

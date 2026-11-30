@@ -87,6 +87,8 @@ export type NormalizedEvent = {
   specialId: string | null;
   /** Series name for "Hide this series" in the app: the special's or the source's series, else null. */
   series: string | null;
+  /** The source's own type and audience tags (MKLJ), so the quality gate can re-check the output. */
+  tags?: { type: string; audience: string[] };
   /** Internal: the raw special name, resolved to specialId and then removed. */
   specialName?: string;
 };

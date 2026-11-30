@@ -345,6 +345,7 @@ export function normalize(
     registrationUrl: raw.registrationUrl ?? null,
     specialId: null,
     series: clean(raw.series ?? raw.special) || null,
+    ...(source.id === 'mklj' && raw.typeTag && raw.audienceTags?.length ? { tags: { type: raw.typeTag, audience: raw.audienceTags } } : null),
     ...(raw.special ? { specialName: clean(raw.special) } : null),
   };
 }
