@@ -115,21 +115,29 @@ const afterLabel = (folded: string, labels: string[]) => {
 export function readTags($: CheerioAPI, root: Cheerio<AnyNode>): Tags {
   let typeTag: string | null = null;
   const audiences = new Set<string>();
-  const folded = fold(spacedText(root));
-  const typeText = afterLabel(folded, ['vrsta dogodka', 'vrsta']);
-  if (typeText) typeTag = MKLJ_TYPES.find((t) => typeText.startsWith(tagKey(t))) ?? null;
-  const audienceText = afterLabel(folded, ['ciljna skupina', 'ciljne skupine']);
-  if (audienceText) {
-    // "Odrasli, Mladi Lokacija: …": read audiences one by one until something else starts.
-    let rest = audienceText;
-    for (;;) {
-      rest = rest.replace(/^[\s,;·|/]+/, '');
-      const hit = [...AUDIENCE_KEYS.keys()].sort((a, b) => b.length - a.length).find((k) => rest.startsWith(k));
-      if (!hit) break;
-      audiences.add(AUDIENCE_KEYS.get(hit)!);
-      rest = rest.slice(hit.length);
-    }
-  }
+  // Labelled fields, one element at a time ("<li>Ciljna skupina: Odrasli, Mladi</li>", or
+  // "Vrsta: X · Ciljna skupina: Y" in one line), so a list next to it is never read as tags.
+  root
+    .find('*')
+    .addBack()
+    .each((_, el) => {
+      const children = (el as Element).children ?? [];
+      if (children.some((c) => c.type === 'tag' && !INLINE.has((c as Element).name))) return;
+      for (const part of fold(clean($(el).text())).split(/\s+[·|]\s+/)) {
+        const typeText = afterLabel(part, ['vrsta dogodka', 'vrsta']);
+        if (typeText && !typeTag) typeTag = MKLJ_TYPES.find((t) => typeText.startsWith(tagKey(t))) ?? null;
+        const audienceText = afterLabel(part, ['ciljna skupina', 'ciljne skupine']);
+        if (!audienceText) continue;
+        let rest = audienceText;
+        for (;;) {
+          rest = rest.replace(/^[\s,;/]+/, '');
+          const hit = [...AUDIENCE_KEYS.keys()].sort((a, b) => b.length - a.length).find((k) => rest.startsWith(k));
+          if (!hit) break;
+          audiences.add(AUDIENCE_KEYS.get(hit)!);
+          rest = rest.slice(hit.length);
+        }
+      }
+    });
   const leafAudiences = new Set<string>();
   root
     .find('*')
