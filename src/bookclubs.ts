@@ -296,3 +296,14 @@ export function pushFor(changes: BookClubChange[]): { title: string; message: st
     click: changes.length === 1 ? changes[0]!.club.url : 'https://www.mklj.si/dogodki/',
   };
 }
+
+/**
+ * Why a scan must not replace data/bookclubs.json, or null when it looks fine: nothing read, every
+ * meeting gone, or fewer than half of the upcoming meetings left (with at least 6 before).
+ */
+export function scanLooksBroken(daysRead: number, failedDays: number, meetings: number, upcomingBefore: number): string | null {
+  if (!daysRead) return 'no page read';
+  if (meetings === 0 && upcomingBefore >= 3) return 'every meeting vanished';
+  if (upcomingBefore >= 6 && meetings < upcomingBefore / 2) return failedDays ? 'pages failed and over half the meetings vanished' : 'over half the meetings vanished';
+  return null;
+}

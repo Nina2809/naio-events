@@ -3,7 +3,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { http, USER_AGENT } from './http.ts';
 import { scanMklj } from './adapters/mklj.ts';
-import { buildBookClubs, changeLine, mergeBookClubs, pushFor, sameBookClubs, type BookClubChange, type BookClubsFile } from './bookclubs.ts';
+import { buildBookClubs, changeLine, mergeBookClubs, pushFor, sameBookClubs, scanLooksBroken, type BookClubChange, type BookClubsFile } from './bookclubs.ts';
 import { ljubljanaToday } from './rules.ts';
 import { rules } from './relevance.ts';
 import { sendNtfy } from './ntfy.ts';
@@ -59,10 +59,14 @@ async function scan() {
   console.log(`scanned ${result.days.length} days (${result.failedDays} failed), ${result.detailPages} detail pages (${unread} book-club pages unread), ${bookClubs.length} meetings`);
   for (const b of bookClubs) console.log(`  ${b.date} ${b.time ?? '--:--'} ${b.groupName} · ${b.bookTitle ?? '(book not announced)'} [${b.bookConfidence}] · ${b.library}`);
 
-  // Keep the last good file when the scan looks broken (every day failed, or all meetings vanished at once).
+  // Keep the last good file when the scan looks broken. Since meetings missing from the scrape are
+  // removed and come back as "new" (with a push), a partial scan must never be published:
+  // every day failed, all meetings vanished, or fewer than half are left (list pages failed, or the
+  // site answered with an error page) — a real programme does not halve within an hour.
   const upcomingBefore = previous.filter((b) => b.date >= today).length;
-  if (!result.days.length || (bookClubs.length === 0 && upcomingBefore >= 3)) {
-    console.error(`Scan looks broken (${result.days.length} days read, ${bookClubs.length} meetings vs ${upcomingBefore} before); data/bookclubs.json kept.`);
+  const broken = scanLooksBroken(result.days.length, result.failedDays, bookClubs.length, upcomingBefore);
+  if (broken) {
+    console.error(`Scan looks broken (${broken}; ${result.days.length} days read, ${result.failedDays} failed, ${bookClubs.length} meetings vs ${upcomingBefore} before${result.lastError ? `, last error: ${result.lastError}` : ''}); data/bookclubs.json kept.`);
     process.exitCode = 1;
     return;
   }

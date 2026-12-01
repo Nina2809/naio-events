@@ -1,7 +1,7 @@
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { bookClubId, changeLine, mergeBookClubs, pushFor, sameBookClubs, type BookClub, type BookClubsFile, type ScrapedBookClub } from '../src/bookclubs.ts';
+import { bookClubId, changeLine, mergeBookClubs, pushFor, sameBookClubs, scanLooksBroken, type BookClub, type BookClubsFile, type ScrapedBookClub } from '../src/bookclubs.ts';
 
 /**
  * UPDATES-5 §1.6: the merge of a scrape with the previous data/bookclubs.json, on fixture pairs
@@ -109,5 +109,15 @@ describe('ids and pushes', () => {
     assert.equal(push.message.split('\n').length, 3);
     assert.match(push.message, /Nov bralni klub: Bralna skupina brand-new, Knjižnica Domžale, 15\. 12\. ob 18:00/);
     assert.equal(pushFor([]), null);
+  });
+});
+
+describe('broken scans are not published', () => {
+  it('keeps the file when pages failed and most meetings vanished (MKLJ error page, 1 Dec 2026: 4 of 28)', () => {
+    assert.equal(scanLooksBroken(1, 1, 4, 28), 'pages failed and over half the meetings vanished');
+    assert.equal(scanLooksBroken(0, 0, 0, 28), 'no page read');
+    assert.equal(scanLooksBroken(30, 0, 0, 5), 'every meeting vanished');
+    assert.equal(scanLooksBroken(30, 0, 26, 28), null);
+    assert.equal(scanLooksBroken(30, 2, 3, 4), null);
   });
 });
