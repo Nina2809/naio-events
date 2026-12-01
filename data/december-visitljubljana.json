@@ -1,0 +1,567 @@
+{
+  "season": 2026,
+  "savedAt": "2026-12-01T06:08:23.839Z",
+  "byDate": [
+    [
+      "2026-11-27|Pogačarjev trg",
+      "19:30"
+    ],
+    [
+      "2026-12-04|Pogačarjev trg",
+      "19:30"
+    ],
+    [
+      "2026-12-05|Pogačarjev trg",
+      "19:30"
+    ],
+    [
+      "2026-12-11|Pogačarjev trg",
+      "19:30"
+    ],
+    [
+      "2026-12-12|Pogačarjev trg",
+      "19:30"
+    ],
+    [
+      "2026-12-18|Pogačarjev trg",
+      "19:30"
+    ],
+    [
+      "2026-12-19|Pogačarjev trg",
+      "19:30"
+    ],
+    [
+      "2026-12-21|Pogačarjev trg",
+      "19:30"
+    ],
+    [
+      "2026-12-22|Pogačarjev trg",
+      "19:30"
+    ],
+    [
+      "2026-12-26|Pogačarjev trg",
+      "19:30"
+    ],
+    [
+      "2026-12-27|Pogačarjev trg",
+      "19:30"
+    ],
+    [
+      "2026-12-28|Pogačarjev trg",
+      "19:30"
+    ],
+    [
+      "2026-12-29|Pogačarjev trg",
+      "19:30"
+    ],
+    [
+      "2026-12-30|Pogačarjev trg",
+      "19:30"
+    ],
+    [
+      "2026-12-26|Kongresni trg",
+      "19:00"
+    ],
+    [
+      "2026-12-27|Kongresni trg",
+      "19:00"
+    ],
+    [
+      "2026-12-28|Kongresni trg",
+      "19:00"
+    ],
+    [
+      "2026-12-29|Kongresni trg",
+      "19:00"
+    ],
+    [
+      "2026-12-30|Kongresni trg",
+      "19:00"
+    ],
+    [
+      "2027-01-01|Kongresni trg",
+      "19:00"
+    ],
+    [
+      "2026-12-15|Novi trg",
+      "19:00"
+    ],
+    [
+      "2026-12-16|Novi trg",
+      "19:00"
+    ],
+    [
+      "2026-12-17|Novi trg",
+      "19:00"
+    ],
+    [
+      "2026-12-18|Novi trg",
+      "19:00"
+    ],
+    [
+      "2026-12-19|Novi trg",
+      "19:00"
+    ],
+    [
+      "2026-12-20|Novi trg",
+      "19:00"
+    ],
+    [
+      "2026-12-21|Novi trg",
+      "19:00"
+    ],
+    [
+      "2026-12-22|Novi trg",
+      "19:00"
+    ],
+    [
+      "2026-12-23|Novi trg",
+      "19:00"
+    ],
+    [
+      "2026-12-25|Novi trg",
+      "19:00"
+    ]
+  ],
+  "bySquare": [
+    [
+      "Pogačarjev trg",
+      "19:30"
+    ],
+    [
+      "Kongresni trg",
+      "19:00"
+    ],
+    [
+      "Novi trg",
+      "19:00"
+    ]
+  ],
+  "events": [
+    {
+      "title": "Live broadcast of the festive lights switch-on",
+      "date": "2026-11-27",
+      "time": "19:30",
+      "venue": "Pogačarjev trg",
+      "address": "Pogačarjev trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Live broadcast of the festive lights switch-on",
+      "description": "Pogačarjev trg · Live broadcast of the festive lights switch-on",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/concerts-at-pogacarjev-trg-square#pogacarjev-trg-2026-11-27"
+    },
+    {
+      "title": "Polkaholiki",
+      "date": "2026-12-04",
+      "time": "19:30",
+      "venue": "Pogačarjev trg",
+      "address": "Pogačarjev trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Polkaholiki",
+      "description": "Pogačarjev trg · Polkaholiki",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/concerts-at-pogacarjev-trg-square#pogacarjev-trg-2026-12-04"
+    },
+    {
+      "title": "Smash",
+      "date": "2026-12-05",
+      "time": "19:30",
+      "venue": "Pogačarjev trg",
+      "address": "Pogačarjev trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Smash",
+      "description": "Pogačarjev trg · Smash",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/concerts-at-pogacarjev-trg-square#pogacarjev-trg-2026-12-05"
+    },
+    {
+      "title": "Kampanel",
+      "date": "2026-12-11",
+      "time": "19:30",
+      "venue": "Pogačarjev trg",
+      "address": "Pogačarjev trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Kampanel",
+      "description": "Pogačarjev trg · Kampanel",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/concerts-at-pogacarjev-trg-square#pogacarjev-trg-2026-12-11"
+    },
+    {
+      "title": "Josip Drinovac",
+      "date": "2026-12-12",
+      "time": "19:30",
+      "venue": "Pogačarjev trg",
+      "address": "Pogačarjev trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Josip Drinovac",
+      "description": "Pogačarjev trg · Josip Drinovac",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/concerts-at-pogacarjev-trg-square#pogacarjev-trg-2026-12-12"
+    },
+    {
+      "title": "Burjana",
+      "date": "2026-12-18",
+      "time": "19:30",
+      "venue": "Pogačarjev trg",
+      "address": "Pogačarjev trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Burjana",
+      "description": "Pogačarjev trg · Burjana",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/concerts-at-pogacarjev-trg-square#pogacarjev-trg-2026-12-18"
+    },
+    {
+      "title": "Calypso",
+      "date": "2026-12-19",
+      "time": "19:30",
+      "venue": "Pogačarjev trg",
+      "address": "Pogačarjev trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Calypso",
+      "description": "Pogačarjev trg · Calypso",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/concerts-at-pogacarjev-trg-square#pogacarjev-trg-2026-12-19"
+    },
+    {
+      "title": "Tamasutra",
+      "date": "2026-12-21",
+      "time": "19:30",
+      "venue": "Pogačarjev trg",
+      "address": "Pogačarjev trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Tamasutra",
+      "description": "Pogačarjev trg · Tamasutra",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/concerts-at-pogacarjev-trg-square#pogacarjev-trg-2026-12-21"
+    },
+    {
+      "title": "Gašper Rifelj & Mr Jack Band",
+      "date": "2026-12-22",
+      "time": "19:30",
+      "venue": "Pogačarjev trg",
+      "address": "Pogačarjev trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Gašper Rifelj & Mr Jack Band",
+      "description": "Pogačarjev trg · Gašper Rifelj & Mr Jack Band",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/concerts-at-pogacarjev-trg-square#pogacarjev-trg-2026-12-22"
+    },
+    {
+      "title": "Mladi Gamsi",
+      "date": "2026-12-26",
+      "time": "19:30",
+      "venue": "Pogačarjev trg",
+      "address": "Pogačarjev trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Mladi Gamsi",
+      "description": "Pogačarjev trg · Mladi Gamsi",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/concerts-at-pogacarjev-trg-square#pogacarjev-trg-2026-12-26"
+    },
+    {
+      "title": "Yu Nostalgika",
+      "date": "2026-12-27",
+      "time": "19:30",
+      "venue": "Pogačarjev trg",
+      "address": "Pogačarjev trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Yu Nostalgika",
+      "description": "Pogačarjev trg · Yu Nostalgika",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/concerts-at-pogacarjev-trg-square#pogacarjev-trg-2026-12-27"
+    },
+    {
+      "title": "Ines Erbus",
+      "date": "2026-12-28",
+      "time": "19:30",
+      "venue": "Pogačarjev trg",
+      "address": "Pogačarjev trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Ines Erbus",
+      "description": "Pogačarjev trg · Ines Erbus",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/concerts-at-pogacarjev-trg-square#pogacarjev-trg-2026-12-28"
+    },
+    {
+      "title": "Čuki",
+      "date": "2026-12-29",
+      "time": "19:30",
+      "venue": "Pogačarjev trg",
+      "address": "Pogačarjev trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Čuki",
+      "description": "Pogačarjev trg · Čuki",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/concerts-at-pogacarjev-trg-square#pogacarjev-trg-2026-12-29"
+    },
+    {
+      "title": "Zvita Feltna",
+      "date": "2026-12-30",
+      "time": "19:30",
+      "venue": "Pogačarjev trg",
+      "address": "Pogačarjev trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Zvita Feltna",
+      "description": "Pogačarjev trg · Zvita Feltna",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/concerts-at-pogacarjev-trg-square#pogacarjev-trg-2026-12-30"
+    },
+    {
+      "title": "Luka Basi, Tony Cetinski",
+      "date": "2026-12-26",
+      "time": "19:00",
+      "venue": "Kongresni trg",
+      "address": "Kongresni trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Luka Basi, Tony Cetinski",
+      "description": "Kongresni trg · Luka Basi, Tony Cetinski",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-kongresni-trg-square#kongresni-trg-2026-12-26"
+    },
+    {
+      "title": "MI2, Big Foot Mama",
+      "date": "2026-12-27",
+      "time": "19:00",
+      "venue": "Kongresni trg",
+      "address": "Kongresni trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "MI2, Big Foot Mama",
+      "description": "Kongresni trg · MI2, Big Foot Mama",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-kongresni-trg-square#kongresni-trg-2026-12-27"
+    },
+    {
+      "title": "Flirrt, Fehtarji",
+      "date": "2026-12-28",
+      "time": "19:00",
+      "venue": "Kongresni trg",
+      "address": "Kongresni trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Flirrt, Fehtarji",
+      "description": "Kongresni trg · Flirrt, Fehtarji",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-kongresni-trg-square#kongresni-trg-2026-12-28"
+    },
+    {
+      "title": "Tabu, Ivan Zak",
+      "date": "2026-12-29",
+      "time": "19:00",
+      "venue": "Kongresni trg",
+      "address": "Kongresni trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Tabu, Ivan Zak",
+      "description": "Kongresni trg · Tabu, Ivan Zak",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-kongresni-trg-square#kongresni-trg-2026-12-29"
+    },
+    {
+      "title": "Bruno Rački, Petar Grašo",
+      "date": "2026-12-30",
+      "time": "19:00",
+      "venue": "Kongresni trg",
+      "address": "Kongresni trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Bruno Rački, Petar Grašo",
+      "description": "Kongresni trg · Bruno Rački, Petar Grašo",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-kongresni-trg-square#kongresni-trg-2026-12-30"
+    },
+    {
+      "title": "Queen Sensation",
+      "date": "2027-01-01",
+      "time": "19:00",
+      "venue": "Kongresni trg",
+      "address": "Kongresni trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Queen Sensation",
+      "description": "Kongresni trg · Queen Sensation",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-kongresni-trg-square#kongresni-trg-2027-01-01"
+    },
+    {
+      "title": "Plateau",
+      "date": "2026-12-15",
+      "time": "19:00",
+      "venue": "Novi trg",
+      "address": "Novi trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Plateau",
+      "description": "Novi trg · Plateau",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg#novi-trg-2026-12-15"
+    },
+    {
+      "title": "Jana Šušteršič and her band",
+      "date": "2026-12-16",
+      "time": "19:00",
+      "venue": "Novi trg",
+      "address": "Novi trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Jana Šušteršič and her band",
+      "description": "Novi trg · Jana Šušteršič and her band",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg#novi-trg-2026-12-16"
+    },
+    {
+      "title": "HELP! – A Beatles Tribute",
+      "date": "2026-12-17",
+      "time": "19:00",
+      "venue": "Novi trg",
+      "address": "Novi trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "HELP! – A Beatles Tribute",
+      "description": "Novi trg · HELP! – A Beatles Tribute",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg#novi-trg-2026-12-17"
+    },
+    {
+      "title": "Saraphines",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "venue": "Novi trg",
+      "address": "Novi trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Saraphines",
+      "description": "Novi trg · Saraphines",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg#novi-trg-2026-12-18"
+    },
+    {
+      "title": "Big Band Godbe Domžale feat. Patricija Škof",
+      "date": "2026-12-19",
+      "time": "19:00",
+      "venue": "Novi trg",
+      "address": "Novi trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Big Band Godbe Domžale feat. Patricija Škof",
+      "description": "Novi trg · Big Band Godbe Domžale feat. Patricija Škof",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg#novi-trg-2026-12-19"
+    },
+    {
+      "title": "Masharik",
+      "date": "2026-12-20",
+      "time": "19:00",
+      "venue": "Novi trg",
+      "address": "Novi trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Masharik",
+      "description": "Novi trg · Masharik",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg#novi-trg-2026-12-20"
+    },
+    {
+      "title": "Veronika Strnad and her band",
+      "date": "2026-12-21",
+      "time": "19:00",
+      "venue": "Novi trg",
+      "address": "Novi trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Veronika Strnad and her band",
+      "description": "Novi trg · Veronika Strnad and her band",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg#novi-trg-2026-12-21"
+    },
+    {
+      "title": "Katalena",
+      "date": "2026-12-22",
+      "time": "19:00",
+      "venue": "Novi trg",
+      "address": "Novi trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Katalena",
+      "description": "Novi trg · Katalena",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg#novi-trg-2026-12-22"
+    },
+    {
+      "title": "Žan Videc",
+      "date": "2026-12-23",
+      "time": "19:00",
+      "venue": "Novi trg",
+      "address": "Novi trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Žan Videc",
+      "description": "Novi trg · Žan Videc",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg#novi-trg-2026-12-23"
+    },
+    {
+      "title": "Pepel in Kri",
+      "date": "2026-12-25",
+      "time": "19:00",
+      "venue": "Novi trg",
+      "address": "Novi trg, Ljubljana",
+      "priceText": "Free",
+      "label": "Concert",
+      "category": "concerts",
+      "special": "December v Ljubljani",
+      "audience": "Pepel in Kri",
+      "description": "Novi trg · Pepel in Kri",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg#novi-trg-2026-12-25"
+    }
+  ],
+  "currentSquares": [
+    "Pogačarjev trg",
+    "Kongresni trg",
+    "Novi trg"
+  ]
+}
