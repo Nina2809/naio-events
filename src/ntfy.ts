@@ -4,7 +4,8 @@
  * send messages, so it is never printed or committed. NTFY_SERVER overrides https://ntfy.sh.
  * JSON publishing is used because HTTP headers cannot carry č, š, ž.
  */
-export type Push = { title: string; message: string; click?: string };
+/** `tags`: ntfy emoji tags (default 📚 "books"; the run alerts use ⚠️ "warning"). */
+export type Push = { title: string; message: string; click?: string; tags?: string[] };
 
 export async function sendNtfy(push: Push, env = process.env): Promise<string> {
   const topic = env.NTFY_TOPIC?.trim();
@@ -16,7 +17,7 @@ export async function sendNtfy(push: Push, env = process.env): Promise<string> {
   const response = await fetch(server, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ topic, title: push.title, message: push.message, tags: ['books'], ...(push.click ? { click: push.click } : null) }),
+    body: JSON.stringify({ topic, title: push.title, message: push.message, tags: push.tags ?? ['books'], ...(push.click ? { click: push.click } : null) }),
     signal: AbortSignal.timeout(15_000),
   });
   const body = await response.text();

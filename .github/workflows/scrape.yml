@@ -2,13 +2,17 @@ name: Scrape
 
 on:
   schedule:
-    # Every 6 hours (00:00, 06:00, 12:00, 18:00 UTC).
-    - cron: '0 */6 * * *'
+    # Every 6 hours at :23 (00:23, 06:23, 12:23, 18:23 UTC). Not at :00: GitHub delays and drops
+    # scheduled runs at the top of the hour under load (30 Nov 2026: two of four runs dropped, the
+    # others 4–5 h late). The hourly Book clubs job also starts this one if it is over 8 h old.
+    - cron: '23 */6 * * *'
   # Manual run: Actions → Scrape → Run workflow (or `gh workflow run scrape.yml`).
   workflow_dispatch: {}
 
 permissions:
   contents: write
+  # run-alert.ts: read this workflow's earlier runs, start Book clubs if GitHub skipped it.
+  actions: write
 
 # Writes data/events.json, specials.json, rules.json and meta.json. The hourly Book clubs workflow
 # writes only data/bookclubs.json (its own concurrency group), so the two never write the same file.
@@ -22,14 +26,18 @@ jobs:
     # MKLJ: ~120 day pages (62 days of events, book clubs up to 120) plus detail pages.
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - name: Check out the repository
+        uses: actions/checkout@v7
 
-      - uses: actions/setup-node@v4
+      # v7 actions run on Node 24 (Node 20 is retired on GitHub runners). Same LTS as locally.
+      - name: Set up Node.js 24
+        uses: actions/setup-node@v7
         with:
           node-version: 24
           cache: npm
 
-      - run: npm ci
+      - name: Install dependencies
+        run: npm ci
 
       - name: Unit tests
         run: npm test
@@ -76,3 +84,21 @@ jobs:
         run: |
           echo "::error::Quality gate (npm run test:relevance) failed; the previous events were kept. See the Quality gate step."
           exit 1
+
+      # GitHub may skip scheduled runs: start Book clubs if its newest run is over 3 h old.
+      - name: Watchdog (Book clubs schedule)
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: node src/run-alert.ts watchdog --workflow bookclubs.yml --max-age-hours 3
+
+      # UPDATES-3 §2.3: two failed scheduled runs in a row → ntfy "NAIO scraper failed: <reason>"
+      # (then once a day while it keeps failing). One success resets it.
+      - name: Alert after two failed scheduled runs (ntfy)
+        if: ${{ failure() && github.event_name == 'schedule' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: node src/run-alert.ts alert --remind-every 4

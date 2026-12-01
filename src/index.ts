@@ -162,6 +162,8 @@ async function main() {
   const previousTotal = previousEvents?.events.length ?? 0;
   const problems: string[] = [];
   for (const r of reports) if (!r.ok) problems.push(`${r.id}: ${r.error}`);
+  // A failing source does not fail the run; on GitHub it shows as a warning on the run page.
+  if (process.env.GITHUB_ACTIONS) for (const r of reports) if (!r.ok) console.log(`::warning title=Source ${r.id} failed::${r.error}`);
   const requiredDown = reports.filter((r) => r.required && !r.ok).map((r) => r.id);
   // "ok" = this run's data is published (single source errors are listed in problems);
   // "partial"/"failed" = the previous events were kept.

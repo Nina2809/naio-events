@@ -12,3 +12,11 @@
 - Visit Ljubljana pages: each header range keeps its own time (Novi trg 14 Dec 18:00, 15–25 Dec 19:00).
 - `data/december-visitljubljana.json`: last good Visit Ljubljana parse, used when the site refuses GitHub Actions.
 - *December v Ljubljani* now ends on 1 Jan 2027, so Queen Sensation (1 Jan, Kongresni trg) is linked to it.
+- **Run #8 (30 Nov, 16:28 UTC) failed** in "Unit tests": commit `f5f680a` was pushed with a failing MKLJ test (an
+  audience filter list read as the event's tags, `test/mklj.test.ts:117`). `8c46cba`, pushed 48 s later, fixed it;
+  runs #9–#11 passed.
+- GitHub Actions: `actions/checkout@v7` and `actions/setup-node@v7` (Node 24; removes the Node 20 deprecation
+  warning), Node 24 LTS as locally, a name on every step, failing sources as run warnings.
+- Schedules: crons moved off the hour (Scrape `23 */6`, Book clubs `41 *`) because GitHub dropped them; each workflow
+  starts the other if GitHub skipped it (`src/run-alert.ts watchdog`).
+- ntfy alert "NAIO scraper failed: <reason>" after two failed scheduled runs in a row (`src/run-alert.ts alert`).

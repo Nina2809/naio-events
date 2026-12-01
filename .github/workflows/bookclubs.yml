@@ -4,8 +4,9 @@ name: Book clubs
 # through ntfy for every meeting that was not there before (README → "Book-club notifications").
 on:
   schedule:
-    # Every hour at :25, away from the 6-hourly scrape at :00.
-    - cron: '25 * * * *'
+    # Every hour at :41, away from the 6-hourly scrape at :23 and the busy top of the hour (on 30 Nov
+    # 2026 GitHub ran none of the :25 runs). The 6-hourly Scrape also starts this one if it is over 3 h old.
+    - cron: '41 * * * *'
   # Manual run: Actions → Book clubs → Run workflow (or `gh workflow run bookclubs.yml`).
   workflow_dispatch:
     inputs:
@@ -16,6 +17,8 @@ on:
 
 permissions:
   contents: write
+  # run-alert.ts: read this workflow's earlier runs, start Scrape if GitHub skipped it.
+  actions: write
 
 # Its own group: this job writes only data/bookclubs.json, which the 6-hourly scrape never writes,
 # so the two can never overwrite each other's files. A shared group would let GitHub cancel a
@@ -29,14 +32,18 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - name: Check out the repository
+        uses: actions/checkout@v7
 
-      - uses: actions/setup-node@v4
+      # v7 actions run on Node 24 (Node 20 is retired on GitHub runners). Same LTS as locally.
+      - name: Set up Node.js 24
+        uses: actions/setup-node@v7
         with:
           node-version: 24
           cache: npm
 
-      - run: npm ci
+      - name: Install dependencies
+        run: npm ci
 
       - name: Test notification
         if: ${{ inputs.test_notification }}
@@ -72,3 +79,20 @@ jobs:
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: npm run bookclubs:notify
+
+      # GitHub may skip scheduled runs: start Scrape if its newest run is over 8 h old.
+      - name: Watchdog (Scrape schedule)
+        if: ${{ !cancelled() && !inputs.test_notification }}
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: node src/run-alert.ts watchdog --workflow scrape.yml --max-age-hours 8
+
+      # Two failed scheduled runs in a row → ntfy (then every 24 failed runs = once a day).
+      - name: Alert after two failed scheduled runs (ntfy)
+        if: ${{ failure() && github.event_name == 'schedule' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: node src/run-alert.ts alert --remind-every 24

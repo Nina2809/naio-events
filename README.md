@@ -25,9 +25,9 @@ Files:
 
 ## How updates work
 
-- **Scrape, every 6 hours** (`.github/workflows/scrape.yml`, 00:00/06:00/12:00/18:00 UTC, about 10–15 minutes):
+- **Scrape, every 6 hours** (`.github/workflows/scrape.yml`, 00:23/06:23/12:23/18:23 UTC, about 10–15 minutes):
   unit tests → scrape → **quality gate** (`npm run test:relevance`) → commit `data/` (`data: update <ISO time>`).
-- **Book clubs, every hour** (`.github/workflows/bookclubs.yml`, at :25, 3–6 minutes): scans only MKLJ book clubs,
+- **Book clubs, every hour** (`.github/workflows/bookclubs.yml`, at :41, 3–6 minutes): scans only MKLJ book clubs,
   commits `data/bookclubs.json` when it changed, then sends a push notification for every new meeting
   (see [Book-club notifications](#book-club-notifications-ntfy)).
 - **Manual run:** on GitHub, **Actions → Scrape → Run workflow** (or **Book clubs → Run workflow**), branch `main`.
@@ -41,6 +41,15 @@ Files:
 - **`meta.json` changes on every run** (`checkedAt`). `fetchedAt` moves only when events, specials or rules change,
   and the app downloads the events only then. When `rulesVersion` changes, the app downloads `rules.json` and
   re-filters its saved events at once.
+- **When GitHub skips the schedule.** GitHub delays or drops scheduled runs under load, worst at the top of the hour
+  (30 Nov 2026: Book clubs never ran on its `:25` schedule; Scrape ran 2 of 4 times, 4–5 h late). So the crons are off
+  the hour, and each workflow checks the other at its end (`src/run-alert.ts watchdog`): Book clubs starts Scrape if
+  Scrape's newest run is over 8 h old, and Scrape starts Book clubs after 3 h. The run page then shows a warning.
+- **When a run breaks.** If a **scheduled** run fails and the previous scheduled run of the same workflow failed too,
+  `src/run-alert.ts alert` pushes **"NAIO scraper failed: <workflow> · step "<name>" · N scheduled runs in a row"** to the
+  same ntfy topic as the book clubs (secret `NTFY_TOPIC`), with a link to the run. While it keeps failing it reminds
+  once a day. One successful run resets it; there is no state file. A single source failing does not fail the run (it
+  shows as a warning and in `meta.json → problems`); the quality gate does.
 - **raw.githubusercontent.com caches files for up to ~5 minutes**, so a refresh right after a run may see the old copy.
 
 ### Keep the last good data
