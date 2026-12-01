@@ -3,18 +3,18 @@
   "rulesVersion": "2026-12-01.1",
   "rulesHash": "02d6d772",
   "status": "ok",
-  "fetchedAt": "2026-12-01T06:15:37.279Z",
-  "checkedAt": "2026-12-01T06:15:37.279Z",
+  "fetchedAt": "2026-12-01T06:21:33.372Z",
+  "checkedAt": "2026-12-01T06:21:33.372Z",
   "window": {
     "from": "2026-12-01",
     "to": "2027-02-01"
   },
-  "total": 295,
-  "found": 295,
+  "total": 292,
+  "found": 292,
   "byCategory": {
     "creative": 43,
     "culinary": 12,
-    "reading": 139,
+    "reading": 136,
     "bookclubs": 19,
     "concerts": 82
   },
@@ -44,7 +44,6 @@
       "etno-muzej": 1,
       "cvetlicarna": 10,
       "cankarjev-dom": 26,
-      "kinodvor": 3,
       "center-rog": 6,
       "mgml": 26,
       "moderna-galerija": 2,
@@ -63,9 +62,11 @@
     "past": 1,
     "blocked": 2
   },
-  "problems": [],
+  "problems": [
+    "kinodvor: HTTP 403 for https://www.kinodvor.org/spored/"
+  ],
   "notices": [
-    "mol-december: article (25 concerts); Visit Ljubljana: live"
+    "mol-december: article (25 concerts); Visit Ljubljana: snapshot of 2026-12-01T06:08:23.839Z"
   ],
   "coverage": {
     "mklj": {
@@ -102,7 +103,7 @@
         "duplicate": 1
       },
       "specials": 0,
-      "ms": 447239,
+      "ms": 324656,
       "diagnostics": {
         "mode": "list",
         "dayTemplate": null,
@@ -358,7 +359,7 @@
         "audience": 3
       },
       "specials": 3,
-      "ms": 37571
+      "ms": 39773
     },
     {
       "id": "mglc",
@@ -374,7 +375,7 @@
         "category": 3
       },
       "specials": 0,
-      "ms": 6589
+      "ms": 6919
     },
     {
       "id": "mgml",
@@ -390,7 +391,7 @@
         "duplicate": 3
       },
       "specials": 0,
-      "ms": 67273
+      "ms": 67818
     },
     {
       "id": "moderna-galerija",
@@ -407,7 +408,7 @@
         "category": 2
       },
       "specials": 0,
-      "ms": 1945
+      "ms": 3085
     },
     {
       "id": "kersnikova",
@@ -423,7 +424,7 @@
         "window": 23
       },
       "specials": 0,
-      "ms": 1352
+      "ms": 2306
     },
     {
       "id": "etno-muzej",
@@ -437,7 +438,7 @@
       "published": 1,
       "dropped": {},
       "specials": 0,
-      "ms": 30406
+      "ms": 33056
     },
     {
       "id": "ljubljanski-grad",
@@ -454,7 +455,7 @@
         "audience": 7
       },
       "specials": 0,
-      "ms": 949
+      "ms": 1682
     },
     {
       "id": "cankarjev-dom",
@@ -480,7 +481,7 @@
         "duplicate": 2
       },
       "specials": 0,
-      "ms": 6659
+      "ms": 7683
     },
     {
       "id": "kino-siska",
@@ -496,21 +497,22 @@
         "category": 5
       },
       "specials": 2,
-      "ms": 18409
+      "ms": 20445
     },
     {
       "id": "kinodvor",
       "name": "Kinodvor",
       "url": "https://www.kinodvor.org/spored/",
-      "ok": true,
+      "ok": false,
       "required": false,
       "pagesFetched": 1,
-      "found": 3,
-      "kept": 3,
-      "published": 3,
+      "found": 0,
+      "kept": 0,
+      "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 432
+      "ms": 1587,
+      "error": "HTTP 403 for https://www.kinodvor.org/spored/"
     },
     {
       "id": "mladi-zmaji",
@@ -526,7 +528,7 @@
         "audience": 2
       },
       "specials": 0,
-      "ms": 94004
+      "ms": 95798
     },
     {
       "id": "ljubljana-si",
@@ -542,7 +544,7 @@
         "rule:classical:orkester": 1
       },
       "specials": 0,
-      "ms": 11161
+      "ms": 13105
     },
     {
       "id": "festival-ljubljana",
@@ -559,7 +561,7 @@
         "rule:series:mladi-virtuozi": 4
       },
       "specials": 2,
-      "ms": 36565
+      "ms": 38430
     },
     {
       "id": "cvetlicarna",
@@ -573,7 +575,7 @@
       "published": 12,
       "dropped": {},
       "specials": 0,
-      "ms": 919
+      "ms": 3310
     },
     {
       "id": "stozice",
@@ -590,7 +592,7 @@
         "audience": 1
       },
       "specials": 0,
-      "ms": 1266
+      "ms": 3525
     },
     {
       "id": "kinoteka",
@@ -606,7 +608,7 @@
         "category": 60
       },
       "specials": 1,
-      "ms": 757
+      "ms": 3685
     },
     {
       "id": "mol-december",
@@ -614,7 +616,7 @@
       "url": "https://www.ljubljana.si/sl/aktualno/novice/ljubljana-s-prizigom-luci-vstopa-v-praznicni-cas-2",
       "ok": true,
       "required": false,
-      "pagesFetched": 9,
+      "pagesFetched": 5,
       "found": 39,
       "kept": 34,
       "published": 34,
@@ -624,11 +626,11 @@
         "rule:school:osnovnosolc": 1
       },
       "specials": 0,
-      "ms": 13971,
+      "ms": 8737,
       "diagnostics": {
         "status": "article (25 concerts)",
         "source": "article",
-        "visitLjubljana": "live",
+        "visitLjubljana": "snapshot of 2026-12-01T06:08:23.839Z",
         "pages": [
           {
             "url": "https://www.ljubljana.si/sl/aktualno/novice/ljubljana-s-prizigom-luci-vstopa-v-praznicni-cas-2",
@@ -637,42 +639,22 @@
           },
           {
             "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/concerts-at-pogacarjev-trg-square",
-            "status": "current",
-            "events": 14
-          },
-          {
-            "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-pogacarjevem-trgu",
-            "status": "current",
-            "events": 14
-          },
-          {
-            "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-kongresni-trg-square",
-            "status": "current",
-            "events": 6
-          },
-          {
-            "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-kongresnem-trgu",
-            "status": "current",
-            "events": 6
-          },
-          {
-            "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg",
-            "status": "current",
-            "events": 10
-          },
-          {
-            "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-novem-trgu",
-            "status": "current",
-            "events": 10
-          },
-          {
-            "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/silvestrovanja-na-prostem",
-            "status": "current",
+            "status": "error: HTTP 403 for https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/concerts-at-pogacarjev-trg-square",
             "events": 0
           },
           {
-            "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/silvestrovanja-na-prostem",
-            "status": "current",
+            "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-kongresni-trg-square",
+            "status": "error: HTTP 403 for https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-kongresni-trg-square",
+            "events": 0
+          },
+          {
+            "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg",
+            "status": "error: HTTP 403 for https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg",
+            "events": 0
+          },
+          {
+            "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/silvestrovanja-na-prostem",
+            "status": "error: HTTP 403 for https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/silvestrovanja-na-prostem",
             "events": 0
           }
         ],

@@ -330,26 +330,6 @@
       }
     },
     {
-      "id": "78d506eabd1a520b",
-      "title": "Viva Carmen (s pogovorom)",
-      "description": "Animateka Tudi Filmska srečanja ob kaviS slovenskimi in angleškimi podnapisi. Sledi pogovor s producentoma filma Damienom Brunnerjem in Sarah Delmas prek spleta.",
-      "start": "2026-12-02T09:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "Kinodvor · Dvorana",
-      "address": "Kolodvorska ulica 13, Ljubljana",
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "category": "reading",
-      "source": "Kinodvor",
-      "sourceUrl": "https://www.kinodvor.org/spored/",
-      "url": "https://www.kinodvor.org/film/viva-carmen/?projection_highlight=011901320",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null
-    },
-    {
       "id": "088bf2dd06b502a6",
       "title": "Zmajevska Nutella",
       "description": "December bo na terenih dišal po domačih namazih in palačinkah! Na kulinaričnih delavnicah, ki jih bo vodil Nik Marolt, bomo skupaj pripravili domači lešnikovo-kakavov namaz, marmelado ter ostale dobrote, spekli palačinke ter svoje izdelke napolnili v kozarčke in jih po svoje…",
@@ -2349,26 +2329,6 @@
       "series": null
     },
     {
-      "id": "2a724435a0d412ae",
-      "title": "Vse, kar je narobe s tabo (s pogovorom)",
-      "description": "Premiera Sledi pogovor s filmsko ekipo! Dostopnost​: tudi s prilagoditvami za gluhe in naglušne ter slepe in slabovidne osebe​.​",
-      "start": "2026-12-09T19:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "Kinodvor · Dvorana",
-      "address": "Kolodvorska ulica 13, Ljubljana",
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "category": "reading",
-      "source": "Kinodvor",
-      "sourceUrl": "https://www.kinodvor.org/spored/",
-      "url": "https://www.kinodvor.org/film/vse-kar-je-narobe-s-tabo/?projection_highlight=011889004",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null
-    },
-    {
       "id": "cec1aac0b3f28237",
       "title": "Bralna skupina Zalog: Vse silno, popolnoma brez mej",
       "description": "V decembru bo tema našega srečanja izbor avtobiografske kratke proze Zofke Kvedrove, pisateljice, publicistke in borke za pravice žensk.",
@@ -3400,26 +3360,6 @@
           "Odrasli"
         ]
       }
-    },
-    {
-      "id": "5c8cdceca5364eb0",
-      "title": "Planina (s pogovorom)",
-      "description": "Premiera Sledi pogovor z Rokom Bičkom, producentom filma.",
-      "start": "2026-12-15T19:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "Kinodvor · Dvorana",
-      "address": "Kolodvorska ulica 13, Ljubljana",
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "category": "reading",
-      "source": "Kinodvor",
-      "sourceUrl": "https://www.kinodvor.org/spored/",
-      "url": "https://www.kinodvor.org/film/planina/?projection_highlight=011893906",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null
     },
     {
       "id": "b5dd3af00b1c5ade",
