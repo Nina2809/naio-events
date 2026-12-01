@@ -1,6 +1,6 @@
 {
   "$comment": "Relevance rules for an adult aged 25–30 in Ljubljana (UPDATES-2 §0). The scraper, the tests and the NAIO app all read this file; the scraper copies it to data/rules.json. Bump `version` on every change: the app re-filters its saved events when it changes. Keywords are matched case- and diacritics-insensitively at the start of a word (\"filharmoni\" matches \"Filharmonija\", \"filharmonije\").",
-  "version": "2026-11-30.1",
+  "version": "2026-12-01.1",
   "horizonDays": {
     "events": 62,
     "bookClubs": 120,
@@ -61,7 +61,8 @@
       "appliesTo": "concerts",
       "words": [
         "glasbena sola", "glasbene sole", "glasbeni soli", "gs ", "music school", "music atelier", "vocal school",
-        "pevski zbor", "otroski zbor", "mladinski zbor", "zborcek", "osnovnosolc", "primary school", "children's choir"
+        "pevski zbor", "pevskih zbor", "otroski zbor", "otroskih zbor", "mladinski zbor", "zborcek", "osnovnosolc",
+        "osnovnih sol", "osnovne sole", "primary school", "children's choir"
       ]
     }
   ],

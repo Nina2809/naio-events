@@ -1,7 +1,7 @@
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { pageSeason, parseSquarePage, seasonOf } from '../src/adapters/december-squares.ts';
+import { headerRanges, pageSeason, parseSquarePage, seasonOf } from '../src/adapters/december-squares.ts';
 import { normalize } from '../src/rules.ts';
 
 const fixture = (name: string) => readFileSync(new URL(`./fixtures/december/${name}`, import.meta.url), 'utf8');
@@ -17,6 +17,20 @@ describe('December squares', () => {
     assert.equal(pageSeason('5 Dec – 30 Dec 2025, 19:30–22:30'), 2025);
     assert.equal(pageSeason('31. 12. 2025 – 1. 1. 2026'), 2025);
     assert.equal(pageSeason('No dates here'), null);
+  });
+
+  it('reads a different time per header range (Novi trg 2026: 14 Dec 18:00, 15–25 Dec 19:00)', () => {
+    const header = '14 Dec 2026, 18:00-21:00 Novi trg, 1000 Ljubljana 15 Dec - 25 Dec 2026, 19:00-21:00 Novi trg';
+    assert.deepEqual(headerRanges(header), [
+      { from: '2026-12-14', to: '2026-12-14', time: '18:00' },
+      { from: '2026-12-15', to: '2026-12-25', time: '19:00' },
+    ]);
+    assert.deepEqual(headerRanges('30 Dec - 1 Jan 2027, 21:00'), [{ from: '2026-12-30', to: '2027-01-01', time: '21:00' }]);
+    const page = parseSquarePage(
+      `<main><p>${header}</p><p>Programme</p><p>14 December – Hit betona</p><p>15 December – Plateau</p></main>`,
+      { url: `${base}novi-trg`, square: 'Novi trg', today },
+    );
+    assert.deepEqual(page.events.map((e) => [e.date, e.time]), [['2026-12-14', '18:00'], ['2026-12-15', '19:00']]);
   });
 
   it('turns a square page into one free concert per date, linked to December v Ljubljani', () => {

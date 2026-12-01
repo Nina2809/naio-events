@@ -335,6 +335,7 @@ export function normalize(
     start,
     end,
     allDay: raw.time === null,
+    ...(raw.time === null && raw.timeKnown === false ? { timeKnown: false as const } : null),
     venue: clean(raw.venue) || source.name,
     address: clean(raw.address) || null,
     ...price,

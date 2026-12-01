@@ -125,21 +125,30 @@ Notes:
 - Without the `NTFY_TOPIC` secret the job still updates `data/bookclubs.json`; it just skips the notifications.
 - To stop notifications, unsubscribe in the ntfy app, or delete the secret.
 
-## December squares
+## December concerts on the squares
 
-`src/adapters/december-squares.ts` reads Visit Ljubljana's page per square (`rules.json → decemberSquares.pages`, English,
-plus each page's Slovenian alternate). Lines like "5 December – Natalija Verboten" or
-"26 Dec – Žan Serčič, Jelena Rozga; 27 Dec – …" become **one free concert per date per square**, at the time in the
-page header (e.g. 19:30), linked to the special *December v Ljubljani*. The app lists them in that special grouped by
-square. Children's and school items on these pages are dropped.
+`src/adapters/mol-december.ts` (UPDATES-3) reads the City of Ljubljana's article
+[Ljubljana s prižigom luči vstopa v praznični čas](https://www.ljubljana.si/sl/aktualno/novice/ljubljana-s-prizigom-luci-vstopa-v-praznicni-cas-2),
+section **Glasbeni program**: a paragraph with the square in bold ("Na **Kongresnem trgu**"), then a list of
+`date performers` ("14. 12. Plateau", "14., 15. in 16. 12. …", "1. 1. Queen Sensation"). Each date becomes **one free
+concert per square**, category Concerts, linked to the special *December v Ljubljani*. The season year comes from the
+article's date. School and children's items are removed by `rules.json` (keywords `osnovnosolc`, `pevskih zbor`, …).
 
-**From GitHub Actions, visitljubljana.com answers HTTP 403** (like Kinodvor), so the square concerts reach the feed
-only from a local run (`npm run scrape`, then push `data/`). `meta.json → problems` names each refused page.
-
-**Season check:** the year comes from the page header ("5 Dec – 30 Dec 2025"). If a page still shows **last year's**
-programme, nothing is imported, `meta.json → notices` says `december-squares: waiting for current programme`, and every
-run tries again. Outside November–January the adapter does nothing. When Visit Ljubljana adds a page (e.g. Mestni trg),
-add its URL to `rules.json`.
+- **Times:** the article only gives 21:00 for New Year's Eve. Other times come from Visit Ljubljana's square pages
+  (`rules.json → decemberSquares.pages`), only when they show the **current** season (each header range has its own time,
+  e.g. Novi trg 14 Dec 18:00, 15–25 Dec 19:00). Otherwise the event has `"timeKnown": false` and the app shows
+  "Evening · time TBA".
+- **Pogačarjev trg:** the article names no performers. While its Visit Ljubljana page is not current, the feed has one
+  multi-day special *Concerts on Pogačarjev trg* (`"parent": "december-v-ljubljani"`). When the page is current, its
+  per-day lines become single concerts and the placeholder disappears.
+- **Visit Ljubljana refuses GitHub Actions (HTTP 403).** A run where all its pages answer saves the parse to
+  `data/december-visitljubljana.json`; a run where all are refused uses that snapshot (same season only).
+  `meta.json → notices` says which (`Visit Ljubljana: live | snapshot of … | unavailable`).
+- **Fallback:** `specials.curated.json → december2026Concerts` holds the same programme by hand. The adapter output wins
+  on date + square; the curated entries fill gaps, and are used alone when the article cannot be read
+  (notice `mol-december: curated fallback (…)`).
+- Outside November–January the adapter does nothing. For next season, update the article URL (`MOL_ARTICLE`) and the
+  curated list.
 
 ## Run it locally
 
@@ -147,7 +156,7 @@ Requires Node.js 24 or newer (TypeScript runs natively, no build step).
 
 ```sh
 npm install
-npm test                  # unit tests: MKLJ, relevance, December squares, book clubs, prices, specials
+npm test                  # unit tests: MKLJ, relevance, December concerts, book clubs, prices, specials
 npm run test:relevance    # relevance fixtures + live check of the last generated output (.cache/candidate or data/)
 npm run scrape            # writes data/*.json (~10–15 min)
 npm run bookclubs         # book clubs only: writes data/bookclubs.json and .cache/new-bookclubs.json
@@ -169,12 +178,14 @@ node src/index.ts --only=cvetlicarna,stozice --verbose   # try a few sources; pr
 | [Festival Ljubljana](https://www.ljubljanafestival.si/en/events-calendar/) | Music calendar; its Christmas Concerts (music schools) and Young Virtuosi series are removed by the rules. |
 | [Cvetličarna](http://www.cvetlicarna.info/si/423/Koledar.aspx), [Arena Stožice](https://www.sport-ljubljana.si/en/events/) | Concert calendars (no prices listed: "Price unknown"); sport at Stožice is dropped. |
 | [Slovenska kinoteka](https://kinoteka.si/spored/) | Cycles → Specials; screenings only with a talk. |
-| [Visit Ljubljana](https://www.visitljubljana.com/) square pages | December concerts on the squares (above). |
+| [Mestna občina Ljubljana](https://www.ljubljana.si/sl/aktualno/novice/ljubljana-s-prizigom-luci-vstopa-v-praznicni-cas-2) December article | December concerts on the squares (above). |
+| [Visit Ljubljana](https://www.visitljubljana.com/) square pages | Times and Pogačarjev trg's line-up for the December concerts, when current. |
 
 **About MKLJ and Visit Ljubljana.** Both sites' `robots.txt` name Anthropic's crawler (`ClaudeBot`), so the AI assistant
 that wrote these adapters did not open them. Their `*` rules allow this scraper, which fetches them from GitHub
-Actions. The fixtures in `test/fixtures/mklj/` and `test/fixtures/december/` are **synthetic**: they follow the structure
-described in the specs. To test against the real markup, save a page from a browser over a fixture and run `npm test`.
+Actions. The fixtures in `test/fixtures/mklj/` and the Visit Ljubljana ones in `test/fixtures/december/` are
+**synthetic**: they follow the structure described in the specs. `test/fixtures/december/mol-2026.html` is a real copy
+of the City of Ljubljana article (ljubljana.si allows all crawlers), saved on 1 Dec 2026. To test against the real markup, save a page from a browser over a fixture and run `npm test`.
 After every run, `meta.json → coverage.mklj` compares, for 7 sample days, the event links on the day page with the cards
 read (`links` vs `cards`) and the adult events on the page with those in the feed (`onSite` vs `inFeed`).
 
@@ -242,7 +253,7 @@ programme). Slovanska knjižnica is an MKLJ branch, so its book clubs come with 
   "gate": { "ok": true, "counts": { "mklj": 0 }, "failures": [] },
   "specials": { "total": 8, "runningNow": 4, "undated": 16, "past": 1, "blocked": 2 },
   "problems": [],
-  "notices": ["december-squares: waiting for current programme"],
+  "notices": ["mol-december: article (25 concerts); Visit Ljubljana: live"],
   "coverage": { "mklj": { "match": true, "sample": [{ "date": "…", "links": 0, "cards": 0, "onSite": 0, "inFeed": 0 }] } },
   "sources": [{ "id": "mklj", "found": 0, "kept": 0, "published": 0, "dropped": { "audience": 0, "type": 0 } }]
 }
@@ -253,8 +264,9 @@ read), `window`, and `rule:<rule>` (a blocked keyword or series from `rules.json
 
 ## Editing specials
 
-`specials.curated.json` is a list of recurring Ljubljana programmes. Edit it on GitHub (pencil icon) or locally, then
-commit; the next run publishes it. **Check the dates every year.**
+`specials.curated.json` has two parts: `specials`, a list of recurring Ljubljana programmes, and
+`december2026Concerts`, the December square concerts (see above). Edit it on GitHub (pencil icon) or locally, then
+commit; the next run publishes it. **Check the dates every year.** One entry of `specials`:
 
 ```jsonc
 {

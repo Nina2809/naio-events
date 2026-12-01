@@ -16,7 +16,7 @@ import { festivalLjubljana } from './adapters/festival-ljubljana.ts';
 import { kinoteka } from './adapters/kinoteka.ts';
 import { mklj } from './adapters/mklj.ts';
 import { stozice } from './adapters/stozice.ts';
-import { decemberSquares } from './adapters/december-squares.ts';
+import { molDecember } from './adapters/mol-december.ts';
 
 /** Priority order: when two sources list the same event, the earlier one is kept. */
 export const adapters: Adapter[] = [
@@ -37,5 +37,6 @@ export const adapters: Adapter[] = [
   cvetlicarna,
   stozice,
   kinoteka,
-  decemberSquares,
+  // December v Ljubljani: the MOL article, with Visit Ljubljana's square pages for times (UPDATES-3 §1.2).
+  molDecember,
 ];

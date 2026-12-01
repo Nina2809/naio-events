@@ -6,7 +6,7 @@ import { addDays, dedupe, ljubljanaToday, normalize, WINDOW_DAYS, type Rejection
 import { buildSpecials, validateCurated } from './specials.ts';
 import { adapters } from './sources.ts';
 import { lastScan } from './adapters/mklj.ts';
-import { lastStatus as decemberStatus } from './adapters/december-squares.ts';
+import { lastStatus as decemberStatus, snapshotToSave, VL_SNAPSHOT } from './adapters/mol-december.ts';
 import { rules, rulesHash, RULES_TEXT } from './relevance.ts';
 import { mkljCoverage } from './coverage.ts';
 import { qualityGate } from './gate.ts';
@@ -204,6 +204,12 @@ async function main() {
         changed = true;
       }
     }
+    // Visit Ljubljana's December pages refuse GitHub Actions; keep the last good parse for those runs.
+    if (snapshotToSave) {
+      const previous = JSON.parse(await readFile(VL_SNAPSHOT, 'utf8').catch(() => 'null')) as typeof snapshotToSave | null;
+      const same = previous && JSON.stringify({ ...previous, savedAt: '' }) === JSON.stringify({ ...snapshotToSave, savedAt: '' });
+      if (!same) await writeFile(VL_SNAPSHOT, JSON.stringify(snapshotToSave, null, 2) + '\n');
+    }
     // fetchedAt = when the published data last changed; the app downloads events only when it moves.
     if (changed) fetchedAt = now;
   }
@@ -224,8 +230,8 @@ async function main() {
     gate: { ok: gate.ok, counts: gate.counts, failures: gate.failures.slice(0, 50) },
     specials: { total: specials.length, runningNow: specials.filter((s) => s.start <= today && s.end >= today).length, ...skipped },
     problems,
-    // Short status lines for things that are fine but worth knowing, e.g. "december-squares: waiting for current programme".
-    notices: decemberStatus ? [`december-squares: ${decemberStatus.status}`] : [],
+    // Short status lines for things that are fine but worth knowing, e.g. "mol-december: curated fallback (…)".
+    notices: decemberStatus ? [`mol-december: ${decemberStatus.status}`] : [],
     coverage: coverage ? { mklj: coverage } : {},
     sources: reports,
   };

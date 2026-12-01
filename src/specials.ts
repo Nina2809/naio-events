@@ -125,6 +125,7 @@ export function buildSpecials(
       image: special.image ?? null,
       ...parsePrice(special.priceText ?? ''),
       source,
+      ...(special.parent ? { parent: special.parent } : null),
       aliases: [special.title],
     });
   }
@@ -173,8 +174,11 @@ export function buildSpecials(
 }
 
 /** Validates the curated file so a typo fails the test run instead of publishing a broken special. */
-export function validateCurated(list: unknown): CuratedSpecial[] {
-  if (!Array.isArray(list)) throw new Error('specials.curated.json must be an array');
+export function validateCurated(file: unknown): CuratedSpecial[] {
+  // The file is { specials, december2026Concerts } since UPDATES-3; a bare array is the older form.
+  const list = Array.isArray(file) ? file : (file as { specials?: unknown } | null)?.specials;
+  if (!Array.isArray(list)) throw new Error('specials.curated.json must have a "specials" array');
+  validateConcerts((file as { december2026Concerts?: unknown } | null)?.december2026Concerts);
   const ids = new Set<string>();
   const day = /^\d{4}-\d{2}-\d{2}$/;
   for (const [i, entry] of list.entries()) {
@@ -191,4 +195,26 @@ export function validateCurated(list: unknown): CuratedSpecial[] {
       throw new Error(`${where}: start/end must be YYYY-MM-DD with end ≥ start`);
   }
   return list as CuratedSpecial[];
+}
+
+/** specials.curated.json → december2026Concerts (UPDATES-3 §1.3): dates, squares and performers. */
+export function validateConcerts(value: unknown) {
+  if (value === undefined) return;
+  const v = value as { source?: unknown; concerts?: unknown; periods?: unknown };
+  const fail = (what: string) => {
+    throw new Error(`specials.curated.json → december2026Concerts: ${what}`);
+  };
+  if (typeof v.source !== 'string' || !/^https:\/\//.test(v.source)) fail('source must be an https URL');
+  if (!Array.isArray(v.concerts)) fail('concerts must be a list');
+  const seen = new Set<string>();
+  for (const [i, c] of (v.concerts as Record<string, unknown>[]).entries()) {
+    if (typeof c.date !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(c.date)) fail(`concerts[${i}].date must be YYYY-MM-DD`);
+    if (typeof c.square !== 'string' || !c.square) fail(`concerts[${i}].square is required`);
+    if (typeof c.performers !== 'string' || !c.performers) fail(`concerts[${i}].performers is required`);
+    if (c.time != null && (typeof c.time !== 'string' || !/^([01]\d|2[0-3]):[0-5]\d$/.test(c.time))) fail(`concerts[${i}].time must be HH:mm or null`);
+    const key = `${c.date}|${c.square}`;
+    if (seen.has(key)) fail(`concerts[${i}]: ${key} is listed twice`);
+    seen.add(key);
+  }
+  if (v.periods !== undefined && !Array.isArray(v.periods)) fail('periods must be a list');
 }

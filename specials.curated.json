@@ -1,231 +1,451 @@
-[
-  {
-    "id": "december-v-ljubljani",
-    "title": "December v Ljubljani",
-    "kind": "month",
-    "start": "2026-11-27",
-    "end": "2026-12-31",
-    "organizer": "Mestna občina Ljubljana",
-    "venues": ["Kongresni trg", "Prešernov trg", "Pogačarjev trg", "Novi trg", "Mestni trg"],
-    "description": "The city's festive programme: lights switched on on 27 November, a fair, and free concerts on five squares until New Year's Eve.",
-    "url": "https://www.ljubljana.si/sl/aktualno/novice/ljubljana-s-prizigom-luci-vstopa-v-praznicni-cas-2",
-    "priceText": "Brezplačno",
-    "aliases": ["December v Ljubljani", "Praznični december", "Festive Ljubljana"],
-    "groupBy": "venue",
-    "verified": "2026-11-29, ljubljana.si news 'Ljubljana s prižigom luči vstopa v praznični čas'"
-  },
-  {
-    "id": "animateka",
-    "title": "Animateka",
-    "kind": "festival",
-    "start": "2026-11-30",
-    "end": "2026-12-06",
-    "organizer": "Animateka",
-    "venues": ["Kinodvor", "Slovenska kinoteka"],
-    "description": "International animated film festival: competition programmes, retrospectives, two exhibitions and seven workshops.",
-    "url": "https://www.animateka.si/2026/",
-    "aliases": ["Animateka"],
-    "verified": "2026-11-29, ljubljana.si news '23. mednarodni festival animiranega filma Animateka' and kinoteka.si"
-  },
-  {
-    "id": "cofestival",
-    "title": "CoFestival",
-    "kind": "festival",
-    "start": null,
-    "end": null,
-    "organizer": "Kino Šiška, Plesni Teater Ljubljana, Cankarjev dom",
-    "venues": ["Kino Šiška"],
-    "description": "International festival of contemporary dance.",
-    "url": "https://cofestival.si/2026/",
-    "aliases": ["CoFestival"],
-    "note": "Dates come from the Kino Šiška listing (a multi-day run). Fill start/end here to override."
-  },
-  {
-    "id": "rogove-praznicne-delavnice",
-    "title": "Rogove praznične ustvarjalnice",
-    "kind": "week",
-    "start": null,
-    "end": null,
-    "organizer": "Center Rog",
-    "venues": ["Center Rog"],
-    "description": "Festive workshops in Center Rog's labs.",
-    "url": "https://center-rog.si/program/",
-    "aliases": ["Rogove praznične ustvarjalnice", "Rogove praznične delavnice"],
-    "note": "UPDATES.md gives 4.–19. 12. 2026. On 2026-11-29 center-rog.si lists the workshops as 'Rogove praznične ustvarjalnice: …', so without start/end here the range comes from the linked workshops."
-  },
-  {
-    "id": "november-gourmet-ljubljana",
-    "title": "November Gourmet Ljubljana",
-    "kind": "month",
-    "start": null,
-    "end": null,
-    "organizer": "Turizem Ljubljana",
-    "description": "A month of culinary events, tastings and restaurant menus.",
-    "url": "https://www.ljubljana.si/sl/aktualno/dogodki",
-    "aliases": ["November Gourmet"],
-    "note": "Every November. Add the year's dates and official page."
-  },
-  {
-    "id": "liffe",
-    "title": "LIFFe – Ljubljanski mednarodni filmski festival",
-    "kind": "festival",
-    "start": null,
-    "end": null,
-    "organizer": "Cankarjev dom",
-    "venues": ["Cankarjev dom", "Kinodvor", "Kino Šiška"],
-    "description": "Ljubljana International Film Festival.",
-    "url": "https://www.liffe.si/sl/",
-    "aliases": ["LIFFe", "Liffe", "Ljubljanski mednarodni filmski festival"],
-    "note": "Usually the second half of November."
-  },
-  {
-    "id": "slovenski-knjizni-sejem",
-    "title": "Slovenski knjižni sejem",
-    "kind": "festival",
-    "start": null,
-    "end": null,
-    "organizer": "Gospodarska zbornica Slovenije",
-    "venues": ["Cankarjev dom"],
-    "description": "The Slovenian Book Fair: publishers' stands, readings, talks and book launches.",
-    "url": "https://www.cd-cc.si/koledar",
-    "aliases": ["Slovenski knjižni sejem", "Knjižni sejem"],
-    "note": "Usually the last week of November in Cankarjev dom. knjiznisejem.si no longer belongs to the fair."
-  },
-  {
-    "id": "bio",
-    "title": "BIO – Bienale oblikovanja / Mesec oblikovanja",
-    "kind": "festival",
-    "start": null,
-    "end": null,
-    "organizer": "MAO – Muzej za arhitekturo in oblikovanje",
-    "url": "https://www.bio.si/",
-    "aliases": ["Bienale oblikovanja", "Mesec oblikovanja", "BIO 2"],
-    "note": "Only in design years."
-  },
-  {
-    "id": "junij-v-ljubljani",
-    "title": "Junij v Ljubljani",
-    "kind": "month",
-    "start": null,
-    "end": null,
-    "organizer": "Festival Ljubljana",
-    "venues": ["Kongresni trg"],
-    "description": "Open-air evenings in June; all events are free.",
-    "url": "https://www.ljubljanafestival.si/en/events/ljubljana-festival/",
-    "priceText": "Brezplačno",
-    "aliases": ["Junij v Ljubljani"],
-    "note": "Every June. All events free."
-  },
-  {
-    "id": "festival-ljubljana-poletni",
-    "title": "Festival Ljubljana (summer)",
-    "kind": "festival",
-    "start": null,
-    "end": null,
-    "organizer": "Festival Ljubljana",
-    "venues": ["Križanke", "Cankarjev dom", "Kongresni trg"],
-    "url": "https://www.ljubljanafestival.si/en/events/ljubljana-festival/",
-    "aliases": ["Ljubljana Festival"],
-    "note": "July–September. The adapter also finds it on ljubljanafestival.si."
-  },
-  {
-    "id": "svetlobna-gverila",
-    "title": "Svetlobna gverila",
-    "kind": "festival",
-    "start": null,
-    "end": null,
-    "organizer": "Svetlobna gverila",
-    "description": "Light art festival in the city centre.",
-    "url": "https://www.svetlobnagverila.net/",
-    "priceText": "Brezplačno",
-    "aliases": ["Svetlobna gverila", "Light Guerrilla"],
-    "note": "Usually late May / June."
-  },
-  {
-    "id": "ziva-knjizevnost",
-    "title": "Živa književnost",
-    "kind": "festival",
-    "start": null,
-    "end": null,
-    "description": "Literature festival for young readers and adults.",
-    "url": "https://www.ljubljana.si/sl/aktualno/dogodki",
-    "aliases": ["Živa književnost"],
-    "note": "Find the official page; zivaknjizevnost.si did not answer on 2026-11-29."
-  },
-  {
-    "id": "ljubljana-art-weekend",
-    "title": "Ljubljana Art Weekend",
-    "kind": "week",
-    "start": null,
-    "end": null,
-    "description": "Galleries and studios open their doors for a weekend.",
-    "url": "https://www.ljubljanaartweekend.com/",
-    "aliases": ["Ljubljana Art Weekend"]
-  },
-  {
-    "id": "teden-ljubljanskega-turizma",
-    "title": "Teden ljubljanskega turizma",
-    "kind": "week",
-    "start": null,
-    "end": null,
-    "organizer": "Turizem Ljubljana",
-    "url": "https://www.ljubljana.si/sl/aktualno/dogodki",
-    "aliases": ["Teden ljubljanskega turizma"]
-  },
-  {
-    "id": "poletje-v-siski",
-    "title": "Poletje v Šiški",
-    "kind": "season",
-    "start": null,
-    "end": null,
-    "organizer": "Kino Šiška",
-    "venues": ["Kino Šiška"],
-    "description": "Free summer concerts.",
-    "url": "https://www.kinosiska.si/dogodek",
-    "priceText": "Brezplačno",
-    "aliases": ["Poletje v Šiški"],
-    "note": "Summer; free concerts."
-  },
-  {
-    "id": "kinotecno-poletje",
-    "title": "Kinotečno poletje",
-    "kind": "season",
-    "start": null,
-    "end": null,
-    "organizer": "Slovenska kinoteka",
-    "url": "https://kinoteka.si/spored/",
-    "aliases": ["Kinotečno poletje"]
-  },
-  {
-    "id": "noc-knjige",
-    "title": "Noč knjige",
-    "kind": "festival",
-    "start": null,
-    "end": null,
-    "url": "https://www.ljubljana.si/sl/aktualno/dogodki",
-    "aliases": ["Noč knjige"],
-    "note": "Around 23 April (World Book Day)."
-  },
-  {
-    "id": "poletna-muzejska-noc",
-    "title": "Poletna muzejska noč",
-    "kind": "festival",
-    "start": null,
-    "end": null,
-    "url": "https://mgml.si/sl/dogodki/",
-    "aliases": ["Poletna muzejska noč"],
-    "note": "One Saturday in June; museums open late, mostly free."
-  },
-  {
-    "id": "center-rog-seasonal",
-    "title": "Center Rog seasonal programmes",
-    "kind": "season",
-    "start": null,
-    "end": null,
-    "organizer": "Center Rog",
-    "venues": ["Center Rog"],
-    "url": "https://center-rog.si/program/",
-    "aliases": ["Rog Expo"],
-    "note": "Multi-day Rog programmes are also found automatically by the Center Rog adapter."
+{
+  "$comment": "Hand-edited. `specials`: festivals, weeks and months (README → Editing specials). `december2026Concerts`: the December v Ljubljani square concerts as published by MOL (UPDATES-3 §1.3). The mol-december adapter merges them under its own output (the article wins on date + square) and uses them alone when the article cannot be read. time null = not announced (app: Evening · time TBA).",
+  "specials": [
+    {
+      "id": "december-v-ljubljani",
+      "title": "December v Ljubljani",
+      "kind": "month",
+      "start": "2026-11-27",
+      "end": "2027-01-01",
+      "organizer": "Mestna občina Ljubljana",
+      "venues": [
+        "Kongresni trg",
+        "Novi trg",
+        "Mestni trg",
+        "Trg francoske revolucije",
+        "Pogačarjev trg",
+        "Prešernov trg"
+      ],
+      "description": "The city's festive programme: lights switched on on 27 November, a fair, and free concerts on five squares until New Year's Eve, plus Queen Sensation on Kongresni trg on 1 January.",
+      "url": "https://www.ljubljana.si/sl/aktualno/novice/ljubljana-s-prizigom-luci-vstopa-v-praznicni-cas-2",
+      "priceText": "Brezplačno",
+      "aliases": [
+        "December v Ljubljani",
+        "Praznični december",
+        "Festive Ljubljana"
+      ],
+      "groupBy": "venue",
+      "verified": "2026-12-01, ljubljana.si news 'Ljubljana s prižigom luči vstopa v praznični čas' (section Glasbeni program)"
+    },
+    {
+      "id": "animateka",
+      "title": "Animateka",
+      "kind": "festival",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "organizer": "Animateka",
+      "venues": [
+        "Kinodvor",
+        "Slovenska kinoteka"
+      ],
+      "description": "International animated film festival: competition programmes, retrospectives, two exhibitions and seven workshops.",
+      "url": "https://www.animateka.si/2026/",
+      "aliases": [
+        "Animateka"
+      ],
+      "verified": "2026-11-29, ljubljana.si news '23. mednarodni festival animiranega filma Animateka' and kinoteka.si"
+    },
+    {
+      "id": "cofestival",
+      "title": "CoFestival",
+      "kind": "festival",
+      "start": null,
+      "end": null,
+      "organizer": "Kino Šiška, Plesni Teater Ljubljana, Cankarjev dom",
+      "venues": [
+        "Kino Šiška"
+      ],
+      "description": "International festival of contemporary dance.",
+      "url": "https://cofestival.si/2026/",
+      "aliases": [
+        "CoFestival"
+      ],
+      "note": "Dates come from the Kino Šiška listing (a multi-day run). Fill start/end here to override."
+    },
+    {
+      "id": "rogove-praznicne-delavnice",
+      "title": "Rogove praznične ustvarjalnice",
+      "kind": "week",
+      "start": null,
+      "end": null,
+      "organizer": "Center Rog",
+      "venues": [
+        "Center Rog"
+      ],
+      "description": "Festive workshops in Center Rog's labs.",
+      "url": "https://center-rog.si/program/",
+      "aliases": [
+        "Rogove praznične ustvarjalnice",
+        "Rogove praznične delavnice"
+      ],
+      "note": "UPDATES.md gives 4.–19. 12. 2026. On 2026-11-29 center-rog.si lists the workshops as 'Rogove praznične ustvarjalnice: …', so without start/end here the range comes from the linked workshops."
+    },
+    {
+      "id": "november-gourmet-ljubljana",
+      "title": "November Gourmet Ljubljana",
+      "kind": "month",
+      "start": null,
+      "end": null,
+      "organizer": "Turizem Ljubljana",
+      "description": "A month of culinary events, tastings and restaurant menus.",
+      "url": "https://www.ljubljana.si/sl/aktualno/dogodki",
+      "aliases": [
+        "November Gourmet"
+      ],
+      "note": "Every November. Add the year's dates and official page."
+    },
+    {
+      "id": "liffe",
+      "title": "LIFFe – Ljubljanski mednarodni filmski festival",
+      "kind": "festival",
+      "start": null,
+      "end": null,
+      "organizer": "Cankarjev dom",
+      "venues": [
+        "Cankarjev dom",
+        "Kinodvor",
+        "Kino Šiška"
+      ],
+      "description": "Ljubljana International Film Festival.",
+      "url": "https://www.liffe.si/sl/",
+      "aliases": [
+        "LIFFe",
+        "Liffe",
+        "Ljubljanski mednarodni filmski festival"
+      ],
+      "note": "Usually the second half of November."
+    },
+    {
+      "id": "slovenski-knjizni-sejem",
+      "title": "Slovenski knjižni sejem",
+      "kind": "festival",
+      "start": null,
+      "end": null,
+      "organizer": "Gospodarska zbornica Slovenije",
+      "venues": [
+        "Cankarjev dom"
+      ],
+      "description": "The Slovenian Book Fair: publishers' stands, readings, talks and book launches.",
+      "url": "https://www.cd-cc.si/koledar",
+      "aliases": [
+        "Slovenski knjižni sejem",
+        "Knjižni sejem"
+      ],
+      "note": "Usually the last week of November in Cankarjev dom. knjiznisejem.si no longer belongs to the fair."
+    },
+    {
+      "id": "bio",
+      "title": "BIO – Bienale oblikovanja / Mesec oblikovanja",
+      "kind": "festival",
+      "start": null,
+      "end": null,
+      "organizer": "MAO – Muzej za arhitekturo in oblikovanje",
+      "url": "https://www.bio.si/",
+      "aliases": [
+        "Bienale oblikovanja",
+        "Mesec oblikovanja",
+        "BIO 2"
+      ],
+      "note": "Only in design years."
+    },
+    {
+      "id": "junij-v-ljubljani",
+      "title": "Junij v Ljubljani",
+      "kind": "month",
+      "start": null,
+      "end": null,
+      "organizer": "Festival Ljubljana",
+      "venues": [
+        "Kongresni trg"
+      ],
+      "description": "Open-air evenings in June; all events are free.",
+      "url": "https://www.ljubljanafestival.si/en/events/ljubljana-festival/",
+      "priceText": "Brezplačno",
+      "aliases": [
+        "Junij v Ljubljani"
+      ],
+      "note": "Every June. All events free."
+    },
+    {
+      "id": "festival-ljubljana-poletni",
+      "title": "Festival Ljubljana (summer)",
+      "kind": "festival",
+      "start": null,
+      "end": null,
+      "organizer": "Festival Ljubljana",
+      "venues": [
+        "Križanke",
+        "Cankarjev dom",
+        "Kongresni trg"
+      ],
+      "url": "https://www.ljubljanafestival.si/en/events/ljubljana-festival/",
+      "aliases": [
+        "Ljubljana Festival"
+      ],
+      "note": "July–September. The adapter also finds it on ljubljanafestival.si."
+    },
+    {
+      "id": "svetlobna-gverila",
+      "title": "Svetlobna gverila",
+      "kind": "festival",
+      "start": null,
+      "end": null,
+      "organizer": "Svetlobna gverila",
+      "description": "Light art festival in the city centre.",
+      "url": "https://www.svetlobnagverila.net/",
+      "priceText": "Brezplačno",
+      "aliases": [
+        "Svetlobna gverila",
+        "Light Guerrilla"
+      ],
+      "note": "Usually late May / June."
+    },
+    {
+      "id": "ziva-knjizevnost",
+      "title": "Živa književnost",
+      "kind": "festival",
+      "start": null,
+      "end": null,
+      "description": "Literature festival for young readers and adults.",
+      "url": "https://www.ljubljana.si/sl/aktualno/dogodki",
+      "aliases": [
+        "Živa književnost"
+      ],
+      "note": "Find the official page; zivaknjizevnost.si did not answer on 2026-11-29."
+    },
+    {
+      "id": "ljubljana-art-weekend",
+      "title": "Ljubljana Art Weekend",
+      "kind": "week",
+      "start": null,
+      "end": null,
+      "description": "Galleries and studios open their doors for a weekend.",
+      "url": "https://www.ljubljanaartweekend.com/",
+      "aliases": [
+        "Ljubljana Art Weekend"
+      ]
+    },
+    {
+      "id": "teden-ljubljanskega-turizma",
+      "title": "Teden ljubljanskega turizma",
+      "kind": "week",
+      "start": null,
+      "end": null,
+      "organizer": "Turizem Ljubljana",
+      "url": "https://www.ljubljana.si/sl/aktualno/dogodki",
+      "aliases": [
+        "Teden ljubljanskega turizma"
+      ]
+    },
+    {
+      "id": "poletje-v-siski",
+      "title": "Poletje v Šiški",
+      "kind": "season",
+      "start": null,
+      "end": null,
+      "organizer": "Kino Šiška",
+      "venues": [
+        "Kino Šiška"
+      ],
+      "description": "Free summer concerts.",
+      "url": "https://www.kinosiska.si/dogodek",
+      "priceText": "Brezplačno",
+      "aliases": [
+        "Poletje v Šiški"
+      ],
+      "note": "Summer; free concerts."
+    },
+    {
+      "id": "kinotecno-poletje",
+      "title": "Kinotečno poletje",
+      "kind": "season",
+      "start": null,
+      "end": null,
+      "organizer": "Slovenska kinoteka",
+      "url": "https://kinoteka.si/spored/",
+      "aliases": [
+        "Kinotečno poletje"
+      ]
+    },
+    {
+      "id": "noc-knjige",
+      "title": "Noč knjige",
+      "kind": "festival",
+      "start": null,
+      "end": null,
+      "url": "https://www.ljubljana.si/sl/aktualno/dogodki",
+      "aliases": [
+        "Noč knjige"
+      ],
+      "note": "Around 23 April (World Book Day)."
+    },
+    {
+      "id": "poletna-muzejska-noc",
+      "title": "Poletna muzejska noč",
+      "kind": "festival",
+      "start": null,
+      "end": null,
+      "url": "https://mgml.si/sl/dogodki/",
+      "aliases": [
+        "Poletna muzejska noč"
+      ],
+      "note": "One Saturday in June; museums open late, mostly free."
+    },
+    {
+      "id": "center-rog-seasonal",
+      "title": "Center Rog seasonal programmes",
+      "kind": "season",
+      "start": null,
+      "end": null,
+      "organizer": "Center Rog",
+      "venues": [
+        "Center Rog"
+      ],
+      "url": "https://center-rog.si/program/",
+      "aliases": [
+        "Rog Expo"
+      ],
+      "note": "Multi-day Rog programmes are also found automatically by the Center Rog adapter."
+    }
+  ],
+  "december2026Concerts": {
+    "source": "https://www.ljubljana.si/sl/aktualno/novice/ljubljana-s-prizigom-luci-vstopa-v-praznicni-cas-2",
+    "verified": "2026-12-01, section 'Glasbeni program'. Excluded by rules.json (school/children): 14. 12. Novi trg (osnovnošolci, Hit betona Mladih zmajev); 14.–16. 12. Mestni trg (zbori osnovnih šol).",
+    "periods": [
+      {
+        "square": "Pogačarjev trg",
+        "start": "2026-11-27",
+        "end": "2026-12-31",
+        "text": "Na Pogačarjevem trgu bodo med 27. novembrom in 31. decembrom nastopili različni izvajalci popularne in narodnozabavne glasbe."
+      }
+    ],
+    "concerts": [
+      {
+        "date": "2026-12-15",
+        "time": null,
+        "square": "Novi trg",
+        "performers": "Plateau"
+      },
+      {
+        "date": "2026-12-16",
+        "time": null,
+        "square": "Novi trg",
+        "performers": "Jana Šušteršič z bendom"
+      },
+      {
+        "date": "2026-12-17",
+        "time": null,
+        "square": "Novi trg",
+        "performers": "HELP! – A Beatles Tribute"
+      },
+      {
+        "date": "2026-12-18",
+        "time": null,
+        "square": "Novi trg",
+        "performers": "Saraphines"
+      },
+      {
+        "date": "2026-12-19",
+        "time": null,
+        "square": "Novi trg",
+        "performers": "Big Band Domžale z gostjo Patricijo Škof"
+      },
+      {
+        "date": "2026-12-20",
+        "time": null,
+        "square": "Novi trg",
+        "performers": "Masharik"
+      },
+      {
+        "date": "2026-12-21",
+        "time": null,
+        "square": "Novi trg",
+        "performers": "Veronika Strnad z bendom"
+      },
+      {
+        "date": "2026-12-22",
+        "time": null,
+        "square": "Novi trg",
+        "performers": "Katalena"
+      },
+      {
+        "date": "2026-12-23",
+        "time": null,
+        "square": "Novi trg",
+        "performers": "Žan Videc"
+      },
+      {
+        "date": "2026-12-25",
+        "time": null,
+        "square": "Novi trg",
+        "performers": "Pepel in Kri"
+      },
+      {
+        "date": "2026-12-24",
+        "time": null,
+        "square": "Mestni trg",
+        "performers": "Tradicionalni božični koncert z Evo Černe Avbelj"
+      },
+      {
+        "date": "2026-12-31",
+        "time": "21:00",
+        "square": "Mestni trg",
+        "performers": "Eva Boto & Band, gost: Rok Piletič"
+      },
+      {
+        "date": "2026-12-26",
+        "time": null,
+        "square": "Kongresni trg",
+        "performers": "Luka Basi, Tony Cetinski"
+      },
+      {
+        "date": "2026-12-27",
+        "time": null,
+        "square": "Kongresni trg",
+        "performers": "MI2, Big Foot Mama"
+      },
+      {
+        "date": "2026-12-28",
+        "time": null,
+        "square": "Kongresni trg",
+        "performers": "Flirrt, Fehtarji"
+      },
+      {
+        "date": "2026-12-29",
+        "time": null,
+        "square": "Kongresni trg",
+        "performers": "Tabu, Ivan Zak"
+      },
+      {
+        "date": "2026-12-30",
+        "time": null,
+        "square": "Kongresni trg",
+        "performers": "Bruno Rački, Petar Grašo"
+      },
+      {
+        "date": "2026-12-31",
+        "time": "21:00",
+        "square": "Kongresni trg",
+        "performers": "Lea Sirk, Samuel Lucas"
+      },
+      {
+        "date": "2027-01-01",
+        "time": null,
+        "square": "Kongresni trg",
+        "performers": "Queen Sensation"
+      },
+      {
+        "date": "2026-12-30",
+        "time": null,
+        "square": "Trg francoske revolucije",
+        "performers": "Majmunska Posla, Delta Riff, DEMM, Alo!Stari"
+      },
+      {
+        "date": "2026-12-31",
+        "time": "21:00",
+        "square": "Trg francoske revolucije",
+        "performers": "Noctiferia, Koala Voice, Klemen Klemen"
+      }
+    ]
   }
-]
+}

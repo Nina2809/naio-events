@@ -41,6 +41,27 @@ export function pageSeason(text: string): number | null {
   return years.length ? Math.max(...years) : null;
 }
 
+/**
+ * Date ranges with their time from a page header: "14 Dec 2026, 18:00-21:00",
+ * "15 Dec - 25 Dec 2026, 19:00-21:00" → [{ from: "2026-12-14", to: "2026-12-14", time: "18:00" }, …].
+ */
+export function headerRanges(text: string): { from: string; to: string; time: string }[] {
+  const t = fold(text);
+  const out: { from: string; to: string; time: string }[] = [];
+  const re = new RegExp(`(\\d{1,2})\\.?\\s*${MONTH}(?:\\s*(?:20\\d{2}))?(?:\\s*[–-]\\s*(\\d{1,2})\\.?\\s*${MONTH})?\\s*(20\\d{2}),?\\s*([01]?\\d|2[0-3])[:.]([0-5]\\d)`, 'g');
+  const iso = (y: number, mon: number, d: string) => `${y}-${String(mon).padStart(2, '0')}-${d.padStart(2, '0')}`;
+  for (const m of t.matchAll(re)) {
+    const year = Number(m[5]);
+    const m1 = MONTHS[m[2]!.replace(/\.$/, '')] ?? 12;
+    const m2 = m[4] ? (MONTHS[m[4].replace(/\.$/, '')] ?? 12) : m1;
+    // "30 Dec – 1 Jan 2027": the year belongs to the end of the range.
+    const fromYear = m1 === 12 && m2 === 1 ? year - 1 : year;
+    const from = iso(fromYear, m1, m[1]!);
+    out.push({ from, to: m[3] ? iso(year, m2, m[3]) : from, time: `${m[6]!.padStart(2, '0')}:${m[7]}` });
+  }
+  return out;
+}
+
 /** Text blocks of the page's main content, in order (headings, paragraphs, list items, table cells). */
 function blocks($: CheerioAPI) {
   const root = $('main').first().length ? $('main').first() : $('body');
@@ -97,6 +118,8 @@ export function parseSquarePage(page: string, opts: { url: string; square: strin
   if (status !== 'current') return result;
   // The page header usually gives the daily time ("19:30–22:30").
   const defaultTime = parseTime(all.slice(0, 600));
+  // A page may give different times for different dates (Novi trg: 14 Dec 18:00, 15–25 Dec 19:00).
+  const ranges = headerRanges(all);
   let square = opts.square;
   const seen = new Set<string>();
   for (const block of list) {
@@ -116,7 +139,6 @@ export function parseSquarePage(page: string, opts: { url: string; square: strin
         where = squareIn(prefix[1]!);
         segment = prefix[2]!;
       }
-      const time = parseTime(segment) ?? defaultTime;
       const title = clean(
         segment
           .replace(/\(?\b(?:at|ob|od)?\s*([01]?\d|2[0-3])[:.]([0-5]\d)(?:\s*[–-]\s*([01]?\d|2[0-3])[:.]([0-5]\d))?\s*(?:h|uri)?\)?/gi, ' ')
@@ -129,6 +151,7 @@ export function parseSquarePage(page: string, opts: { url: string; square: strin
       const month = m[2] ? MONTHS[m[2].toLowerCase().replace(/\.$/, '')]! : Number(m[3]);
       const year = month === 1 ? (season ?? current) + 1 : (season ?? current);
       const date = `${year}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+      const time = parseTime(segment) ?? ranges.find((r) => r.from <= date && date <= r.to)?.time ?? defaultTime;
       const key = `${date}|${where}`;
       if (seen.has(key)) continue;
       seen.add(key);

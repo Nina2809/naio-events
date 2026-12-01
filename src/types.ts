@@ -10,6 +10,8 @@ export type RawEvent = {
   date: string;
   /** HH:mm, or null when only the day is known */
   time: string | null;
+  /** false: the event has a time, but the source does not give it yet (app: "Evening · time TBA"). */
+  timeKnown?: false;
   endTime?: string | null;
   venue?: string;
   address?: string | null;
@@ -52,6 +54,8 @@ export type RawSpecial = {
   url: string;
   image?: string | null;
   priceText?: string;
+  /** Id of the special this one belongs to (Pogačarjev trg's concerts inside December v Ljubljani). */
+  parent?: string;
 };
 
 /** `dropped` counts items the adapter itself filtered out (e.g. sport at Stožice, unparsable cards). */
@@ -72,6 +76,8 @@ export type NormalizedEvent = {
   start: string;
   end: string | null;
   allDay: boolean;
+  /** Only present (false) for a day-only event whose time is not announced yet: "Evening · time TBA". */
+  timeKnown?: false;
   venue: string;
   address: string | null;
   /** Lowest price in EUR, 0 when free, null when unknown. */
@@ -112,6 +118,8 @@ export type Special = {
   source: string;
   /** "venue": the app groups this special's events by venue (the December squares). */
   groupBy?: 'venue';
+  /** Parent special id: shown inside it (e.g. "Concerts on Pogačarjev trg" in December v Ljubljani). */
+  parent?: string;
 };
 
 export type Http = {
