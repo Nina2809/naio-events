@@ -10,11 +10,13 @@
   },
   "scripts": {
     "scrape": "node src/index.ts",
-    "test": "node --test test/mklj.test.ts test/mklj-scan.test.ts test/relevance.test.ts test/december.test.ts test/mol-december.test.ts test/bookclubs.test.ts test/rules.test.ts test/specials.test.ts test/run-alert.test.ts",
+    "test": "node --test test/mklj.test.ts test/mklj-scan.test.ts test/relevance.test.ts test/december.test.ts test/mol-december.test.ts test/bookclubs.test.ts test/bookclubs-merge.test.ts test/rules.test.ts test/specials.test.ts test/run-alert.test.ts",
     "typecheck": "tsc --noEmit",
     "bookclubs": "node src/bookclubs-run.ts scan",
     "bookclubs:notify": "node src/bookclubs-run.ts notify",
     "bookclubs:test-notify": "node src/bookclubs-run.ts test-notify",
+    "bookclubs:stamp": "node src/bookclubs-run.ts stamp",
+    "test:bookclubs": "node --test test/bookclubs.test.ts test/bookclubs-merge.test.ts",
     "test:relevance": "node --test test/relevance.test.ts test/mklj.test.ts test/mklj-scan.test.ts test/december.test.ts test/mol-december.test.ts test/bookclubs.test.ts test/live-output.test.ts"
   },
   "dependencies": {

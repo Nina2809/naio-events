@@ -398,6 +398,11 @@ const isAdult = (card: MkljCard, r: Rules) => {
 };
 /** At most this many detail pages per run, so one markup change cannot make a run take an hour. */
 const MAX_DETAILS = 400;
+/**
+ * Book-club detail pages have their own budget: they are never cached between runs (a "no book yet"
+ * must be re-checked every hour, UPDATES-5 §1.2) and must not be crowded out by other events.
+ */
+const MAX_BOOK_CLUB_DETAILS = 300;
 /** About one day of events per list page (10 events), so 130 pages reach the 120-day book-club horizon. */
 const LIST_PAGES = 130;
 
@@ -464,9 +469,12 @@ export async function scanMklj(
   const lastDay = lastDayFor(opts.from, r);
   const seen = new Set<string>();
   const details = new Map<string, MkljDetail | null>();
-  const detail = async (url: string) => {
+  let bookClubPages = 0;
+  /** `bookClub`: book-club pages are re-read on every run (UPDATES-5 §1.2), past the general cap. */
+  const detail = async (url: string, bookClub = false) => {
     if (details.has(url)) return details.get(url)!;
-    if (scan.detailPages >= MAX_DETAILS) return null;
+    if (bookClub ? bookClubPages >= MAX_BOOK_CLUB_DETAILS : scan.detailPages >= MAX_DETAILS) return null;
+    if (bookClub) bookClubPages += 1;
     scan.detailPages += 1;
     try {
       const page = parseMkljDetail(await http.text(url));
@@ -492,7 +500,7 @@ export async function scanMklj(
     }
     const needsDate = !card.dateFromCard && !pageDateTrusted;
     if (card.incomplete || needsDate || isBookClubType(card.typeTag)) {
-      const page = await detail(card.url);
+      const page = await detail(card.url, isBookClubType(card.typeTag));
       if (page) {
         const dated = card.dateFromCard;
         card = withDetail(card, page);

@@ -1,7 +1,9 @@
 name: Book clubs
 
-# Hourly: scan only MKLJ book clubs (light), rebuild data/bookclubs.json, and push a notification
-# through ntfy for every meeting that was not there before (README → "Book-club notifications").
+# Hourly: test the merge, scan only MKLJ book clubs, merge with the previous data/bookclubs.json
+# (firstSeenAt, bookKey, bookAnnouncedAt; past and vanished meetings dropped), commit it when it
+# changed, stamp meta.json → bookclubsCheckedAt, and send one ntfy push listing new meetings and
+# new or changed books (README → "Book-club notifications").
 on:
   schedule:
     # Every hour at :41, away from the 6-hourly scrape at :23 and the busy top of the hour (on 30 Nov
@@ -20,8 +22,9 @@ permissions:
   # run-alert.ts: read this workflow's earlier runs, start Scrape if GitHub skipped it.
   actions: write
 
-# Its own group: this job writes only data/bookclubs.json, which the 6-hourly scrape never writes,
-# so the two can never overwrite each other's files. A shared group would let GitHub cancel a
+# Its own group: this job writes data/bookclubs.json (which the 6-hourly scrape never writes) and only
+# the bookclubsCheckedAt field of data/meta.json (which the scrape keeps), so the two never overwrite
+# each other's data. A shared group would let GitHub cancel a
 # pending scrape whenever a newer book-club run queued up.
 concurrency:
   group: bookclubs
@@ -51,30 +54,49 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: npm run bookclubs:test-notify
 
+      # UPDATES-5 §1.6: the merge logic is tested before anything is written; a failure stops the run
+      # (nothing is committed) and the alert step at the end reports it.
+      - name: Test the book-club merge (npm run test:bookclubs)
+        if: ${{ !inputs.test_notification }}
+        run: npm run test:bookclubs
+
       - name: Scan MKLJ book clubs
         if: ${{ !inputs.test_notification }}
         run: npm run bookclubs
 
-      - name: Commit data/bookclubs.json if it changed
+      # data/bookclubs.json only when a meeting really changed (generatedAt ignored, §1.5);
+      # data/meta.json gets bookclubsCheckedAt on every run. The 6-hourly Scrape also writes
+      # meta.json, so each attempt starts from the newest main and re-applies both changes: never a
+      # rebase conflict, never an overwrite of Scrape's fields.
+      - name: Commit data/bookclubs.json (if changed) and bookclubsCheckedAt
         if: ${{ !inputs.test_notification }}
         run: |
-          if git diff --quiet -- data/bookclubs.json && [ -z "$(git ls-files --others --exclude-standard data/bookclubs.json)" ]; then
-            echo "No changes in data/bookclubs.json."
-            exit 0
+          changed=0
+          if ! git diff --quiet -- data/bookclubs.json || [ -n "$(git ls-files --others --exclude-standard data/bookclubs.json)" ]; then
+            changed=1
+            cp data/bookclubs.json "$RUNNER_TEMP/bookclubs.json"
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
-          git add data/bookclubs.json
-          git commit -m "data: book clubs $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-          # The 6-hourly scrape may have pushed meanwhile; it never touches this file, so a rebase is clean.
-          for attempt in 1 2 3; do
-            git pull --rebase && git push && exit 0
+          for attempt in 1 2 3 4; do
+            git fetch origin main
+            git reset --hard origin/main
+            if [ "$changed" = 1 ]; then cp "$RUNNER_TEMP/bookclubs.json" data/bookclubs.json; fi
+            npm run --silent bookclubs:stamp
+            git add data/bookclubs.json data/meta.json
+            if [ "$changed" = 1 ]; then
+              git commit -m "data: book clubs $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            else
+              git commit -m "data: book clubs checked $(date -u +%Y-%m-%dT%H:%M:%SZ) (no change)"
+            fi
+            git push origin HEAD:main && exit 0
             sleep $((attempt * 10))
           done
           exit 1
 
-      # Only after the push, so a failed run cannot announce the same meeting twice.
-      - name: Notify new meetings (ntfy)
+      # Only after the push, so a failed run cannot announce the same change twice. One push per run,
+      # only for new meetings and new or changed books (§1.4); none when nothing changed.
+      - name: Notify book-club changes (ntfy)
         if: ${{ !inputs.test_notification }}
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}

@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026-12-01 — Update 5 (book clubs)
+
+- **Stable ids and announcement history** in `data/bookclubs.json` (`version: 2`): `id` from the MKLJ URL slug,
+  `startTime`, `venue`, `bookKey`, `firstSeenAt`, `bookAnnouncedAt`. `mergeBookClubs` keeps the history across runs
+  (matching older hash-id files by URL + date, so the switch announces nothing).
+- Book-club detail pages are re-read every run with their own budget (300), so a later announcement or a changed book is
+  picked up; a book is kept when its page fails once. Past meetings (Ljubljana date) and vanished ones are removed.
+- **One ntfy push per run**, in Slovenian, only for new meetings and new or changed books; none without changes.
+- `data/bookclubs.json` is committed only when a meeting changed (generatedAt ignored); `meta.json →
+  bookclubsCheckedAt` is stamped on every run (Scrape keeps the field; the hourly job re-applies it on the newest
+  `main`, Scrape rebases with `-X theirs`).
+- `npm run test:bookclubs` (merge fixtures, fixed clock at 00:30/23:30 Ljubljana, Domačica regression) runs before the
+  scan in CI; a failure commits nothing and the existing failure alert reports it. `--previous/--out/--dry-run` for
+  local simulation; `bookclubs:notify -- --dry-run`.
+
 ## 2026-12-01 — Update 3
 
 - **December concerts from the City of Ljubljana (`mol-december`).** New primary source: the MOL article's

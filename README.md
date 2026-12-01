@@ -18,8 +18,8 @@ Files:
 | `data/events.json` | Scrape (6-hourly) | Published events, today + 62 days, sorted by start. |
 | `data/specials.json` | Scrape | Specials running now or starting within 60 days, with the IDs of their events. |
 | `data/rules.json` | Scrape | A copy of `rules.json`; the app applies its blocked rules again before display. |
-| `data/meta.json` | Scrape | `fetchedAt`, `checkedAt`, `status`, `rulesVersion`, per-source counts, excluded-by-rule counts, the quality gate, MKLJ coverage, notices. |
-| `data/bookclubs.json` | Book clubs (hourly) | Upcoming book-club meetings (today + 120 days) with book, author, library, time. |
+| `data/meta.json` | Scrape (+ Book clubs: `bookclubsCheckedAt`) | `fetchedAt`, `checkedAt`, `status`, `rulesVersion`, per-source counts, excluded-by-rule counts, the quality gate, MKLJ coverage, notices; `bookclubsCheckedAt` = last hourly book-club check. |
+| `data/bookclubs.json` | Book clubs (hourly) | Upcoming book-club meetings (today + 120 days) with book, author, library, time, and announcement history (see [Book-club data](#book-club-data)). |
 | `rules.json` | You | Who the feed is for: audiences, types, blocked keywords and series, allowed venues, minimums, December pages. |
 | `specials.curated.json` | You | Recurring programmes (see [Editing specials](#editing-specials)). |
 
@@ -27,16 +27,19 @@ Files:
 
 - **Scrape, every 6 hours** (`.github/workflows/scrape.yml`, 00:23/06:23/12:23/18:23 UTC, about 10–15 minutes):
   unit tests → scrape → **quality gate** (`npm run test:relevance`) → commit `data/` (`data: update <ISO time>`).
-- **Book clubs, every hour** (`.github/workflows/bookclubs.yml`, at :41, 3–6 minutes): scans only MKLJ book clubs,
-  commits `data/bookclubs.json` when it changed, then sends a push notification for every new meeting
+- **Book clubs, every hour** (`.github/workflows/bookclubs.yml`, at :41, 3–6 minutes): merge tests
+  (`npm run test:bookclubs`; a failure stops the run, nothing is committed) → scan only MKLJ book clubs → merge with the
+  previous file → commit `data/bookclubs.json` only when a meeting changed, and `meta.json → bookclubsCheckedAt` on
+  every run → one push listing new meetings and new or changed books
   (see [Book-club notifications](#book-club-notifications-ntfy)).
 - **Manual run:** on GitHub, **Actions → Scrape → Run workflow** (or **Book clubs → Run workflow**), branch `main`.
   From a terminal: `gh workflow run scrape.yml && gh run watch`.
-- **The two workflows never write the same file.** Scrape writes `events.json`, `specials.json`, `rules.json` and
-  `meta.json`; Book clubs writes only `bookclubs.json`. Each has its own concurrency group, so one never cancels the
-  other, and each rebases before pushing.
-- **Rebuilt from scratch.** Every run generates `events.json`, `specials.json` and `bookclubs.json` anew; nothing is
-  merged with earlier output, except `firstSeenAt` of book-club meetings and the "keep the last good data" rule below.
+- **The two workflows never write the same data.** Scrape writes `events.json`, `specials.json`, `rules.json` and
+  `meta.json` (keeping `bookclubsCheckedAt`); Book clubs writes `bookclubs.json` and only the `bookclubsCheckedAt`
+  field of `meta.json`, re-applied on top of the newest `main` on every push attempt. Each has its own concurrency
+  group, so one never cancels the other.
+- **Rebuilt from scratch.** Every run generates `events.json` and `specials.json` anew. `bookclubs.json` is rebuilt from
+  the scrape too, but merged with the previous file for its history fields (below).
   The app replaces its saved copy with the downloaded files, so removed events also disappear from the phone.
 - **`meta.json` changes on every run** (`checkedAt`). `fetchedAt` moves only when events, specials or rules change,
   and the app downloads the events only then. When `rulesVersion` changes, the app downloads `rules.json` and
@@ -100,16 +103,44 @@ Other rules (in code):
   between requests to one host (more if `Crawl-delay` asks), never two requests to one host at once, 25 s timeout. The
   scraper identifies itself as `naio-events/1.0 (personal, non-commercial event digest; +https://github.com/<owner>/naio-events)`.
 
+## Book-club data
+
+Each meeting in `data/bookclubs.json` (`version: 2`) has, besides date, time, library, room, title and URL:
+
+| Field | Meaning |
+|---|---|
+| `id` | Stable id from the MKLJ URL slug (`domacica-nekadilci-brez-otrok`; recurring events add the date, `nemski-bralni-krog-za-odrasle-14-2026-12-01`). |
+| `startTime`, `venue` | Same as `time`; library plus room. |
+| `bookTitle`, `bookAuthor` | `null` while the book is not announced. |
+| `bookKey` | `booktitle\|bookauthor`, lower case, no diacritics; `null` without a book. The app's "New" uses `id` + `bookKey`. |
+| `firstSeenAt` | When the meeting first appeared in our data. |
+| `bookAnnouncedAt` | When the current `bookKey` was first seen; `null` without a book. |
+
+Every hour (`mergeBookClubs` in `src/bookclubs.ts`): each scraped meeting is matched to the previous file by `id`
+(files from before `bookKey` by URL + date, so the switch to slug ids announced nothing). A new id gets
+`firstSeenAt = now`; a book that appears or changes gets `bookAnnouncedAt = now`; an unchanged book keeps its time.
+Every book-club detail page is read again on every run (no "no book yet" is cached), with its own budget of 300
+pages; if a page cannot be read, a book seen before is kept rather than "lost" and re-announced. Meetings before today
+(Europe/Ljubljana, so today's stay until midnight) and meetings no longer on the site are removed.
+
+Simulate locally without touching `data/` or sending anything:
+
+```sh
+npm run bookclubs -- --previous /tmp/previous.json --out /tmp/next.json --dry-run   # prints the push it would send
+npm run bookclubs:notify -- --dry-run                                               # the push for the last real scan
+```
+
 ## Book-club notifications (ntfy)
 
 The app alone cannot notify reliably (no server; iOS background refresh is unpredictable), so the hourly
 **Book clubs** workflow pushes a notification through [ntfy](https://ntfy.sh) — free, no account, no server —
-whenever a new meeting appears, e.g.
+for a **new meeting** or a **new or changed book** — one push per run listing the changes, none when nothing changed:
 
-> **New book club: Nekadilci brez otrok**
-> Domačica · Knjižnica Šiška · Thu 17 Dec 18:00
+> **Bralni klubi: 1 nova knjiga**
+> Nova knjiga: "Nekadilci brez otrok" – Nika Nikolič, Knjižnica Domžale, 9. 12.
 
-Tapping it opens the event page. The app also shows a NEW tag and a local notification on its next refresh.
+Tapping it opens the event page (or the MKLJ events list for several changes). The app also shows a "New" badge on
+Book clubs and a local notification on its next refresh.
 
 ### Set it up (once, about 5 minutes)
 
@@ -128,9 +159,9 @@ Tapping it opens the event page. The app also shows a NEW tag and a local notifi
 
 Notes:
 
-- The first run with an empty `data/bookclubs.json` records every meeting without notifying. After that each new meeting
-  sends one notification. More than 10 new meetings at once (e.g. after a parser change) send one summary instead.
-- Notifications go out only after `data/bookclubs.json` is pushed, so a failed run never announces a meeting twice.
+- The first run with an empty `data/bookclubs.json` records every meeting without notifying. After that each run with
+  changes sends one push. More than 15 changes at once (e.g. after a parser change) send a short summary instead.
+- Notifications go out only after the commit is pushed, so a failed run never announces a change twice.
 - Without the `NTFY_TOPIC` secret the job still updates `data/bookclubs.json`; it just skips the notifications.
 - To stop notifications, unsubscribe in the ntfy app, or delete the secret.
 

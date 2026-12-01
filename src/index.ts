@@ -158,7 +158,7 @@ async function main() {
 
   // ---- keep the last good data ----
   const previousEvents = await readJson<{ events: unknown[] }>(join(DATA, 'events.json'));
-  const previousMeta = await readJson<{ fetchedAt?: string; total?: number }>(join(DATA, 'meta.json'));
+  const previousMeta = await readJson<{ fetchedAt?: string; total?: number; bookclubsCheckedAt?: string }>(join(DATA, 'meta.json'));
   const previousTotal = previousEvents?.events.length ?? 0;
   const problems: string[] = [];
   for (const r of reports) if (!r.ok) problems.push(`${r.id}: ${r.error}`);
@@ -222,6 +222,8 @@ async function main() {
     status,
     fetchedAt,
     checkedAt: now,
+    // Written by the hourly Book clubs job (UPDATES-5 §1.5); kept here so this rewrite does not drop it.
+    ...(previousMeta?.bookclubsCheckedAt ? { bookclubsCheckedAt: previousMeta.bookclubsCheckedAt } : null),
     window,
     total: publish ? events.length : previousTotal,
     found: events.length,

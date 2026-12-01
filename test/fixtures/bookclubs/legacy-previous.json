@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-01T06:21:31.000Z",
+  "rulesVersion": "x",
+  "timeZone": "Europe/Ljubljana",
+  "bookClubs": [
+    {
+      "id": "a70d958ae791a272",
+      "title": "Bralna skupina a70d958ae791a272",
+      "groupName": "Bralna skupina a70d958ae791a272",
+      "bookTitle": "Nekadilci brez otrok",
+      "bookAuthor": "Nika Nikolič",
+      "bookConfidence": "title",
+      "library": "Knjižnica Domžale",
+      "room": null,
+      "date": "2026-12-17",
+      "time": "18:00",
+      "endTime": null,
+      "start": "2026-12-17T18:00:00.000+01:00",
+      "facilitator": null,
+      "registration": null,
+      "url": "https://www.mklj.si/dogodek/domacica-nekadilci-brez-otrok/",
+      "source": "Mestna knjižnica Ljubljana",
+      "firstSeenAt": "2026-11-30T16:13:56.297Z"
+    },
+    {
+      "id": "59dc2e74b3a69993",
+      "title": "Bralna skupina 59dc2e74b3a69993",
+      "groupName": "Bralna skupina 59dc2e74b3a69993",
+      "bookTitle": null,
+      "bookAuthor": null,
+      "bookConfidence": "unknown",
+      "library": "Knjižnica Domžale",
+      "room": null,
+      "date": "2026-12-15",
+      "time": "18:00",
+      "endTime": null,
+      "start": "2026-12-15T18:00:00.000+01:00",
+      "facilitator": null,
+      "registration": null,
+      "url": "https://www.mklj.si/dogodek/nemski-bralni-krog-za-odrasle-14/2026-12-15/",
+      "source": "Mestna knjižnica Ljubljana",
+      "firstSeenAt": "2026-11-30T16:13:56.297Z"
+    }
+  ]
+}

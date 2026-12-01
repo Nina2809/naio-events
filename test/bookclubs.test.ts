@@ -2,7 +2,7 @@ import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { parseMkljDay, parseMkljDetail, withDetail } from '../src/adapters/mklj.ts';
-import { bookFromDescription, buildBookClubs, newMeetings, notificationFor, parseBook } from '../src/bookclubs.ts';
+import { bookFromDescription, bookKeyOf, buildBookClubs, mergeBookClubs, parseBook } from '../src/bookclubs.ts';
 
 const fixture = (name: string) => readFileSync(new URL(`./fixtures/mklj/${name}`, import.meta.url), 'utf8');
 
@@ -35,36 +35,35 @@ describe('Domačica meeting (fixture domacica-nekadilci-brez-otrok)', () => {
   const card = day.events.find((e) => e.title.startsWith('Domačica'))!;
   const detail = parseMkljDetail(fixture('domacica-nekadilci-brez-otrok.html'));
   const items = [{ card: withDetail(card, detail), detail }];
-  const [meeting] = buildBookClubs(items, [], '2026-11-30T10:00:00.000Z', '2026-11-30');
+  const [meeting] = mergeBookClubs(buildBookClubs(items, [], '2026-11-30T10:00:00.000Z', '2026-11-30'), [], new Date('2026-11-30T10:00:00.000Z')).bookClubs;
 
-  it('has the book, author, library, room, facilitator and registration', () => {
+  it('has the book, author, library, room, facilitator and registration (regression, UPDATES-5 §1.6 test 7)', () => {
     assert.ok(meeting);
+    assert.equal(meeting.id, 'domacica-nekadilci-brez-otrok');
     assert.equal(meeting.groupName, 'Domačica');
     assert.equal(meeting.bookTitle, 'Nekadilci brez otrok');
     assert.equal(meeting.bookAuthor, 'Nika Nikolič');
+    assert.equal(meeting.bookKey, 'nekadilci brez otrok|nika nikolic');
+    assert.equal(meeting.bookKey, bookKeyOf('Nekadilci brez otrok', 'Nika Nikolič'));
     assert.equal(meeting.bookConfidence, 'title');
     assert.equal(meeting.library, 'Knjižnica Šiška');
     assert.equal(meeting.room, 'Čitalnica');
+    assert.equal(meeting.venue, 'Knjižnica Šiška · Čitalnica');
     assert.equal(meeting.facilitator, 'Maja Novak');
     assert.equal(meeting.registration, 'https://www.mklj.si/prijave/domacica/');
     assert.equal(meeting.date, '2026-12-17');
     assert.equal(meeting.time, '18:00');
+    assert.equal(meeting.startTime, '18:00');
     assert.equal(meeting.url, 'https://www.mklj.si/dogodek/domacica-nekadilci-brez-otrok/');
+    assert.equal(meeting.firstSeenAt, '2026-11-30T10:00:00.000Z');
+    assert.equal(meeting.bookAnnouncedAt, '2026-11-30T10:00:00.000Z');
   });
 
-  it('keeps firstSeenAt across runs and finds only new meetings', () => {
-    const later = buildBookClubs(items, [meeting!], '2026-11-30T11:00:00.000Z', '2026-11-30');
-    assert.equal(later[0]!.firstSeenAt, '2026-11-30T10:00:00.000Z');
-    assert.deepEqual(newMeetings([meeting!], later), []);
-    assert.deepEqual(newMeetings([], later).map((b) => b.id), [meeting!.id]);
-  });
-
-  it('words the push like "Domačica · Knjižnica Šiška · Thu 17 Dec 18:00"', () => {
-    assert.deepEqual(notificationFor(meeting!), {
-      title: 'New book club: Nekadilci brez otrok',
-      message: 'Domačica · Knjižnica Šiška · Thu 17 Dec 18:00\nNika Nikolič',
-      click: 'https://www.mklj.si/dogodek/domacica-nekadilci-brez-otrok/',
-    });
+  it('keeps firstSeenAt and bookAnnouncedAt across runs, with no change to announce', () => {
+    const later = mergeBookClubs(buildBookClubs(items, [meeting!], '2026-11-30T11:00:00.000Z', '2026-11-30'), [meeting!], new Date('2026-11-30T11:00:00.000Z'));
+    assert.equal(later.bookClubs[0]!.firstSeenAt, '2026-11-30T10:00:00.000Z');
+    assert.equal(later.bookClubs[0]!.bookAnnouncedAt, '2026-11-30T10:00:00.000Z');
+    assert.deepEqual(later.changes, []);
   });
 
   it('drops past meetings', () => {
