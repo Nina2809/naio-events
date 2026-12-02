@@ -106,7 +106,7 @@
       "id": "rogove-praznicne-delavnice",
       "title": "Rogove praznične ustvarjalnice",
       "kind": "week",
-      "start": "2026-12-05",
+      "start": "2026-12-04",
       "end": "2026-12-19",
       "organizer": "Center Rog",
       "venues": [
@@ -114,7 +114,7 @@
       ],
       "description": "Festive workshops in Center Rog's labs.",
       "url": "https://center-rog.si/program/",
-      "image": null,
+      "image": "https://s3.fr-par.scw.cloud/djnd/rog/images/20716.width-480.jpg",
       "price": null,
       "isFree": false,
       "priceText": "Price unknown",
