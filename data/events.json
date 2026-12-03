@@ -3,191 +3,6 @@
   "timeZone": "Europe/Ljubljana",
   "events": [
     {
-      "id": "7457726bd361022c",
-      "title": "Slovenske pogovorne ure – Vanja Budna Evačič",
-      "description": "",
-      "start": "2026-12-02T09:00:00.000Z",
-      "end": "2026-12-02T10:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Bežigrad, podpritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/slovenske-pogovorne-ure-vanja-budna-evacic-21/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli",
-          "Tujci"
-        ]
-      }
-    },
-    {
-      "id": "be3164f0f38f5304",
-      "title": "Skuham te, pojem te",
-      "description": "Skuham te, pojem te je serija sredinih kuharskih delavnic za mlade med 10 in 29 let, kjer preizkušamo nove recepte, recikliramo stare in se učimo, kako smiselno uporabiti sestavine v kuhinji. Naš navdih bodo predvsem jesenske barve in živila. Vabljeni!",
-      "start": "2026-12-02T14:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "Mladi zmaji · Bežigrad",
-      "address": null,
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "category": "culinary",
-      "source": "Mladi zmaji",
-      "sourceUrl": "https://mladizmaji.si/program/",
-      "url": "https://mladizmaji.si/program/skuham-te-pojem-te/?id=1-1",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null
-    },
-    {
-      "id": "088bf2dd06b502a6",
-      "title": "Zmajevska Nutella",
-      "description": "December bo na terenih dišal po domačih namazih in palačinkah! Na kulinaričnih delavnicah, ki jih bo vodil Nik Marolt, bomo skupaj pripravili domači lešnikovo-kakavov namaz, marmelado ter ostale dobrote, spekli palačinke ter svoje izdelke napolnili v kozarčke in jih po svoje…",
-      "start": "2026-12-02T14:00:00.000Z",
-      "end": "2026-12-02T17:00:00.000Z",
-      "allDay": false,
-      "venue": "Mladi zmaji · Posavje",
-      "address": null,
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "category": "culinary",
-      "source": "Mladi zmaji",
-      "sourceUrl": "https://mladizmaji.si/program/",
-      "url": "https://mladizmaji.si/program/zmajevska-nutella-2/?id=1-1",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null
-    },
-    {
-      "id": "c92b385b0a1f8fdf",
-      "title": "Predavanje Niklasa Madsena: Kako globalni megatrendi oblikujejo prihodnost oblikovanja, ustvarjalnosti in inovacij",
-      "description": "Švedski oblikovalec in futurist Niklas Madsen bo 2. decembra ob 16. uri v Centru Rog predstavil globalne trende v oblikovanju. Vstop je prost.",
-      "start": "2026-12-02T15:00:00.000Z",
-      "end": "2026-12-02T16:30:00.000Z",
-      "allDay": false,
-      "venue": "Center Rog · Večnamenska soba 2, 2. nadstropje, Center Rog",
-      "address": "Trubarjeva cesta 72, Ljubljana",
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "category": "reading",
-      "source": "Center Rog",
-      "sourceUrl": "https://center-rog.si/program/",
-      "url": "https://center-rog.si/program/predavanje-niklasa-madsena-kako-globalni-megatrendi-oblikujejo-prihodnost-oblikovanja-ustvarjalnosti-in-inovacij/",
-      "registrationUrl": "https://center-rog.si/prijava/",
-      "specialId": null,
-      "series": null
-    },
-    {
-      "id": "9229fe28ce06cb2b",
-      "title": "Kopalna sol – Ula Hribar Babinski",
-      "description": "",
-      "start": "2026-12-02T16:00:00.000Z",
-      "end": "2026-12-02T17:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Bežigrad",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/kopalna-sol-ula-hribar-babinski/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "7772bf42ed78b03f",
-      "title": "7 Poti – Spoznaj 7 poklicev in izdelaj svojo prvo 3D videoigro!",
-      "description": "Spoznavanje poklicev iz sveta videoiger skozi izdelavo lastne 3D igre. Te zanima, kdo vse stoji za videoigrami, ki jih igraš? Pridruži se brezplačnemu tečaju 7 Poti. Spoznal/a boš sedem poklicev, ki sodelujejo pri nastanku iger, in izdelal/a svojo prvo 3D videoigro. S…",
-      "start": "2026-12-02T17:00:00.000Z",
-      "end": "2026-12-02T20:00:00.000Z",
-      "allDay": false,
-      "venue": "Mladi zmaji · Center",
-      "address": null,
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "category": "creative",
-      "source": "Mladi zmaji",
-      "sourceUrl": "https://mladizmaji.si/program/",
-      "url": "https://mladizmaji.si/program/7-poti-spoznaj-7-poklicev-in-izdelaj-svojo-prvo-3d-videoigro/?id=2-1",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null
-    },
-    {
-      "id": "0655ca08acdc145e",
-      "title": "Makedonski AD HOC 2026",
-      "description": "",
-      "start": "2026-12-02T17:00:00.000Z",
-      "end": "2026-12-02T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, 3. nadstropje, dvorana",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/makedonski-ad-hoc-2026/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Pogovor",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "d534fec4d7e2bbdb",
-      "title": "Čarobni svet Kamišibaja",
-      "description": "",
-      "start": "2026-12-02T18:00:00.000Z",
-      "end": "2026-12-02T19:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Fužine",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/carobni-svet-kamisibaja/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Nastop",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
       "id": "e739a3a9ef66f511",
       "title": "Ta veseli dan kulture 2026: od Plečnikovega domovanja do prišlekov med rastlinami",
       "description": "Na rojstni dan Franceta Prešerna, ko slovenske kulturne ustanove tradicionalno na široko odpremo svoja vrata, vas vabimo tudi v Plečnikovo hišo. 3. decembra si brezplačno oglejte originalno ohranjeno Plečnikovo domovanje, stalno in občasno razstavo, dan pa bomo sklenili s…",
@@ -1023,6 +838,33 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
+    },
+    {
+      "id": "894110775bc23819",
+      "title": "Literarni večer mladih pesnikov in pesnic: PET – Društvo Blaž Potoćnikova čitalnica",
+      "description": "",
+      "start": "2026-12-04T17:00:00.000Z",
+      "end": "2026-12-04T18:00:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Šentvid",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/literarni-vecer-mladih-pesnikov-in-pesnic-pet-drustvo-blaz-potocnikova-citalnica/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Predstavitev knjige",
+        "audience": [
+          "Mladi",
+          "Odrasli"
+        ]
+      }
     },
     {
       "id": "6e47a6976b8f4f31",
@@ -3630,6 +3472,32 @@
       "series": null
     },
     {
+      "id": "6e3810df75ac6f9b",
+      "title": "Predpraznično srečanje Romunske bralne skupine »Carmen Sylva« – Laura Bolfa",
+      "description": "Vabljeni na predpraznično srečanje Romunskega bralnega kluba »Carmen Sylva«. Srečanje bo namenjeno pogovoru o prebranih knjigah, izmenjavi bralnih vtisov, knjižnih priporočil in novih literarnih odkritij. Priložnost bo tudi za prijetno druženje ob zgodbah, ki nas povezujejo.…",
+      "start": "2026-12-17T16:30:00.000Z",
+      "end": "2026-12-17T17:30:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Šentvid",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "bookclubs",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/predpraznicno-srecanje-romunske-bralne-skupine-carmen-sylva-laura-bolfa/",
+      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261217T173000/20261217T183000&text=Predprazni%C4%8Dno%20sre%C4%8Danje%20Romunske%20bralne%20skupine%20%C2%BBCarmen%20Sylva%C2%AB%20%E2%80%93%20Laura%20Bolfa&details=Vabljeni+na+predprazni%C4%8Dno+sre%C4%8Danje+Romunskega+bralnega+kluba+%C2%BBCarmen+Sylva%C2%AB.+Sre%C4%8Danje+bo+namenjeno+pogovoru+o+prebranih+knjigah%2C+izmenjavi+bralnih+vtisov%2C+knji%C5%BEnih+priporo%C4%8Dil+in+novih+literarnih+odkritij.+Prilo%C5%BEnost+bo+tudi+za+prijetno+dru%C5%BEenje+ob+zgodbah%2C+ki+nas+povezujejo.%0D%0A%3Cdiv%3E%0D%0A%0D%0AKer+je+december+%C4%8Das+topline+in+prazni%C4%8Dnega+vzdu%C5%A1ja%2C+bodo+dobrodo%C5%A1le+tudi+drobne+sladke+dobrote%2C+s+katerimi+si+bomo+posladkali+dru%C5%BEenje.%0D%0A%0D%0APrijave+in+dodatne+informacije%3A+%3Ca+href%3D%22mailto%3Alaurabolfa%40hotmail.com%22%3E%3Cstrong%3Elaurabolfa%40hotmail.com%3C%2Fstrong%3E%3C%2Fa%3E+%28do+11.+decembra+2026%29.%0D%0A%0D%0AVeselimo+se+sre%C4%8Danja+z+vami%21%0D%0A%0D%0A%3C%2Fdiv%3E&location=Knji%C5%BEnica%20%C5%A0entvid&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Bralna skupina",
+        "audience": [
+          "Odrasli"
+        ]
+      }
+    },
+    {
       "id": "c9438c6c5d076898",
       "title": "Brati inu obstati, spletna bralna skupina – Ginzburg: Tako je bilo",
       "description": "Protagonistka na začetku kratkega romana svojega moža ustreli med oči. V nadaljevanju spremljamo njeno izpoved, ki nas popelje v preteklost in razkriva njeno nezadovoljstvo v zakonu. Z dovršenim psihološkim portretiranjem avtorica odstira temne plati zakonskega življenja,…",
@@ -3807,7 +3675,7 @@
       }
     },
     {
-      "id": "af5ac4d6bc224aa0",
+      "id": "d66a28a41b6af683",
       "title": "Hakuna Matata: divja Tanzanija in rajski Zanzibar – Tjaša Kodela",
       "description": "",
       "start": "2026-12-17T18:30:00.000Z",
@@ -3821,7 +3689,7 @@
       "category": "reading",
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/hakuna-matata-divja-tanzanija-in-rajski-zanzibar-tjasa-kodela/",
+      "url": "https://www.mklj.si/dogodek/hakuna-matata-divja-tanzanija-in-rajski-zanzibar-tjasa-kodela-2/",
       "registrationUrl": null,
       "specialId": null,
       "series": null,
@@ -5633,6 +5501,33 @@
       }
     },
     {
+      "id": "65828dfdde83f243",
+      "title": "Šah v knjižnici",
+      "description": "",
+      "start": "2027-01-05T16:00:00.000Z",
+      "end": "2027-01-05T17:00:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Jožeta Mazovca",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/sah-v-knjiznici-43/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Delavnica",
+        "audience": [
+          "Mladi",
+          "Odrasli"
+        ]
+      }
+    },
+    {
       "id": "ce973ad613cbedb6",
       "title": "Strokovno vodstvo z zvočnim performansom po SNR Tilna Sepiča",
       "description": "Ob razstavi SNR vas v torek, 22. decembra 2026, in v torek, 5. januarja 2027, ob 17. uri, vabimo na strokovno vodstvo z umetnikom Tilnom Sepičem, glasbenikom Sašom Puckovskim ter kuratorjema Janijem Pirnatom in Katjo Pahor z zvočnim performansom.",
@@ -5651,6 +5546,33 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
+    },
+    {
+      "id": "5d5249d13cc97e11",
+      "title": "Tarok v knjižnici",
+      "description": "",
+      "start": "2027-01-05T17:00:00.000Z",
+      "end": "2027-01-05T18:30:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Jožeta Mazovca",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/tarok-v-knjiznici-39/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Delavnica",
+        "audience": [
+          "Mladi",
+          "Odrasli"
+        ]
+      }
     },
     {
       "id": "904044dfd47b981c",
@@ -6136,6 +6058,60 @@
       }
     },
     {
+      "id": "03dff01437908339",
+      "title": "Šah v knjižnici",
+      "description": "",
+      "start": "2027-01-19T16:00:00.000Z",
+      "end": "2027-01-19T17:00:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Fužine",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/sah-v-knjiznici-44/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Delavnica",
+        "audience": [
+          "Mladi",
+          "Odrasli"
+        ]
+      }
+    },
+    {
+      "id": "2cb10b59ceadcc32",
+      "title": "Tarok v knjižnici",
+      "description": "",
+      "start": "2027-01-19T17:00:00.000Z",
+      "end": "2027-01-19T18:30:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Fužine",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/tarok-v-knjiznici-40/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Delavnica",
+        "audience": [
+          "Mladi",
+          "Odrasli"
+        ]
+      }
+    },
+    {
       "id": "3275bbc5b1aa8161",
       "title": "Zajtrk – Sol in zemlja",
       "description": "",
@@ -6280,6 +6256,33 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
+    },
+    {
+      "id": "19948b2636108f4b",
+      "title": "Praktičen uvod v svet digitalnega branja za vsakogar: uporaba e-bralnika in poslušanje zvočnih knjig",
+      "description": "",
+      "start": "2027-01-22T16:00:00.000Z",
+      "end": "2027-01-22T17:30:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Polje",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/prakticen-uvod-v-svet-digitalnega-branja-za-vsakogar-uporaba-e-bralnika-in-poslusanje-zvocnih-knjig/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Delavnica",
+        "audience": [
+          "Odrasli",
+          "Starejši"
+        ]
+      }
     },
     {
       "id": "e03ba55de3967372",
@@ -6707,6 +6710,26 @@
       "source": "Kino Šiška",
       "sourceUrl": "https://www.kinosiska.si/dogodek",
       "url": "https://www.kinosiska.si/dogodek/fake-names/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
+    },
+    {
+      "id": "dbe5597f57da73b3",
+      "title": "VOLLMAIER + MATS GUSTAFSSON & KIMMO POHJONEN",
+      "description": "koncert — Februarska koncertna duplerica združuje tri mojstrske inovatorje, ki se ne bojijo podati v neznano. V premierni predstavitvi Vollmaierjevega albuma Error, ki ga je posnel v znamenitem nemškem studiu MPS, se popolnost skriva v spontanosti, ranljivosti in…",
+      "start": "2027-02-03T19:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Kino Šiška",
+      "address": "Trg prekomorskih brigad 3, Ljubljana",
+      "price": 18.75,
+      "isFree": false,
+      "priceText": "18,75 €",
+      "category": "concerts",
+      "source": "Kino Šiška",
+      "sourceUrl": "https://www.kinosiska.si/dogodek",
+      "url": "https://www.kinosiska.si/dogodek/vollmaier-mats-gustafsson-kimmo-pohjonen/",
       "registrationUrl": null,
       "specialId": null,
       "series": null
