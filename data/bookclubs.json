@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-02T03:12:05.408Z",
+  "generatedAt": "2026-12-03T03:00:52.325Z",
   "rulesVersion": "2026-12-01.1",
   "timeZone": "Europe/Ljubljana",
   "bookClubs": [
@@ -256,6 +256,29 @@
       "bookKey": "jokala sem … pa tja - tadeja krecic scholten|",
       "firstSeenAt": "2026-11-30T16:34:28.847Z",
       "bookAnnouncedAt": "2026-12-02T03:12:05.408Z"
+    },
+    {
+      "id": "predpraznicno-srecanje-romunske-bralne-skupine-carmen-sylva-laura-bolfa",
+      "title": "Predpraznično srečanje Romunske bralne skupine »Carmen Sylva« – Laura Bolfa",
+      "groupName": "Predpraznično srečanje Romunske bralne skupine »Carmen Sylva« – Laura Bolfa",
+      "bookTitle": null,
+      "bookAuthor": null,
+      "bookConfidence": "unknown",
+      "library": "Knjižnica Šentvid",
+      "room": null,
+      "date": "2026-12-17",
+      "time": "17:30",
+      "endTime": "18:30",
+      "start": "2026-12-17T16:30:00.000Z",
+      "facilitator": null,
+      "registration": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261217T173000/20261217T183000&text=Predprazni%C4%8Dno%20sre%C4%8Danje%20Romunske%20bralne%20skupine%20%C2%BBCarmen%20Sylva%C2%AB%20%E2%80%93%20Laura%20Bolfa&details=Vabljeni+na+predprazni%C4%8Dno+sre%C4%8Danje+Romunskega+bralnega+kluba+%C2%BBCarmen+Sylva%C2%AB.+Sre%C4%8Danje+bo+namenjeno+pogovoru+o+prebranih+knjigah%2C+izmenjavi+bralnih+vtisov%2C+knji%C5%BEnih+priporo%C4%8Dil+in+novih+literarnih+odkritij.+Prilo%C5%BEnost+bo+tudi+za+prijetno+dru%C5%BEenje+ob+zgodbah%2C+ki+nas+povezujejo.%0D%0A%3Cdiv%3E%0D%0A%0D%0AKer+je+december+%C4%8Das+topline+in+prazni%C4%8Dnega+vzdu%C5%A1ja%2C+bodo+dobrodo%C5%A1le+tudi+drobne+sladke+dobrote%2C+s+katerimi+si+bomo+posladkali+dru%C5%BEenje.%0D%0A%0D%0APrijave+in+dodatne+informacije%3A+%3Ca+href%3D%22mailto%3Alaurabolfa%40hotmail.com%22%3E%3Cstrong%3Elaurabolfa%40hotmail.com%3C%2Fstrong%3E%3C%2Fa%3E+%28do+11.+decembra+2026%29.%0D%0A%0D%0AVeselimo+se+sre%C4%8Danja+z+vami%21%0D%0A%0D%0A%3C%2Fdiv%3E&location=Knji%C5%BEnica%20%C5%A0entvid&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "url": "https://www.mklj.si/dogodek/predpraznicno-srecanje-romunske-bralne-skupine-carmen-sylva-laura-bolfa/",
+      "source": "Mestna knjižnica Ljubljana",
+      "startTime": "17:30",
+      "venue": "Knjižnica Šentvid",
+      "bookKey": null,
+      "firstSeenAt": "2026-12-03T03:00:52.325Z",
+      "bookAnnouncedAt": null
     },
     {
       "id": "brati-inu-obstati-spletna-bralna-skupina-ginzburg-tako-je-bilo",
