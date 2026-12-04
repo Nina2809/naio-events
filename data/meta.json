@@ -3,24 +3,24 @@
   "rulesVersion": "2026-12-01.1",
   "rulesHash": "02d6d772",
   "status": "ok",
-  "fetchedAt": "2026-12-04T04:59:02.224Z",
-  "checkedAt": "2026-12-04T08:11:54.910Z",
+  "fetchedAt": "2026-12-04T21:10:30.853Z",
+  "checkedAt": "2026-12-04T21:10:30.853Z",
   "bookclubsCheckedAt": "2026-12-04T14:12:56.986Z",
   "window": {
     "from": "2026-12-04",
     "to": "2027-02-04"
   },
-  "total": 283,
-  "found": 283,
+  "total": 289,
+  "found": 289,
   "byCategory": {
-    "creative": 47,
-    "culinary": 17,
-    "reading": 116,
-    "bookclubs": 20,
-    "concerts": 83
+    "creative": 46,
+    "culinary": 18,
+    "reading": 118,
+    "bookclubs": 23,
+    "concerts": 84
   },
   "excludedByRule": {
-    "audience": 35,
+    "audience": 36,
     "type": 207,
     "classical:orkester": 4,
     "classical:orkestr": 3,
@@ -41,7 +41,7 @@
       "stozice": 4,
       "mladi-zmaji": 31,
       "center-rog": 6,
-      "mklj": 73,
+      "mklj": 78,
       "mol-december": 34,
       "cankarjev-dom": 26,
       "cvetlicarna": 9,
@@ -79,7 +79,7 @@
       ],
       "match": true,
       "daysScanned": 1,
-      "detailPages": 93,
+      "detailPages": 141,
       "failedDays": 0
     }
   },
@@ -90,28 +90,28 @@
       "url": "https://www.mklj.si/dogodki/",
       "ok": true,
       "required": false,
-      "pagesFetched": 189,
-      "found": 329,
-      "kept": 97,
-      "published": 97,
+      "pagesFetched": 237,
+      "found": 335,
+      "kept": 102,
+      "published": 102,
       "dropped": {
         "parse": 7,
-        "audience": 18,
+        "audience": 19,
         "type": 207
       },
       "specials": 0,
-      "ms": 503007,
+      "ms": 652296,
       "diagnostics": {
         "mode": "list",
         "dayTemplate": null,
         "datedBy": {
           "card": 428,
-          "api": 132,
+          "api": 138,
           "detail": 0,
           "page": 0
         },
         "api": {
-          "events": 557,
+          "events": 563,
           "pages": 12,
           "categories": [
             "Prireditve",
@@ -160,9 +160,9 @@
         "listPages": [
           {
             "n": 1,
-            "links": 50,
-            "cards": 50,
-            "fresh": 5,
+            "links": 51,
+            "cards": 51,
+            "fresh": 6,
             "from": "2026-11-30",
             "to": "2026-12-31"
           },
@@ -200,17 +200,17 @@
           },
           {
             "n": 6,
-            "links": 54,
-            "cards": 53,
-            "fresh": 9,
+            "links": 53,
+            "cards": 52,
+            "fresh": 8,
             "from": "2026-11-30",
             "to": "2026-12-31"
           },
           {
             "n": 7,
-            "links": 54,
-            "cards": 54,
-            "fresh": 9,
+            "links": 55,
+            "cards": 55,
+            "fresh": 10,
             "from": "2026-11-30",
             "to": "2026-12-31"
           },
@@ -232,90 +232,90 @@
           },
           {
             "n": 10,
-            "links": 54,
-            "cards": 53,
-            "fresh": 9,
+            "links": 55,
+            "cards": 54,
+            "fresh": 10,
             "from": "2026-11-30",
             "to": "2026-12-31"
           },
           {
             "n": 11,
-            "links": 54,
-            "cards": 54,
-            "fresh": 9,
-            "from": "2026-11-30",
+            "links": 48,
+            "cards": 48,
+            "fresh": 14,
+            "from": "2026-12-10",
             "to": "2026-12-31"
           },
           {
             "n": 12,
             "links": 53,
             "cards": 53,
-            "fresh": 8,
-            "from": "2026-11-30",
-            "to": "2026-12-31"
-          },
-          {
-            "n": 13,
-            "links": 55,
-            "cards": 55,
-            "fresh": 10,
-            "from": "2026-11-30",
-            "to": "2026-12-31"
-          },
-          {
-            "n": 14,
-            "links": 49,
-            "cards": 49,
-            "fresh": 4,
-            "from": "2026-11-30",
-            "to": "2026-12-31"
-          },
-          {
-            "n": 15,
-            "links": 53,
-            "cards": 53,
-            "fresh": 8,
-            "from": "2026-11-30",
-            "to": "2026-12-31"
-          },
-          {
-            "n": 16,
-            "links": 52,
-            "cards": 52,
             "fresh": 7,
             "from": "2026-11-30",
             "to": "2026-12-31"
           },
           {
+            "n": 13,
+            "links": 79,
+            "cards": 79,
+            "fresh": 68,
+            "from": "2026-10-27",
+            "to": "2026-12-17"
+          },
+          {
+            "n": 14,
+            "links": 79,
+            "cards": 79,
+            "fresh": 4,
+            "from": "2026-10-27",
+            "to": "2026-12-21"
+          },
+          {
+            "n": 15,
+            "links": 79,
+            "cards": 79,
+            "fresh": 7,
+            "from": "2026-10-27",
+            "to": "2026-12-22"
+          },
+          {
+            "n": 16,
+            "links": 79,
+            "cards": 79,
+            "fresh": 7,
+            "from": "2026-10-27",
+            "to": "2026-12-23"
+          },
+          {
             "n": 17,
-            "links": 50,
-            "cards": 50,
-            "fresh": 5,
-            "from": "2026-11-30",
-            "to": "2027-01-04"
+            "links": 79,
+            "cards": 79,
+            "fresh": 3,
+            "from": "2026-10-27",
+            "to": "2026-12-30"
           },
           {
             "n": 18,
-            "links": 55,
-            "cards": 55,
-            "fresh": 10,
-            "from": "2026-11-30",
+            "links": 79,
+            "cards": 79,
+            "fresh": 9,
+            "from": "2026-10-27",
             "to": "2027-01-05"
           },
           {
             "n": 19,
-            "links": 55,
-            "cards": 55,
+            "links": 79,
+            "cards": 79,
             "fresh": 10,
-            "from": "2026-11-30",
+            "from": "2026-10-27",
             "to": "2027-01-06"
           },
           {
             "n": 20,
-            "links": 55,
-            "cards": 55,
+            "links": 79,
+            "cards": 79,
             "fresh": 10,
-            "from": "2026-11-30",
+            "from": "2026-10-27",
             "to": "2027-01-07"
           }
         ],
@@ -324,6 +324,7 @@
           "https://www.mklj.si/dogodki/2026-12-01/?shortcode=tribe-widget-events-month--1",
           "https://www.mklj.si/dogodki/2026-12-02/?shortcode=tribe-widget-events-month--1",
           "https://www.mklj.si/dogodki/2026-12-03/?shortcode=tribe-widget-events-month--1",
+          "https://www.mklj.si/dogodki/2026-12-04/?shortcode=tribe-widget-events-month--1",
           "https://www.mklj.si/dogodki/2026-12-07/?shortcode=tribe-widget-events-month--1",
           "https://www.mklj.si/dogodki/2026-12-08/?shortcode=tribe-widget-events-month--1",
           "https://www.mklj.si/dogodki/2026-12-09/?shortcode=tribe-widget-events-month--1",
@@ -333,11 +334,10 @@
           "https://www.mklj.si/dogodki/2026-12-15/?shortcode=tribe-widget-events-month--1",
           "https://www.mklj.si/dogodki/2026-12-16/?shortcode=tribe-widget-events-month--1",
           "https://www.mklj.si/dogodki/2026-12-17/?shortcode=tribe-widget-events-month--1",
-          "https://www.mklj.si/dogodki/2026-12-18/?shortcode=tribe-widget-events-month--1",
-          "https://www.mklj.si/dogodki/2026-12-21/?shortcode=tribe-widget-events-month--1"
+          "https://www.mklj.si/dogodki/2026-12-18/?shortcode=tribe-widget-events-month--1"
         ],
         "undated": 0,
-        "detailPages": 93
+        "detailPages": 141
       }
     },
     {
@@ -346,17 +346,17 @@
       "url": "https://center-rog.si/program/",
       "ok": true,
       "required": true,
-      "pagesFetched": 26,
-      "found": 23,
+      "pagesFetched": 27,
+      "found": 24,
       "kept": 6,
       "published": 6,
       "dropped": {
         "audience": 4,
-        "price": 8,
-        "category": 5
+        "price": 11,
+        "category": 3
       },
       "specials": 3,
-      "ms": 42530
+      "ms": 45854
     },
     {
       "id": "mglc",
@@ -372,7 +372,7 @@
         "category": 2
       },
       "specials": 0,
-      "ms": 4148
+      "ms": 4079
     },
     {
       "id": "mgml",
@@ -386,7 +386,7 @@
       "published": 31,
       "dropped": {},
       "specials": 0,
-      "ms": 48470
+      "ms": 48528
     },
     {
       "id": "moderna-galerija",
@@ -403,7 +403,7 @@
         "category": 1
       },
       "specials": 0,
-      "ms": 4088
+      "ms": 4277
     },
     {
       "id": "kersnikova",
@@ -419,7 +419,7 @@
         "window": 23
       },
       "specials": 0,
-      "ms": 2891
+      "ms": 4002
     },
     {
       "id": "etno-muzej",
@@ -433,7 +433,7 @@
       "published": 1,
       "dropped": {},
       "specials": 0,
-      "ms": 33479
+      "ms": 33890
     },
     {
       "id": "ljubljanski-grad",
@@ -450,7 +450,7 @@
         "category": 1
       },
       "specials": 0,
-      "ms": 2426
+      "ms": 1822
     },
     {
       "id": "cankarjev-dom",
@@ -459,9 +459,9 @@
       "ok": true,
       "required": true,
       "pagesFetched": 5,
-      "found": 111,
-      "kept": 43,
-      "published": 41,
+      "found": 112,
+      "kept": 44,
+      "published": 42,
       "dropped": {
         "rule:classical:orkester": 4,
         "category": 49,
@@ -475,7 +475,7 @@
         "duplicate": 2
       },
       "specials": 0,
-      "ms": 8320
+      "ms": 7812
     },
     {
       "id": "kino-siska",
@@ -491,7 +491,7 @@
         "category": 5
       },
       "specials": 2,
-      "ms": 22889
+      "ms": 23011
     },
     {
       "id": "kinodvor",
@@ -505,7 +505,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 2308,
+      "ms": 1860,
       "error": "HTTP 403 for https://www.kinodvor.org/spored/"
     },
     {
@@ -523,7 +523,7 @@
         "duplicate": 6
       },
       "specials": 0,
-      "ms": 97000
+      "ms": 97236
     },
     {
       "id": "ljubljana-si",
@@ -537,7 +537,7 @@
       "published": 3,
       "dropped": {},
       "specials": 0,
-      "ms": 9292
+      "ms": 9137
     },
     {
       "id": "festival-ljubljana",
@@ -554,7 +554,7 @@
         "rule:series:mladi-virtuozi": 4
       },
       "specials": 2,
-      "ms": 34636
+      "ms": 34604
     },
     {
       "id": "cvetlicarna",
@@ -568,7 +568,7 @@
       "published": 12,
       "dropped": {},
       "specials": 0,
-      "ms": 4273
+      "ms": 4585
     },
     {
       "id": "stozice",
@@ -585,7 +585,7 @@
         "audience": 1
       },
       "specials": 0,
-      "ms": 6199
+      "ms": 4244
     },
     {
       "id": "kinoteka",
@@ -601,7 +601,7 @@
         "category": 47
       },
       "specials": 1,
-      "ms": 4522
+      "ms": 4785
     },
     {
       "id": "mol-december",
@@ -619,7 +619,7 @@
         "rule:school:osnovnosolc": 1
       },
       "specials": 0,
-      "ms": 9513,
+      "ms": 9421,
       "diagnostics": {
         "status": "article (25 concerts)",
         "source": "article",

@@ -261,7 +261,7 @@
       "price": 0,
       "isFree": true,
       "priceText": "Free",
-      "category": "creative",
+      "category": "culinary",
       "source": "Center Rog",
       "sourceUrl": "https://center-rog.si/program/",
       "url": "https://center-rog.si/program/december-v-ljubljani-praznicni-piskotki/",
@@ -2115,6 +2115,32 @@
       }
     },
     {
+      "id": "7f0ebbacfe088fc6",
+      "title": "V gore po razgled, domov z zgodbo: kaj ob poti spregledamo?",
+      "description": "",
+      "start": "2026-12-14T18:00:00.000Z",
+      "end": "2026-12-14T19:30:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Ig",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/v-gore-po-razgled-domov-z-zgodbo-kaj-ob-poti-spregledamo/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Predavanje",
+        "audience": [
+          "Odrasli"
+        ]
+      }
+    },
+    {
       "id": "ad0701d5caf429da",
       "title": "3D pisalo: Praznični okraski izpod naših rok – Rudi Majerle",
       "description": "",
@@ -2400,6 +2426,32 @@
       "series": null,
       "tags": {
         "type": "Predavanje",
+        "audience": [
+          "Odrasli"
+        ]
+      }
+    },
+    {
+      "id": "a983af4b55de2b20",
+      "title": "Bralna čajanka",
+      "description": "Dobrodošli na naši knjižni čajanki. Tokrat bomo brali knjigo Zvezdna vrata: božična pravljica, avtorice Ingvild H. Rishøi.",
+      "start": "2026-12-15T18:00:00.000Z",
+      "end": "2026-12-15T19:30:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Grba",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "bookclubs",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/bralna-cajanka-42/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Bralna skupina",
         "audience": [
           "Odrasli"
         ]
@@ -3636,6 +3688,32 @@
       "series": null
     },
     {
+      "id": "9ff06eba736136dc",
+      "title": "Angleška konverzacija",
+      "description": "",
+      "start": "2026-12-21T16:00:00.000Z",
+      "end": "2026-12-21T17:30:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Prežihov Voranc",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/angleska-konverzacija-21/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Delavnica",
+        "audience": [
+          "Odrasli"
+        ]
+      }
+    },
+    {
       "id": "cf8fe841ddf602f1",
       "title": "Vsaka zgodba šteje – izbrana srečanja z Mirelo Smajić",
       "description": "",
@@ -3659,6 +3737,32 @@
         "audience": [
           "Odrasli",
           "Tujci"
+        ]
+      }
+    },
+    {
+      "id": "6f97f45b838382b3",
+      "title": "(Z)Beremo se na Igu! Knjižni klub z Ivo L. Novak",
+      "description": "Na tretjem srečanju knjižnega kluba bomo brali roman Popolnosti italijanskega pisatelja in prevajalca Vincenza Latronica. Roman Popolnosti je bil leta 2025 uvrščen v ožji izbor za mednarodno nagrado Booker. Ob branju tega družbenokritičnega romana bomo razmišljali o stvareh in…",
+      "start": "2026-12-21T17:00:00.000Z",
+      "end": "2026-12-21T19:00:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Ig",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "bookclubs",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/zberemo-se-na-igu-knjizni-klub-z-ivo-l-novak-3/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Bralna skupina",
+        "audience": [
+          "Odrasli"
         ]
       }
     },
@@ -3950,6 +4054,32 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
+    },
+    {
+      "id": "e94752965deb5343",
+      "title": "Bralni klub Knjige in filmi: Take majhne stvari",
+      "description": "Literarna in filmska umetnost sta tesno povezani že od začetkov filma. Knjige pogosto navdihujejo filmske in televizijske adaptacije, pri čemer bralci in bralke pogosto trdijo, da je knjiga boljša od filma. V bralnem klubu skupaj preverjamo, ali ta mit drži, ter spoznavamo…",
+      "start": "2026-12-23T17:00:00.000Z",
+      "end": "2026-12-23T18:30:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Prežihov Voranc",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "bookclubs",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/bralni-klub-knjige-in-filmi-take-majhne-stvari/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Bralna skupina",
+        "audience": [
+          "Odrasli"
+        ]
+      }
     },
     {
       "id": "f836a400234d5b8d",
@@ -6240,6 +6370,26 @@
           "Starejši"
         ]
       }
+    },
+    {
+      "id": "2ab908711c1164d3",
+      "title": "Mihael Hrustelj in Bowrain - dvojni solo koncert",
+      "description": "Premierna predstavitev novih albumov",
+      "start": "2027-02-02T18:30:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Cankarjev dom · Klub CD",
+      "address": "Prešernova cesta 10, Ljubljana",
+      "price": 17,
+      "isFree": false,
+      "priceText": "17 €",
+      "category": "concerts",
+      "source": "Cankarjev dom",
+      "sourceUrl": "https://www.cd-cc.si/koledar",
+      "url": "https://www.cd-cc.si/kultura/glasba/mihael-hrustelj-in-bowrain-dvojni-solo-koncert",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
     },
     {
       "id": "fb6ae8fff61eb9f6",
