@@ -4,7 +4,7 @@
   "rulesHash": "02d6d772",
   "status": "ok",
   "fetchedAt": "2026-12-04T04:59:02.224Z",
-  "checkedAt": "2026-12-04T04:59:02.224Z",
+  "checkedAt": "2026-12-04T08:11:54.910Z",
   "bookclubsCheckedAt": "2026-12-04T04:53:28.341Z",
   "window": {
     "from": "2026-12-04",
@@ -90,7 +90,7 @@
       "url": "https://www.mklj.si/dogodki/",
       "ok": true,
       "required": false,
-      "pagesFetched": 188,
+      "pagesFetched": 189,
       "found": 329,
       "kept": 97,
       "published": 97,
@@ -100,7 +100,7 @@
         "type": 207
       },
       "specials": 0,
-      "ms": 320025,
+      "ms": 503007,
       "diagnostics": {
         "mode": "list",
         "dayTemplate": null,
@@ -288,11 +288,11 @@
           },
           {
             "n": 17,
-            "links": 51,
-            "cards": 51,
-            "fresh": 6,
+            "links": 50,
+            "cards": 50,
+            "fresh": 5,
             "from": "2026-11-30",
-            "to": "2027-01-05"
+            "to": "2027-01-04"
           },
           {
             "n": 18,
@@ -324,7 +324,6 @@
           "https://www.mklj.si/dogodki/2026-12-01/?shortcode=tribe-widget-events-month--1",
           "https://www.mklj.si/dogodki/2026-12-02/?shortcode=tribe-widget-events-month--1",
           "https://www.mklj.si/dogodki/2026-12-03/?shortcode=tribe-widget-events-month--1",
-          "https://www.mklj.si/dogodki/2026-12-04/?shortcode=tribe-widget-events-month--1",
           "https://www.mklj.si/dogodki/2026-12-07/?shortcode=tribe-widget-events-month--1",
           "https://www.mklj.si/dogodki/2026-12-08/?shortcode=tribe-widget-events-month--1",
           "https://www.mklj.si/dogodki/2026-12-09/?shortcode=tribe-widget-events-month--1",
@@ -334,7 +333,8 @@
           "https://www.mklj.si/dogodki/2026-12-15/?shortcode=tribe-widget-events-month--1",
           "https://www.mklj.si/dogodki/2026-12-16/?shortcode=tribe-widget-events-month--1",
           "https://www.mklj.si/dogodki/2026-12-17/?shortcode=tribe-widget-events-month--1",
-          "https://www.mklj.si/dogodki/2026-12-18/?shortcode=tribe-widget-events-month--1"
+          "https://www.mklj.si/dogodki/2026-12-18/?shortcode=tribe-widget-events-month--1",
+          "https://www.mklj.si/dogodki/2026-12-21/?shortcode=tribe-widget-events-month--1"
         ],
         "undated": 0,
         "detailPages": 93
@@ -352,11 +352,11 @@
       "published": 6,
       "dropped": {
         "audience": 4,
-        "price": 10,
-        "category": 3
+        "price": 8,
+        "category": 5
       },
       "specials": 3,
-      "ms": 44082
+      "ms": 42530
     },
     {
       "id": "mglc",
@@ -372,7 +372,7 @@
         "category": 2
       },
       "specials": 0,
-      "ms": 3985
+      "ms": 4148
     },
     {
       "id": "mgml",
@@ -386,7 +386,7 @@
       "published": 31,
       "dropped": {},
       "specials": 0,
-      "ms": 48336
+      "ms": 48470
     },
     {
       "id": "moderna-galerija",
@@ -403,7 +403,7 @@
         "category": 1
       },
       "specials": 0,
-      "ms": 4983
+      "ms": 4088
     },
     {
       "id": "kersnikova",
@@ -419,7 +419,7 @@
         "window": 23
       },
       "specials": 0,
-      "ms": 2557
+      "ms": 2891
     },
     {
       "id": "etno-muzej",
@@ -433,7 +433,7 @@
       "published": 1,
       "dropped": {},
       "specials": 0,
-      "ms": 33513
+      "ms": 33479
     },
     {
       "id": "ljubljanski-grad",
@@ -450,7 +450,7 @@
         "category": 1
       },
       "specials": 0,
-      "ms": 1724
+      "ms": 2426
     },
     {
       "id": "cankarjev-dom",
@@ -475,7 +475,7 @@
         "duplicate": 2
       },
       "specials": 0,
-      "ms": 8060
+      "ms": 8320
     },
     {
       "id": "kino-siska",
@@ -491,7 +491,7 @@
         "category": 5
       },
       "specials": 2,
-      "ms": 22892
+      "ms": 22889
     },
     {
       "id": "kinodvor",
@@ -505,7 +505,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 2125,
+      "ms": 2308,
       "error": "HTTP 403 for https://www.kinodvor.org/spored/"
     },
     {
@@ -523,7 +523,7 @@
         "duplicate": 6
       },
       "specials": 0,
-      "ms": 96909
+      "ms": 97000
     },
     {
       "id": "ljubljana-si",
@@ -537,7 +537,7 @@
       "published": 3,
       "dropped": {},
       "specials": 0,
-      "ms": 9304
+      "ms": 9292
     },
     {
       "id": "festival-ljubljana",
@@ -554,7 +554,7 @@
         "rule:series:mladi-virtuozi": 4
       },
       "specials": 2,
-      "ms": 34430
+      "ms": 34636
     },
     {
       "id": "cvetlicarna",
@@ -568,7 +568,7 @@
       "published": 12,
       "dropped": {},
       "specials": 0,
-      "ms": 4308
+      "ms": 4273
     },
     {
       "id": "stozice",
@@ -585,7 +585,7 @@
         "audience": 1
       },
       "specials": 0,
-      "ms": 4304
+      "ms": 6199
     },
     {
       "id": "kinoteka",
@@ -601,7 +601,7 @@
         "category": 47
       },
       "specials": 1,
-      "ms": 4469
+      "ms": 4522
     },
     {
       "id": "mol-december",
@@ -619,7 +619,7 @@
         "rule:school:osnovnosolc": 1
       },
       "specials": 0,
-      "ms": 9559,
+      "ms": 9513,
       "diagnostics": {
         "status": "article (25 concerts)",
         "source": "article",
