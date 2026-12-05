@@ -3,25 +3,6 @@
   "timeZone": "Europe/Ljubljana",
   "specials": [
     {
-      "id": "cofestival",
-      "title": "CoFestival",
-      "kind": "festival",
-      "start": "2026-11-27",
-      "end": "2026-12-04",
-      "organizer": "Kino Šiška, Plesni Teater Ljubljana, Cankarjev dom",
-      "venues": [
-        "Kino Šiška"
-      ],
-      "description": "International festival of contemporary dance.",
-      "url": "https://cofestival.si/2026/",
-      "image": null,
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "source": "specials.curated.json",
-      "linkedEventIds": []
-    },
-    {
       "id": "december-v-ljubljani",
       "title": "December v Ljubljani",
       "kind": "month",
@@ -45,7 +26,6 @@
       "source": "specials.curated.json",
       "groupBy": "venue",
       "linkedEventIds": [
-        "6e47a6976b8f4f31",
         "28c76cb369d3fd4e",
         "3935a52471c575b9",
         "09f960e9de911ccf",
@@ -106,7 +86,7 @@
       "id": "rogove-praznicne-delavnice",
       "title": "Rogove praznične ustvarjalnice",
       "kind": "week",
-      "start": "2026-12-04",
+      "start": "2026-12-05",
       "end": "2026-12-19",
       "organizer": "Center Rog",
       "venues": [
@@ -120,7 +100,6 @@
       "priceText": "Price unknown",
       "source": "specials.curated.json",
       "linkedEventIds": [
-        "ba4750b289b88500",
         "206af0fda062fe9c",
         "fa94ff0f8691e071",
         "863f678594ae02e1",
