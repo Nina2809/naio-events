@@ -163,32 +163,6 @@
       "series": null
     },
     {
-      "id": "4a99f327cd30ae94",
-      "title": "Spoved skozi fotografijo – Taubi",
-      "description": "Taubi je pisatelj, hribolazec, fotograf, turistični vodnik, rezbar ter igralec in dramaturg (brez AGRFT-ja). Najdemo ga v vseh špranjah Ljubljane. Je dragulj, ki zasveti, če gledate s srcem, saj poznate tisto iz Malega princa … Tokrat nam svoj opus doživljanja sebe v svetu…",
-      "start": "2026-12-06T23:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Šiška – pritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/spoved-skozi-fotografija-taubi/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Razstava",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
       "id": "7743c8ded12d49b0",
       "title": "ODPOVEDANO – Digitalna prva pomoč 1 na 1 – Rudi Majerle",
       "description": "",
@@ -496,32 +470,6 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
-    },
-    {
-      "id": "fc25b4d434f0fc17",
-      "title": "Brezčasje",
-      "description": "VDC INCE Mengeš je zavod za odrasle osebe z motnjo v duševnem razvoju, ustanovljen leta 1978. Na razstavi so predstavljeni keramični izdelki, ki nastajajo v okviru njihovega ustvarjalnega dela. Izdelki oseb z motnjo v duševnem razvoju odražajo njihove osebnosti, notranjo…",
-      "start": "2026-12-07T23:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Prežihov Voranc",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/brezcasje/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Razstava",
-        "audience": [
-          "Odrasli"
-        ]
-      }
     },
     {
       "id": "d80c48512b4fbc7f",
@@ -3387,6 +3335,26 @@
       "series": null
     },
     {
+      "id": "b1ac4e7d10f64d38",
+      "title": "fiesta latina",
+      "description": "",
+      "start": "2026-12-19T21:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Cvetličarna",
+      "address": "Kranjčeva ulica 20, Ljubljana",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "concerts",
+      "source": "Cvetličarna",
+      "sourceUrl": "http://www.cvetlicarna.info/si/423/Koledar.aspx",
+      "url": "http://www.cvetlicarna.info/si/440/1373/fiesta_latina.aspx",
+      "registrationUrl": "https://www.entrio.si/event/fiesta-latina-xmas-19-december-2026-36321",
+      "specialId": null,
+      "series": null
+    },
+    {
       "id": "d8761bd8971bc66d",
       "title": "Javno vodstvo po razstavi fotografij Andréja Kertésza, Lászla Moholy-Nagya in Roberta Cape",
       "description": "Vabljeni, da se nam pridružite na rednem javnem vodstvu po razstavi André Kertész, László Moholy-Nagy, Robert Capa: Nove perspektive, samosvoje poti. Madžarski pionirji moderne fotografije, da izveste več o življenjski in ustvarjalni poti ter dediščini treh velikih avtorjev, ki…",
@@ -5193,6 +5161,32 @@
       "series": null
     },
     {
+      "id": "1a91b5b205fcdd92",
+      "title": "Brati otroku I – Kristina Picco in mag. Barbara Hanuš",
+      "description": "Izobraževanje je namenjeno vzgojiteljem in pomočnikom vzgojiteljev, vključenim v projekt Ciciuhec, mladinskim knjižničarjem ter vsem, ki jih zanima delo s kakovostnim gradivom za otroke, spodbujanje branja in razvoj bralne pismenosti v predšolskem obdobju. Program sestavljata…",
+      "start": "2027-01-13T09:00:00.000Z",
+      "end": "2027-01-13T12:00:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Otona Župančiča, 3. nadstropje, dvorana",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/brati_otroku_1/",
+      "registrationUrl": "https://izobrazevanje-knjiznicarjev.mklj.si/sl/dogodek/brati-otroku-i",
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Razstava",
+        "audience": [
+          "Odrasli"
+        ]
+      }
+    },
+    {
       "id": "c3cba1d2162ff6a3",
       "title": "Kdo neki tam piše: John Philips, Jonathan Lewis, Erica Johnson Debeljak",
       "description": "",
@@ -6187,26 +6181,6 @@
       "sourceUrl": "https://www.kinosiska.si/dogodek",
       "url": "https://www.kinosiska.si/dogodek/fake-names/",
       "registrationUrl": null,
-      "specialId": null,
-      "series": null
-    },
-    {
-      "id": "d1ce0fe6d68fcc03",
-      "title": "U.D.O.",
-      "description": "",
-      "start": "2027-02-02T19:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "Cvetličarna",
-      "address": "Kranjčeva ulica 20, Ljubljana",
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "category": "concerts",
-      "source": "Cvetličarna",
-      "sourceUrl": "http://www.cvetlicarna.info/si/423/Koledar.aspx",
-      "url": "http://www.cvetlicarna.info/si/440/1308/U_D_O.aspx",
-      "registrationUrl": "https://westlive.mticket.eu/widget586site12853/widget/event/179022",
       "specialId": null,
       "series": null
     },
