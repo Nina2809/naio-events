@@ -4,7 +4,7 @@
   "rulesHash": "02d6d772",
   "status": "ok",
   "fetchedAt": "2026-12-06T07:57:37.972Z",
-  "checkedAt": "2026-12-06T07:57:37.972Z",
+  "checkedAt": "2026-12-06T20:52:51.095Z",
   "bookclubsCheckedAt": "2026-12-06T12:41:17.396Z",
   "window": {
     "from": "2026-12-06",
@@ -101,7 +101,7 @@
         "type": 207
       },
       "specials": 0,
-      "ms": 482685,
+      "ms": 539195,
       "diagnostics": {
         "mode": "list",
         "dayTemplate": null,
@@ -347,18 +347,18 @@
       "url": "https://center-rog.si/program/",
       "ok": true,
       "required": true,
-      "pagesFetched": 23,
-      "found": 20,
+      "pagesFetched": 22,
+      "found": 19,
       "kept": 4,
       "published": 4,
       "dropped": {
         "window": 2,
-        "price": 9,
+        "price": 7,
         "audience": 1,
-        "category": 4
+        "category": 5
       },
       "specials": 3,
-      "ms": 39729
+      "ms": 40028
     },
     {
       "id": "mglc",
@@ -374,7 +374,7 @@
         "category": 1
       },
       "specials": 0,
-      "ms": 2844
+      "ms": 2630
     },
     {
       "id": "mgml",
@@ -388,7 +388,7 @@
       "published": 29,
       "dropped": {},
       "specials": 0,
-      "ms": 45152
+      "ms": 45551
     },
     {
       "id": "moderna-galerija",
@@ -405,7 +405,7 @@
         "category": 1
       },
       "specials": 0,
-      "ms": 4911
+      "ms": 4273
     },
     {
       "id": "kersnikova",
@@ -421,7 +421,7 @@
         "window": 23
       },
       "specials": 0,
-      "ms": 2604
+      "ms": 2739
     },
     {
       "id": "etno-muzej",
@@ -435,7 +435,7 @@
       "published": 1,
       "dropped": {},
       "specials": 0,
-      "ms": 33974
+      "ms": 34078
     },
     {
       "id": "ljubljanski-grad",
@@ -452,7 +452,7 @@
         "category": 1
       },
       "specials": 0,
-      "ms": 2014
+      "ms": 2182
     },
     {
       "id": "cankarjev-dom",
@@ -478,7 +478,7 @@
         "duplicate": 2
       },
       "specials": 0,
-      "ms": 8031
+      "ms": 8073
     },
     {
       "id": "kino-siska",
@@ -494,7 +494,7 @@
         "category": 5
       },
       "specials": 1,
-      "ms": 25907
+      "ms": 25959
     },
     {
       "id": "kinodvor",
@@ -508,7 +508,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 2205,
+      "ms": 2235,
       "error": "HTTP 403 for https://www.kinodvor.org/spored/"
     },
     {
@@ -526,7 +526,7 @@
         "duplicate": 6
       },
       "specials": 0,
-      "ms": 96905
+      "ms": 97239
     },
     {
       "id": "ljubljana-si",
@@ -540,7 +540,7 @@
       "published": 3,
       "dropped": {},
       "specials": 0,
-      "ms": 9415
+      "ms": 9688
     },
     {
       "id": "festival-ljubljana",
@@ -557,7 +557,7 @@
         "rule:series:mladi-virtuozi": 4
       },
       "specials": 2,
-      "ms": 31863
+      "ms": 31706
     },
     {
       "id": "cvetlicarna",
@@ -571,7 +571,7 @@
       "published": 12,
       "dropped": {},
       "specials": 0,
-      "ms": 4785
+      "ms": 4573
     },
     {
       "id": "stozice",
@@ -588,7 +588,7 @@
         "audience": 1
       },
       "specials": 0,
-      "ms": 4374
+      "ms": 4566
     },
     {
       "id": "kinoteka",
@@ -604,7 +604,7 @@
         "category": 40
       },
       "specials": 1,
-      "ms": 4901
+      "ms": 4812
     },
     {
       "id": "mol-december",
@@ -622,7 +622,7 @@
         "rule:school:osnovnosolc": 1
       },
       "specials": 0,
-      "ms": 9611,
+      "ms": 9824,
       "diagnostics": {
         "status": "article (25 concerts)",
         "source": "article",
