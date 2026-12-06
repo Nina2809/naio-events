@@ -26,7 +26,6 @@
       "source": "specials.curated.json",
       "groupBy": "venue",
       "linkedEventIds": [
-        "28c76cb369d3fd4e",
         "3935a52471c575b9",
         "09f960e9de911ccf",
         "f2fdd96b9bf9df11",
@@ -83,30 +82,6 @@
       "linkedEventIds": []
     },
     {
-      "id": "rogove-praznicne-delavnice",
-      "title": "Rogove praznične ustvarjalnice",
-      "kind": "week",
-      "start": "2026-12-05",
-      "end": "2026-12-19",
-      "organizer": "Center Rog",
-      "venues": [
-        "Center Rog"
-      ],
-      "description": "Festive workshops in Center Rog's labs.",
-      "url": "https://center-rog.si/program/",
-      "image": null,
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "source": "specials.curated.json",
-      "linkedEventIds": [
-        "206af0fda062fe9c",
-        "fa94ff0f8691e071",
-        "863f678594ae02e1",
-        "acf7cb06e6546fcd"
-      ]
-    },
-    {
       "id": "8c3c2f7c3b5d",
       "title": "Božični ARTish v Centru Rog",
       "kind": "week",
@@ -124,6 +99,29 @@
       "priceText": "Price unknown",
       "source": "Center Rog",
       "linkedEventIds": []
+    },
+    {
+      "id": "rogove-praznicne-delavnice",
+      "title": "Rogove praznične ustvarjalnice",
+      "kind": "week",
+      "start": "2026-12-11",
+      "end": "2026-12-19",
+      "organizer": "Center Rog",
+      "venues": [
+        "Center Rog"
+      ],
+      "description": "Festive workshops in Center Rog's labs.",
+      "url": "https://center-rog.si/program/",
+      "image": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "source": "specials.curated.json",
+      "linkedEventIds": [
+        "fa94ff0f8691e071",
+        "863f678594ae02e1",
+        "acf7cb06e6546fcd"
+      ]
     }
   ]
 }
