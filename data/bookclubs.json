@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-04T14:04:29.717Z",
+  "generatedAt": "2026-12-07T02:51:32.779Z",
   "rulesVersion": "2026-12-01.1",
   "timeZone": "Europe/Ljubljana",
   "bookClubs": [
@@ -739,6 +739,29 @@
       "bookKey": "angel pozabe|maja haderlap",
       "firstSeenAt": "2026-12-02T03:12:05.408Z",
       "bookAnnouncedAt": "2026-12-02T03:12:05.408Z"
+    },
+    {
+      "id": "nemski-bralni-krog-za-odrasle-14-2027-04-06",
+      "title": "Nemški bralni krog za odrasle",
+      "groupName": "Nemški bralni krog za odrasle",
+      "bookTitle": null,
+      "bookAuthor": null,
+      "bookConfidence": "unknown",
+      "library": "Knjižnica Polje",
+      "room": null,
+      "date": "2027-04-06",
+      "time": "18:00",
+      "endTime": "19:30",
+      "start": "2027-04-06T16:00:00.000Z",
+      "facilitator": null,
+      "registration": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20270406T180000/20270406T193000&text=Nem%C5%A1ki%20bralni%20krog%20za%20odrasle&details=Vabljeni+na+sre%C4%8Danje+Nem%C5%A1kega+bralnega+kroga+za+odrasle%2C+kjer+se+mese%C4%8Dno+sre%C4%8Dujemo+in+prebiramo+%C4%8Dlanke+na+razli%C4%8Dne+teme.+%C4%8Ce+%C5%BEelite+izpopolniti+svoje+znanje+nem%C5%A1%C4%8Dine%2C+se+nam+pridru%C5%BEite+tudi+vi.+Krog+je+namenjen+vsem%2C+ki+%C5%BEe+imajo+predznanje+iz+jezika.%C2%A0Za+udele%C5%BEbo+so+potrebne+predhodne+prijave.%0D%0A%0D%0APrijave+in+informacije%3A%0D%0A-+po+telefonu%3A+01+30+85+410%0D%0A-+elektronska+po%C5%A1ta%3A+polje%40mklj.si&location=Knji%C5%BEnica%20Polje&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "url": "https://www.mklj.si/dogodek/nemski-bralni-krog-za-odrasle-14/2027-04-06/",
+      "source": "Mestna knjižnica Ljubljana",
+      "startTime": "18:00",
+      "venue": "Knjižnica Polje",
+      "bookKey": null,
+      "firstSeenAt": "2026-12-07T02:51:32.779Z",
+      "bookAnnouncedAt": null
     }
   ]
 }
