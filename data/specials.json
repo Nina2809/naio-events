@@ -62,23 +62,22 @@
       ]
     },
     {
-      "id": "animateka",
-      "title": "Animateka",
+      "id": "72206293f27b",
+      "title": "42. Festival LGBT filma",
       "kind": "festival",
-      "start": "2026-11-30",
-      "end": "2026-12-06",
-      "organizer": "Animateka",
+      "start": "2026-12-07",
+      "end": "2026-12-14",
+      "organizer": "Slovenska kinoteka",
       "venues": [
-        "Kinodvor",
         "Slovenska kinoteka"
       ],
-      "description": "International animated film festival: competition programmes, retrospectives, two exhibitions and seven workshops.",
-      "url": "https://www.animateka.si/2026/",
-      "image": "https://kinoteka.si/wp-content/uploads/2026/11/animateka-2026_banner_basic_1920x1080-2.jpg",
+      "description": "",
+      "url": "https://kinoteka.si/cikel/42-festival-lgbt-filma-2/",
+      "image": "https://kinoteka.si/wp-content/uploads/2026/11/04-1920x1080-EN-brez-2.jpg",
       "price": null,
       "isFree": false,
       "priceText": "Price unknown",
-      "source": "specials.curated.json",
+      "source": "Slovenska kinoteka",
       "linkedEventIds": []
     },
     {
