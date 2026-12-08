@@ -1,32 +1,9 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-07T02:51:32.779Z",
+  "generatedAt": "2026-12-08T02:27:21.206Z",
   "rulesVersion": "2026-12-01.1",
   "timeZone": "Europe/Ljubljana",
   "bookClubs": [
-    {
-      "id": "domacica-nekadilci-brez-otrok",
-      "title": "Domačica. Nekadilci brez otrok",
-      "groupName": "Domačica",
-      "bookTitle": "Nekadilci brez otrok",
-      "bookAuthor": null,
-      "bookConfidence": "title",
-      "library": "Knjižnica Šiška – 1. nadstropje",
-      "room": null,
-      "date": "2026-12-07",
-      "time": "18:00",
-      "endTime": "19:30",
-      "start": "2026-12-07T17:00:00.000Z",
-      "facilitator": null,
-      "registration": null,
-      "url": "https://www.mklj.si/dogodek/domacica-nekadilci-brez-otrok/",
-      "source": "Mestna knjižnica Ljubljana",
-      "startTime": "18:00",
-      "venue": "Knjižnica Šiška – 1. nadstropje",
-      "bookKey": "nekadilci brez otrok|",
-      "firstSeenAt": "2026-11-30T16:34:28.847Z",
-      "bookAnnouncedAt": "2026-11-30T16:34:28.847Z"
-    },
     {
       "id": "sprehajanje-besed-mateja-strasek-10",
       "title": "Sprehajanje besed – Mateja Strašek",
