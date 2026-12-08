@@ -3,60 +3,6 @@
   "timeZone": "Europe/Ljubljana",
   "events": [
     {
-      "id": "d80c48512b4fbc7f",
-      "title": "Ljubljanska normalka (1773–1869) – Stane Okoliš",
-      "description": "",
-      "start": "2026-12-08T10:00:00.000Z",
-      "end": "2026-12-08T11:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Slovanska knjižnica – podpritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/ljubljanska-normalka-1773-1869/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predavanje",
-        "audience": [
-          "Mladi",
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "4e1efb06ea557a70",
-      "title": "ZaUPAM si",
-      "description": "",
-      "start": "2026-12-08T10:00:00.000Z",
-      "end": "2026-12-08T12:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Prežihov Voranc",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/zaupam-si-10/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Pogovor",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
       "id": "3935a52471c575b9",
       "title": "Popravljalnica prazničnih lučk in ustvarjalnica okraskov",
       "description": "Skupaj z Ekologi brez meja in Turizmom Ljubljana smo zaradi vse večjega zanimanja letos organizirali kar tri popravljanice prazničnih lučk – vsakič v torek: 24. novembra, 1. decembra in 8. decembra 2026, vedno med 16. in 19. uro v Info točki Misija 100. Ko praznične lučke po…",
@@ -690,6 +636,26 @@
       }
     },
     {
+      "id": "00f62698afdaea0b",
+      "title": "Angelčki in druge lutke iz preprostih materialov",
+      "description": "Rad likovno ustvarjaš? Vsi, ki radi izdelujete likovne izdelke, ste vabljeni na likovno delavnico k Mladim zmajem Šiška v četrtek, 10. decembra. Izdelovali bomo lutke angelčkov in drugih figur iz različnih preprostih materialov. Vsak bo z lastno domišljijo in malce ročnih…",
+      "start": "2026-12-10T15:00:00.000Z",
+      "end": "2026-12-10T18:00:00.000Z",
+      "allDay": false,
+      "venue": "Mladi zmaji · Šiška",
+      "address": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "creative",
+      "source": "Mladi zmaji",
+      "sourceUrl": "https://mladizmaji.si/program/",
+      "url": "https://mladizmaji.si/program/angelcki-in-druge-lutke-iz-preprostih-materialov/?id=1-1",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
+    },
+    {
       "id": "ec0f64a55ccb7d38",
       "title": "ChatGPT: Z manj skrbi skozi praznike – Rudi Majerle",
       "description": "",
@@ -757,6 +723,26 @@
       "series": null
     },
     {
+      "id": "b1295a74b7d2e22b",
+      "title": "[RAZPRODANO] In vino veritas: Zgodba rimskega soda",
+      "description": "Vabimo vas na posebno doživetje, kjer se prepletajo arheologija, zgodbe dva tisoč let starega rimskega soda in sodobna vinska kultura. Od skrivnosti izjemne arheološke najdbe do sodobnih vinarskih pristopov in okusov, ki jih v vinu ustvarja zorenje v lesenih sodih. //DOGODEK JE…",
+      "start": "2026-12-10T16:00:00.000Z",
+      "end": "2026-12-10T17:30:00.000Z",
+      "allDay": false,
+      "venue": "Mestni muzej Ljubljana",
+      "address": null,
+      "price": 15,
+      "isFree": false,
+      "priceText": "15 €",
+      "category": "culinary",
+      "source": "MGML – Muzej in galerije mesta Ljubljane",
+      "sourceUrl": "https://mgml.si/sl/dogodki/",
+      "url": "https://mgml.si/sl/mestni-muzej/dogodki/2577/2026-12-10/17-00/razprodano-in-vino-veritas-zgodba-rimskega-soda/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
+    },
+    {
       "id": "e515be0e676ce32a",
       "title": "Družinska novoletna ustvarjalna čajanka – Nataša Kamnikar",
       "description": "",
@@ -784,26 +770,6 @@
           "Starejši"
         ]
       }
-    },
-    {
-      "id": "57cbf60d4a0d60a4",
-      "title": "In vino veritas: Zgodba rimskega soda",
-      "description": "Vabimo vas na posebno doživetje, kjer se prepletajo arheologija, zgodbe dva tisoč let starega rimskega soda in sodobna vinska kultura. Od skrivnosti izjemne arheološke najdbe do sodobnih vinarskih pristopov in okusov, ki jih v vinu ustvarja zorenje v lesenih sodih.",
-      "start": "2026-12-10T16:00:00.000Z",
-      "end": "2026-12-10T17:30:00.000Z",
-      "allDay": false,
-      "venue": "Mestni muzej Ljubljana",
-      "address": null,
-      "price": 15,
-      "isFree": false,
-      "priceText": "15 €",
-      "category": "culinary",
-      "source": "MGML – Muzej in galerije mesta Ljubljane",
-      "sourceUrl": "https://mgml.si/sl/dogodki/",
-      "url": "https://mgml.si/sl/mestni-muzej/dogodki/2550/2026-12-10/17-00/in-vino-veritas-zgodba-rimskega-soda/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null
     },
     {
       "id": "5b11d6a4b14abb3f",
@@ -4992,6 +4958,33 @@
       }
     },
     {
+      "id": "d736f3bc45ef282e",
+      "title": "Jezikovna kavarna – srečanja za priseljence",
+      "description": "",
+      "start": "2027-01-19T10:00:00.000Z",
+      "end": "2027-01-19T11:30:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Otona Župančiča, podpritličje",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/jezikovna-kavarna-srecanja-za-priseljence-5/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Pogovor",
+        "audience": [
+          "Odrasli",
+          "Tujci"
+        ]
+      }
+    },
+    {
       "id": "d6106f4e6b77c6b3",
       "title": "Go: miselna igra – Go zveza Slovenije",
       "description": "",
@@ -5074,6 +5067,32 @@
       }
     },
     {
+      "id": "fc4b0eb0cb89aec8",
+      "title": "Blizu, a vsaka svoja – o odnosu med mamo in odraslo hčerko – Kaja Polak, Društvo UP",
+      "description": "",
+      "start": "2027-01-19T17:00:00.000Z",
+      "end": "2027-01-19T18:30:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Otona Župančiča, 3. nadstropje, dvorana",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/blizu-a-vsaka-svoja-o-odnosu-med-mamo-in-odraslo-hcerko-kaja-polak-drustvo-up-2/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Predavanje",
+        "audience": [
+          "Odrasli"
+        ]
+      }
+    },
+    {
       "id": "2cb10b59ceadcc32",
       "title": "Tarok v knjižnici",
       "description": "",
@@ -5139,6 +5158,58 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
+    },
+    {
+      "id": "8c6a53d25f60c20a",
+      "title": "(P)osebne zgodbe – Zdenka Mihelič",
+      "description": "",
+      "start": "2027-01-20T17:00:00.000Z",
+      "end": "2027-01-20T18:30:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Otona Župančiča, 3. nadstropje, dvorana",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/posebne-zgodbe-zdenka-mihelic/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Pogovor",
+        "audience": [
+          "Odrasli"
+        ]
+      }
+    },
+    {
+      "id": "19e22c76290677fa",
+      "title": "Irak – Brina Sotenšek",
+      "description": "",
+      "start": "2027-01-20T17:00:00.000Z",
+      "end": "2027-01-20T18:00:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Polje",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/irak-brina-sotensek-3/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Predavanje",
+        "audience": [
+          "Odrasli"
+        ]
+      }
     },
     {
       "id": "730713a554c63652",
@@ -5404,6 +5475,34 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
+    },
+    {
+      "id": "a0352b9dafa2eca5",
+      "title": "Akvarel – Tetyana Donets",
+      "description": "",
+      "start": "2027-01-25T15:00:00.000Z",
+      "end": "2027-01-25T17:00:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Otona Župančiča, podpritličje",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "creative",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/akvarel-tetyana-donets-4/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Delavnica",
+        "audience": [
+          "Mladi",
+          "Odrasli",
+          "Starejši"
+        ]
+      }
     },
     {
       "id": "3f7f19e65130c5e4",
@@ -5964,7 +6063,7 @@
     {
       "id": "fee7d6de3c9e9354",
       "title": "Ljubezni čas: William Shakespeare (1564-1616)",
-      "description": "Zasnova in moderiranje: Tajda Lekše Gost: doc. dr. John Anthony Stubbs",
+      "description": "Zasnova in moderiranje: Tajda Lekše Gost: red. prof. Simon Robinson",
       "start": "2027-02-08T19:00:00.000Z",
       "end": null,
       "allDay": false,
