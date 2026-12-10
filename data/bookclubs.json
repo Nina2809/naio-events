@@ -1,32 +1,9 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-10T03:30:08.858Z",
+  "generatedAt": "2026-12-10T23:16:42.847Z",
   "rulesVersion": "2026-12-01.1",
   "timeZone": "Europe/Ljubljana",
   "bookClubs": [
-    {
-      "id": "bralna-skupina-zalog-vse-silno-popolnoma-brez-mej",
-      "title": "Bralna skupina Zalog: Vse silno, popolnoma brez mej",
-      "groupName": "Bralna skupina Zalog",
-      "bookTitle": "Vse silno, popolnoma brez mej",
-      "bookAuthor": null,
-      "bookConfidence": "title",
-      "library": "Knjižnica Zalog",
-      "room": null,
-      "date": "2026-12-10",
-      "time": "09:30",
-      "endTime": "10:30",
-      "start": "2026-12-10T08:30:00.000Z",
-      "facilitator": null,
-      "registration": null,
-      "url": "https://www.mklj.si/dogodek/bralna-skupina-zalog-vse-silno-popolnoma-brez-mej/",
-      "source": "Mestna knjižnica Ljubljana",
-      "startTime": "09:30",
-      "venue": "Knjižnica Zalog",
-      "bookKey": "vse silno, popolnoma brez mej|",
-      "firstSeenAt": "2026-11-30T16:13:56.297Z",
-      "bookAnnouncedAt": "2026-11-30T16:13:56.297Z"
-    },
     {
       "id": "knjiga-spregovori-ivo-andric-most-na-drini",
       "title": "Knjiga spregovori, Ivo Andrić: Most na Drini",
