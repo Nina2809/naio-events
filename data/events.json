@@ -3,263 +3,6 @@
   "timeZone": "Europe/Ljubljana",
   "events": [
     {
-      "id": "cec1aac0b3f28237",
-      "title": "Bralna skupina Zalog: Vse silno, popolnoma brez mej",
-      "description": "V decembru bo tema našega srečanja izbor avtobiografske kratke proze Zofke Kvedrove, pisateljice, publicistke in borke za pravice žensk.",
-      "start": "2026-12-10T08:30:00.000Z",
-      "end": "2026-12-10T09:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Zalog",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "bookclubs",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/bralna-skupina-zalog-vse-silno-popolnoma-brez-mej/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Bralna skupina",
-        "audience": [
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "00f62698afdaea0b",
-      "title": "Angelčki in druge lutke iz preprostih materialov",
-      "description": "Rad likovno ustvarjaš? Vsi, ki radi izdelujete likovne izdelke, ste vabljeni na likovno delavnico k Mladim zmajem Šiška v četrtek, 10. decembra. Izdelovali bomo lutke angelčkov in drugih figur iz različnih preprostih materialov. Vsak bo z lastno domišljijo in malce ročnih…",
-      "start": "2026-12-10T15:00:00.000Z",
-      "end": "2026-12-10T18:00:00.000Z",
-      "allDay": false,
-      "venue": "Mladi zmaji · Šiška",
-      "address": null,
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "category": "creative",
-      "source": "Mladi zmaji",
-      "sourceUrl": "https://mladizmaji.si/program/",
-      "url": "https://mladizmaji.si/program/angelcki-in-druge-lutke-iz-preprostih-materialov/?id=1-1",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null
-    },
-    {
-      "id": "ec0f64a55ccb7d38",
-      "title": "ChatGPT: Z manj skrbi skozi praznike – Rudi Majerle",
-      "description": "",
-      "start": "2026-12-10T15:00:00.000Z",
-      "end": "2026-12-10T16:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, 1. nadstropje, računalniška učilnica",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/chatgpt-z-manj-skrbi-skozi-praznike-rudi-majerle/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "71c3e60bf23f83e8",
-      "title": "Ustvarjalnice",
-      "description": "Do konca leta se dobivamo enkrat na teden in ustvarjamo! Vsak termin je samostojen, pridi na eno delavnico (ali na vse). Vabljeni vsi, ki radi ustvarjate ali ki si želite naučiti nekaj novega. Predznanje ni potrebno! Linorez: 2. 10., 9. 10. in 15. 10. Ustvarjanje z volno: 22.…",
-      "start": "2026-12-10T15:00:00.000Z",
-      "end": "2026-12-10T18:00:00.000Z",
-      "allDay": false,
-      "venue": "Mladi zmaji · Polje",
-      "address": null,
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "category": "creative",
-      "source": "Mladi zmaji",
-      "sourceUrl": "https://mladizmaji.si/program/",
-      "url": "https://mladizmaji.si/program/ustvarjalnice/?id=11-1",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null
-    },
-    {
-      "id": "1291cd9336cc6759",
-      "title": "Mladi Zaloga 2026",
-      "description": "V četrtek, 10. decembra 2026, se bo Zalog ponovno združil v prazničnem vzdušju! Praznovali bomo z vsemi mogočimi razvedrili: novoletni bazar, srečelov, glasba, DJ, poslikava obraza, ustvarjalne delavnice, prikaz gasilskih vozil in opreme, … in seveda prižig lučk! PROGRAM…",
-      "start": "2026-12-10T15:30:00.000Z",
-      "end": "2026-12-10T19:00:00.000Z",
-      "allDay": false,
-      "venue": "Mladi zmaji · Polje",
-      "address": null,
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "category": "creative",
-      "source": "Mladi zmaji",
-      "sourceUrl": "https://mladizmaji.si/program/",
-      "url": "https://mladizmaji.si/program/mladi-zaloga-2026/?id=1-1",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null
-    },
-    {
-      "id": "b1295a74b7d2e22b",
-      "title": "[RAZPRODANO] In vino veritas: Zgodba rimskega soda",
-      "description": "Vabimo vas na posebno doživetje, kjer se prepletajo arheologija, zgodbe dva tisoč let starega rimskega soda in sodobna vinska kultura. Od skrivnosti izjemne arheološke najdbe do sodobnih vinarskih pristopov in okusov, ki jih v vinu ustvarja zorenje v lesenih sodih. //DOGODEK JE…",
-      "start": "2026-12-10T16:00:00.000Z",
-      "end": "2026-12-10T17:30:00.000Z",
-      "allDay": false,
-      "venue": "Mestni muzej Ljubljana",
-      "address": null,
-      "price": 15,
-      "isFree": false,
-      "priceText": "15 €",
-      "category": "culinary",
-      "source": "MGML – Muzej in galerije mesta Ljubljane",
-      "sourceUrl": "https://mgml.si/sl/dogodki/",
-      "url": "https://mgml.si/sl/mestni-muzej/dogodki/2577/2026-12-10/17-00/razprodano-in-vino-veritas-zgodba-rimskega-soda/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null
-    },
-    {
-      "id": "e515be0e676ce32a",
-      "title": "Družinska novoletna ustvarjalna čajanka – Nataša Kamnikar",
-      "description": "",
-      "start": "2026-12-10T16:00:00.000Z",
-      "end": "2026-12-10T17:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica dr. France Škerl",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "creative",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/druzinska-novoletna-ustvarjalna-cajanka-natasa-kamnikar-2/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Družine",
-          "Odrasli",
-          "Otroci",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "5b11d6a4b14abb3f",
-      "title": "ZAPOLNJENO – Šivanje s šivalnim strojem – Kristina Beganović",
-      "description": "",
-      "start": "2026-12-10T16:00:00.000Z",
-      "end": "2026-12-10T18:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Rog",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "creative",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/sivanje-s-sivalnim-strojem-kristina-beganovic-6/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "3268bcc66da3a660",
-      "title": "Ljubljana moje mladosti – Ivan Bratko",
-      "description": "",
-      "start": "2026-12-10T17:00:00.000Z",
-      "end": "2026-12-10T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, 3. nadstropje, dvorana",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/ljubljana-moje-mladosti-ivan-bratko/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Pogovor",
-        "audience": [
-          "Mladi",
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "e86b81aa0bb7f599",
-      "title": "Določen in nedoločen čas: Heike Geißler - zaradi bolezni prestavljeno.",
-      "description": "Poklicni svetovi – med uprizarjanjem in izkušnjo Branje in pogovor s pisateljico Heike Geißler.",
-      "start": "2026-12-10T18:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "Cankarjev dom · Konferenčna dvorana M3+M4",
-      "address": "Prešernova cesta 10, Ljubljana",
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "category": "reading",
-      "source": "Cankarjev dom",
-      "sourceUrl": "https://www.cd-cc.si/koledar",
-      "url": "https://www.cd-cc.si/kultura/literatura-in-humanistika/dolocen-in-nedolocen-cas-heike-geissler-zaradi-bolezni",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null
-    },
-    {
-      "id": "ceaee1468474626e",
-      "title": "INSPIRED BY x KINO-UHO x KIN-O-ZVUK: Birtija",
-      "description": "projekcija nemega filma z glasbeno spremljavo in koncert — Hrvaški nemi film Birtija (1929) je naturalistična drama, ki obravnava problem alkoholizma na podeželju. Njegov prikaz odvisnosti in njenih uničujočih posledic ostaja aktualen tudi danes. Skupina LHD (ex The Bambi…",
-      "start": "2026-12-10T19:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "Kino Šiška",
-      "address": "Trg prekomorskih brigad 3, Ljubljana",
-      "price": 9,
-      "isFree": false,
-      "priceText": "9 €",
-      "category": "concerts",
-      "source": "Kino Šiška",
-      "sourceUrl": "https://www.kinosiska.si/dogodek",
-      "url": "https://www.kinosiska.si/dogodek/birtija/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null
-    },
-    {
       "id": "af268b46f7051f5f",
       "title": "Angleška bralna čajanka – Špela Jurak",
       "description": "",
@@ -724,6 +467,26 @@
           "Odrasli"
         ]
       }
+    },
+    {
+      "id": "546a607429a20ae5",
+      "title": "Iz niti v cvet",
+      "description": "Pridružite se nam na prijetnem in ustvarjalnem druženju, kjer bomo skupaj ustvarjali čudovite rožice na dva različna načina: iz pisanih pipe cleanerjev bomo oblikovali prikupne rožice, poleg tega pa se bomo preizkusili tudi v kvačkanju rožic. Delavnica je primerna prav za vse,…",
+      "start": "2026-12-14T16:00:00.000Z",
+      "end": "2026-12-14T18:00:00.000Z",
+      "allDay": false,
+      "venue": "Mladi zmaji · Center",
+      "address": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "creative",
+      "source": "Mladi zmaji",
+      "sourceUrl": "https://mladizmaji.si/program/",
+      "url": "https://mladizmaji.si/program/iz-niti-v-cvet/?id=1-1",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
     },
     {
       "id": "ca84341a793066a4",
@@ -1347,6 +1110,26 @@
           "Odrasli"
         ]
       }
+    },
+    {
+      "id": "a3b58f2c1d8f7826",
+      "title": "Otvoritev fotografske razstave Člo - važ",
+      "description": "Vabljeni na otvoritev fotografske razstave Člo-važ, na kateri se bo s svojimi fotografijami predstavilo 6 mladih udeležencev delavnic Kultura pogleda pod mentorstvom fotografinje Anje Papuga. sreda, 16. december ob 18:00 Galerija Golovec, Pesarska cesta 14, 1000 Ljubljana v…",
+      "start": "2026-12-16T17:00:00.000Z",
+      "end": "2026-12-16T19:00:00.000Z",
+      "allDay": false,
+      "venue": "Mladi zmaji · Golovec",
+      "address": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "creative",
+      "source": "Mladi zmaji",
+      "sourceUrl": "https://mladizmaji.si/program/",
+      "url": "https://mladizmaji.si/program/otvoritev-fotografske-razstave-clo-vaz/?id=1-1",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
     },
     {
       "id": "7064f11378077a74",
@@ -2492,7 +2275,7 @@
     },
     {
       "id": "cc15e207f2d1458e",
-      "title": "Luka Šulič - Road to Joy Tour",
+      "title": "Luka Šulič – Road to Joy Tour",
       "description": "Prireja: Predodrom d.o.o.",
       "start": "2026-12-21T19:00:00.000Z",
       "end": null,
@@ -3068,7 +2851,7 @@
     },
     {
       "id": "5623a119670cd2d5",
-      "title": "Perpetuum Jazzile - praznični koncert",
+      "title": "Perpetuum Jazzile – praznični koncert",
       "description": "Posebna gostja: Alenka Godec Prireja: Perpetuum Jazzile z.b.o.",
       "start": "2026-12-27T12:30:00.000Z",
       "end": null,
@@ -3890,6 +3673,26 @@
       }
     },
     {
+      "id": "54d01e37e8b192f7",
+      "title": "Vodstvo po labih Centra Rog",
+      "description": "Spoznajte vseh devet proizvodnih labov Centra Rog, njihove ustvarjalne možnosti, orodja, materiale in tehnologije na vodenem ogledu.",
+      "start": "2027-01-05T17:00:00.000Z",
+      "end": "2027-01-05T18:00:00.000Z",
+      "allDay": false,
+      "venue": "Center Rog · Center Rog",
+      "address": "Trubarjeva cesta 72, Ljubljana",
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free",
+      "category": "reading",
+      "source": "Center Rog",
+      "sourceUrl": "https://center-rog.si/program/",
+      "url": "https://center-rog.si/program/vodstvo-po-labih-centra-rog-05-01-2027/",
+      "registrationUrl": "https://center-rog.si/prijava/",
+      "specialId": null,
+      "series": null
+    },
+    {
       "id": "904044dfd47b981c",
       "title": "Lolita & Jure Pukl",
       "description": "",
@@ -4113,6 +3916,33 @@
           "Mladi",
           "Odrasli",
           "Starejši"
+        ]
+      }
+    },
+    {
+      "id": "433fd7edf71b65c0",
+      "title": "Ljubi … ne ljubi: zgodba o Špeli – Tatjana Strmčnik",
+      "description": "",
+      "start": "2027-01-12T17:00:00.000Z",
+      "end": "2027-01-12T18:00:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Vodice",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/ljubi-ne-ljubi-zgodba-o-speli-tatjana-strmcnik/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Predstavitev knjige",
+        "audience": [
+          "Mladi",
+          "Odrasli"
         ]
       }
     },
@@ -5108,6 +4938,32 @@
       }
     },
     {
+      "id": "325d7b8d20ca99bd",
+      "title": "Tople dlani za zimske dni – Mateja Letnar",
+      "description": "",
+      "start": "2027-01-25T17:00:00.000Z",
+      "end": "2027-01-25T18:00:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Vodice",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/tople-dlani-za-zimske-dni-mateja-letnar/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Delavnica",
+        "audience": [
+          "Odrasli"
+        ]
+      }
+    },
+    {
       "id": "3ac37fa526556a50",
       "title": "Go: miselna igra – Go zveza Slovenije",
       "description": "",
@@ -5132,6 +4988,32 @@
           "Mladi",
           "Odrasli",
           "Starejši"
+        ]
+      }
+    },
+    {
+      "id": "723a54724e43cfe0",
+      "title": "Kalifornija, od samovozečih avtomobilov do čudovitih narodnih parkov – Nejc Pančur",
+      "description": "",
+      "start": "2027-01-26T17:00:00.000Z",
+      "end": "2027-01-26T18:00:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Vodice",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/kalifornija-od-samovozecih-avtomobilov-do-cudovitih-narodnih-parkov-nejc-pancur/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Predavanje",
+        "audience": [
+          "Odrasli"
         ]
       }
     },
@@ -5335,6 +5217,26 @@
       "series": null
     },
     {
+      "id": "c25e4c81a9dd3a9f",
+      "title": "Vodstvo po Centru Rog in razstavi Rog Expo",
+      "description": "Na vodenem ogledu spoznajte proizvodne labe Centra Rog in razstavo Rog Expo: Več kot mi, ki predstavlja izbor projektov in izdelkov minulega leta.",
+      "start": "2027-01-30T10:00:00.000Z",
+      "end": "2027-01-30T11:00:00.000Z",
+      "allDay": false,
+      "venue": "Center Rog · Center Rog",
+      "address": "Trubarjeva cesta 72, Ljubljana",
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free",
+      "category": "reading",
+      "source": "Center Rog",
+      "sourceUrl": "https://center-rog.si/program/",
+      "url": "https://center-rog.si/program/vodstvo-po-centru-rog-in-razstavi-rog-expo-30-01-2027/",
+      "registrationUrl": "https://center-rog.si/prijava/",
+      "specialId": "center-rog-seasonal",
+      "series": null
+    },
+    {
       "id": "814f4d4100eb4683",
       "title": "Javno vodstvo po razstavi Delci časa: Sodobne arheološke raziskave",
       "description": "Vstopite v zakulisje arheoloških raziskav in z nami povežite delce časa!",
@@ -5355,8 +5257,8 @@
       "series": null
     },
     {
-      "id": "473f97cb421483eb",
-      "title": "32. Gala koncert Radia Ognjišče: Mir in dobro",
+      "id": "adcb26aa3ff69b34",
+      "title": "Muzikal Mir in dobro",
       "description": "Prireja: Radio Ognjišče",
       "start": "2027-01-31T15:00:00.000Z",
       "end": null,
@@ -5369,7 +5271,7 @@
       "category": "concerts",
       "source": "Cankarjev dom",
       "sourceUrl": "https://www.cd-cc.si/koledar",
-      "url": "https://www.cd-cc.si/kultura/prireditev-drugega-organizatorja/32-gala-koncert-radia-ognjisce-mir-in-dobro",
+      "url": "https://www.cd-cc.si/kultura/prireditev-drugega-organizatorja/muzikal-mir-in-dobro",
       "registrationUrl": null,
       "specialId": null,
       "series": null
@@ -5782,6 +5684,33 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
+    },
+    {
+      "id": "c99869d6b480aabb",
+      "title": "Bralna skupina Zalog",
+      "description": "",
+      "start": "2027-02-11T08:30:00.000Z",
+      "end": "2027-02-11T09:30:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Zalog",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "bookclubs",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/bralna-skupina-zalog-2/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Bralna skupina",
+        "audience": [
+          "Odrasli",
+          "Starejši"
+        ]
+      }
     }
   ]
 }

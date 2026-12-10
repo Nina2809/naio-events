@@ -101,6 +101,27 @@
         "863f678594ae02e1",
         "acf7cb06e6546fcd"
       ]
+    },
+    {
+      "id": "center-rog-seasonal",
+      "title": "Center Rog seasonal programmes",
+      "kind": "season",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "organizer": "Center Rog",
+      "venues": [
+        "Center Rog"
+      ],
+      "description": "",
+      "url": "https://center-rog.si/program/",
+      "image": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "source": "specials.curated.json",
+      "linkedEventIds": [
+        "c25e4c81a9dd3a9f"
+      ]
     }
   ]
 }
