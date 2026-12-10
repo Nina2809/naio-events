@@ -3,398 +3,6 @@
   "timeZone": "Europe/Ljubljana",
   "events": [
     {
-      "id": "409963ec06172868",
-      "title": "Sprehajanje besed – Mateja Strašek",
-      "description": "Na decembrsken bralnem srečanju se bomo ustavili v Ljubljani, na kraju znane neoklasicistične palače na Gosposvetski cesti. Kolizej je naslov najnovejše esejistične knjige pisateljice, scenaristke in režiserke Helene Koder. Avtorica zbirke je že leta 1984 napisala scenarij za…",
-      "start": "2026-12-09T09:00:00.000Z",
-      "end": "2026-12-09T10:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Bežigrad, podpritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "bookclubs",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/sprehajanje-besed-mateja-strasek-10/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Bralna skupina",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "1c01123d80c0e6ad",
-      "title": "Skuham te, pojem te",
-      "description": "Skuham te, pojem te je serija sredinih kuharskih delavnic za mlade med 10 in 29 let, kjer preizkušamo nove recepte, recikliramo stare in se učimo, kako smiselno uporabiti sestavine v kuhinji. Naš navdih bodo predvsem jesenske barve in živila. Vabljeni!",
-      "start": "2026-12-09T14:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "Mladi zmaji · Bežigrad",
-      "address": null,
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "category": "culinary",
-      "source": "Mladi zmaji",
-      "sourceUrl": "https://mladizmaji.si/program/",
-      "url": "https://mladizmaji.si/program/skuham-te-pojem-te/?id=2-1",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null
-    },
-    {
-      "id": "c62e1ff1f8c07991",
-      "title": "Zmajevska Nutella",
-      "description": "December bo na terenih dišal po domačih namazih in palačinkah! Na kulinaričnih delavnicah, ki jih bo vodil Nik Marolt, bomo skupaj pripravili domači lešnikovo-kakavov namaz, marmelado ter ostale dobrote, spekli palačinke ter svoje izdelke napolnili v kozarčke in jih po svoje…",
-      "start": "2026-12-09T14:00:00.000Z",
-      "end": "2026-12-09T17:00:00.000Z",
-      "allDay": false,
-      "venue": "Mladi zmaji · Polje",
-      "address": null,
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "category": "culinary",
-      "source": "Mladi zmaji",
-      "sourceUrl": "https://mladizmaji.si/program/",
-      "url": "https://mladizmaji.si/program/zmajevska-nutella-5/?id=1-1",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null
-    },
-    {
-      "id": "78aa764010ac1f37",
-      "title": "Igrive poteze – Matjaž Mohar",
-      "description": "",
-      "start": "2026-12-09T15:00:00.000Z",
-      "end": "2026-12-09T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, podpritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/igrive-poteze-matjaz-mohar-16/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Mladi",
-          "Mladi (12-16)",
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "038047264e6141fd",
-      "title": "Družinska novoletna ustvarjalna čajanka – Tina Kušar",
-      "description": "",
-      "start": "2026-12-09T16:00:00.000Z",
-      "end": "2026-12-09T17:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Črnuče",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "creative",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/druzinska-novoletna-ustvarjalna-cajanka-tina-kusar-2/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Družine",
-          "Odrasli",
-          "Otroci",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "c374b0f81cd5ff83",
-      "title": "Okraski za jelko – Ružica Babič",
-      "description": "",
-      "start": "2026-12-09T16:00:00.000Z",
-      "end": "2026-12-09T17:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Šentvid",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "creative",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/okraski-za-jelko-marta-bezensek/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "16374f5c592e7585",
-      "title": "7 Poti – Spoznaj 7 poklicev in izdelaj svojo prvo 3D videoigro!",
-      "description": "Spoznavanje poklicev iz sveta videoiger skozi izdelavo lastne 3D igre. Te zanima, kdo vse stoji za videoigrami, ki jih igraš? Pridruži se brezplačnemu tečaju 7 Poti. Spoznal/a boš sedem poklicev, ki sodelujejo pri nastanku iger, in izdelal/a svojo prvo 3D videoigro. S…",
-      "start": "2026-12-09T17:00:00.000Z",
-      "end": "2026-12-09T20:00:00.000Z",
-      "allDay": false,
-      "venue": "Mladi zmaji · Center",
-      "address": null,
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "category": "creative",
-      "source": "Mladi zmaji",
-      "sourceUrl": "https://mladizmaji.si/program/",
-      "url": "https://mladizmaji.si/program/7-poti-spoznaj-7-poklicev-in-izdelaj-svojo-prvo-3d-videoigro/?id=3-1",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null
-    },
-    {
-      "id": "91e13aada3309fb3",
-      "title": "Gorsko pašništvo – tradicija, ki živi – Lucija Gartner",
-      "description": "",
-      "start": "2026-12-09T17:00:00.000Z",
-      "end": "2026-12-09T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, 3. nadstropje, dvorana",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/gorsko-pasnistvo-tradicija-ki-zivi-lucija-gartner/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Pogovor",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "c9037b0c1ed9cf13",
-      "title": "Knjižna kavarna: knjižni klub za mlade odrasle do 30 let – Evald Flisar: Poglej skozi okno",
-      "description": "Na decembrskem srečanju bomo govorili o crossover romanu uveljavljenega slovenskega pisatelja Evalda Flisarja. Neimenovani pripovedovalec doživi travmatično izkušnjo, ko je priča umoru svojega najboljšega prijatelja Pujsa. Pogled skozi okno postane njegovo svarilo, nasvet in…",
-      "start": "2026-12-09T17:00:00.000Z",
-      "end": "2026-12-09T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "bookclubs",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/knjizna-kavarna-knjizni-klub-za-mlade-odrasle-do-30-let-evald-flisar-poglej-skozi-okno/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261209T180000/20261209T193000&text=Knji%C5%BEna%20kavarna%3A%20knji%C5%BEni%20klub%20za%20mlade%20odrasle%20do%2030%20let%20%E2%80%93%20Evald%20Flisar%3A%20Poglej%20skozi%20okno&details=%3Cdiv%3E%0D%0A%0D%0ANa+decembrskem+sre%C4%8Danju+bomo+govorili+o+crossover+romanu+uveljavljenega+slovenskega+pisatelja+Evalda+Flisarja.+Neimenovani+pripovedovalec+do%C5%BEivi+travmati%C4%8Dno+izku%C5%A1njo%2C+ko+je+pri%C4%8Da+umoru+svojega+najbolj%C5%A1ega+prijatelja+Pujsa.+Pogled+skozi+okno+postane+njegovo+svarilo%2C+nasvet+in+ukaz.+Okno+v+neznani+svet+se+mu+odpre%2C+ko+spozna+begunca+Ahmeda%2C+s+katerim+se+odpravi+na+veliko+pustolov%C5%A1%C4%8Dino.+Skozi+o%C4%8Di+nenavadnega+petnajstletnika%2C+ki+se+od+Nesre%C4%8Dnega+dogodka+spoprijema+s+%C5%A1tevilnimi+te%C5%BEavami%2C+spremljamo+igro+usode%2C+%28napa%C4%8Dnih%29+odlo%C4%8Ditev+in+eti%C4%8Dnih+dilem%2C+pred+katerimi+si+%C4%8Dlove%C5%A1tvo+raje+zatiska+o%C4%8Di.%0D%0A%0D%0ABralno+skupino+vodita+%3Cstrong%3EEva+Zadravec%3C%2Fstrong%3E+in+%3Cstrong%3ESara+Tea+Sotlar+Bole%3C%2Fstrong%3E.%0D%0A%0D%0APrijava+na+povezavi%3A+%3Ca+href%3D%22https%3A%2F%2F1ka.arnes.si%2Fknjiznakavarna%22+target%3D%22_blank%22+rel%3D%22noopener%22%3Ehttps%3A%2F%2F1ka.arnes.si%2Fknjiznakavarna%3C%2Fa%3E.%0D%0A%0D%0A%3C%2Fdiv%3E&location=Knji%C5%BEnica%20Otona%20%C5%BDupan%C4%8Di%C4%8Da,%20Kersnikova%20ulica%202,%20Ljubljana,%201000,%20Slovenija&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Bralna skupina",
-        "audience": [
-          "Mladi"
-        ]
-      }
-    },
-    {
-      "id": "235ab8f14ba5d94d",
-      "title": "Novoletni koncert S pesmijo v novo leto",
-      "description": "KUD Svoboda in Četrtna skupnost Črnuče vabita na koncert S pesmijo v novo leto, ki bo v sredo, 9. decembra 2026 ob 18. uri v Kulturnem domu Črnuče, Dunajska cesta 367. Lepo vabljeni!",
-      "start": "2026-12-09T17:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "Kulturni dom Črnuče, Dunajska cesta 367, 1231 Ljubljana Črnuče",
-      "address": null,
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "category": "concerts",
-      "source": "Mestna občina Ljubljana",
-      "sourceUrl": "https://www.ljubljana.si/sl/aktualno/dogodki",
-      "url": "https://www.ljubljana.si/sl/aktualno/dogodki/novoletni-koncert-s-pesmijo-v-novo-leto-6b16816ee247a",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null
-    },
-    {
-      "id": "7edb674d01d59083",
-      "title": "Pogovor z Andrejem Blatnikom",
-      "description": "Andrej Blatnik je vsestranski. Bivši predavatelj na Filozofski fakulteti, knjižni urednik, esejist, pisatelj, popotnik. Na pogovoru se bomo osredotočili predvsem na njegovo pisanje, s poudarkom na nagrajeni lanskoletni knjigi Besedi na sledi, samosvojem potopisu. Beseda bo…",
-      "start": "2026-12-09T17:00:00.000Z",
-      "end": "2026-12-09T18:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Polje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "bookclubs",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/pogovor-z-andrejem-blatnikom/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Pogovor o knjigi",
-        "audience": [
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "5cefae37235017b1",
-      "title": "Spoved – Taubi",
-      "description": "",
-      "start": "2026-12-09T17:00:00.000Z",
-      "end": "2026-12-09T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Šiška – 1. nadstropje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/spoved-taubi/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predstavitev knjige",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "8254573a238fef04",
-      "title": "Brati gore – Pogovor o knjigi Pot Nejca Zaplotnika",
-      "description": "»Kdor išče cilj, bo ostal prazen, ko ga bo dosegel, kdor pa najde pot, bo cilj vedno nosil v sebi.« V počastitev mednarodnega dneva gora ponovno organiziramo bralno srečanje na temo gora. S tem se pridružujemo mednarodni pobudi »Brati gore«. Letos se bomo pogovarjali o knjigi…",
-      "start": "2026-12-09T17:30:00.000Z",
-      "end": "2026-12-09T19:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Dobrova",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "bookclubs",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/brati-gore-pogovor-o-knjigi-pot-nejca-zaplotnika/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Bralna skupina",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "4d6648cc7136082e",
-      "title": "Knjižna doživetja – Urška Kreže",
-      "description": "Francoskega pisatelja Tanguyja Viela smo spoznali že leta 2016 s prevodom njegovega domnevno najboljšega romana Pariz-Brest. Tokrat bomo brali roman 353. člen kazenskega zakonika. Osrednja tema romana je kriminalno dejanje, pripoved pa je podana skozi monološko analizo dogodka,…",
-      "start": "2026-12-09T17:30:00.000Z",
-      "end": "2026-12-09T19:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Bežigrad, podpritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "bookclubs",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/knjizna-dozivetja-urska-kreze-2/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Bralna skupina",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "89cfca88280c091f",
-      "title": "Camino treh generacij",
-      "description": "",
-      "start": "2026-12-09T18:00:00.000Z",
-      "end": "2026-12-09T19:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Škofljica",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/camino-treh-generacij/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predavanje",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "ef7177994fda7348",
-      "title": "JUNAKI SOČE I RAZPRODANO",
-      "description": "projekcija dokumentarnega filma in pogovor z ekipo filma — Vabljeni na ljubljansko premiero filma Junaki Soče, na kateri bo gostovala celotna ustvarjalna ekipa filma in junaki Soče. Glede na karakterje se po filmu obetata silno zanimiv pogovor in druženje.",
-      "start": "2026-12-09T18:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "Kino Šiška",
-      "address": "Trg prekomorskih brigad 3, Ljubljana",
-      "price": 8.25,
-      "isFree": false,
-      "priceText": "8,25 €",
-      "category": "reading",
-      "source": "Kino Šiška",
-      "sourceUrl": "https://www.kinosiska.si/dogodek",
-      "url": "https://www.kinosiska.si/dogodek/junaki-soce/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null
-    },
-    {
       "id": "cec1aac0b3f28237",
       "title": "Bralna skupina Zalog: Vse silno, popolnoma brez mej",
       "description": "V decembru bo tema našega srečanja izbor avtobiografske kratke proze Zofke Kvedrove, pisateljice, publicistke in borke za pravice žensk.",
@@ -3166,9 +2774,9 @@
       "allDay": false,
       "venue": "Cankarjev dom · Dvorana Alme Karlin",
       "address": "Prešernova cesta 10, Ljubljana",
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
       "category": "reading",
       "source": "Cankarjev dom",
       "sourceUrl": "https://www.cd-cc.si/koledar",
@@ -4310,9 +3918,9 @@
       "allDay": false,
       "venue": "Cankarjev dom · Dvorana Alme Karlin",
       "address": "Prešernova cesta 10, Ljubljana",
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
       "category": "reading",
       "source": "Cankarjev dom",
       "sourceUrl": "https://www.cd-cc.si/koledar",
@@ -6154,6 +5762,26 @@
           "Starejši"
         ]
       }
+    },
+    {
+      "id": "a7885e237d01a732",
+      "title": "Sogodbe: SEUN KUTI x EGYPT 80",
+      "description": "koncert — V Kino Šiška prihaja neuklonljivi kralj sodobnega afrobeata Seun Kuti, ki bo oder Katedrale zasedel skupaj z legendarnim kolektivom svojega očeta, Egypt 80.",
+      "start": "2027-02-10T19:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Kino Šiška",
+      "address": "Trg prekomorskih brigad 3, Ljubljana",
+      "price": 20.25,
+      "isFree": false,
+      "priceText": "20,25 €",
+      "category": "concerts",
+      "source": "Kino Šiška",
+      "sourceUrl": "https://www.kinosiska.si/dogodek",
+      "url": "https://www.kinosiska.si/dogodek/sogodbe-seun-kuti-x-egypt-80/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
     }
   ]
 }

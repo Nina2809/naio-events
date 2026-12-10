@@ -80,25 +80,6 @@
       "linkedEventIds": []
     },
     {
-      "id": "8c3c2f7c3b5d",
-      "title": "Božični ARTish v Centru Rog",
-      "kind": "week",
-      "start": "2026-12-10",
-      "end": "2026-12-12",
-      "organizer": "Center Rog",
-      "venues": [
-        "Center Rog"
-      ],
-      "description": "",
-      "url": "https://center-rog.si/program/bozicni-artish-v-centru-rog-10-12-2026/",
-      "image": "https://s3.fr-par.scw.cloud/djnd/rog/images/artish_2026_2.width-480.jpg",
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "source": "Center Rog",
-      "linkedEventIds": []
-    },
-    {
       "id": "rogove-praznicne-delavnice",
       "title": "Rogove praznične ustvarjalnice",
       "kind": "week",
