@@ -123,26 +123,6 @@
       "series": "December v Ljubljani"
     },
     {
-      "id": "f6f4dfcd9b6315dc",
-      "title": "SBO FOREVER – POSLOVILNI KONCERT",
-      "description": "koncert — Čudaškost in odtujenost sta stigmi, ki so jih SBO zadobili kot avantgarda ljubljanske trap mladeži že v samem začetku. Njihova brezkompromisna pojavnost in neobčutljiva izraznost sta odmevali kot basovski pank za internet generacijo. Zabavljači in depresivci, mučki…",
-      "start": "2026-12-12T19:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "Kino Šiška",
-      "address": "Trg prekomorskih brigad 3, Ljubljana",
-      "price": 18.75,
-      "isFree": false,
-      "priceText": "18,75 €",
-      "category": "concerts",
-      "source": "Kino Šiška",
-      "sourceUrl": "https://www.kinosiska.si/dogodek",
-      "url": "https://www.kinosiska.si/dogodek/sbo-forever-poslovilni-koncert/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null
-    },
-    {
       "id": "2a19d484afe8668d",
       "title": "ethno clubbing @ poppy",
       "description": "",
@@ -5684,6 +5664,26 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
+    },
+    {
+      "id": "54d2549f9e32fba5",
+      "title": "Piano music from the Russian Romantic period",
+      "description": "Pianist Vladimir Mogilevsky explores the expressive richness of Russian piano music, from lyrical miniatures and virtuosic compositions to Tchaikovsky’s monumental Grand Sonata.",
+      "start": "2027-02-12T18:30:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "National Gallery",
+      "address": "Trg francoske revolucije 1, Ljubljana",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "concerts",
+      "source": "Festival Ljubljana",
+      "sourceUrl": "https://www.ljubljanafestival.si/en/events-calendar/",
+      "url": "https://www.ljubljanafestival.si/en/events-calendar/25010-piano-music-from-the-russian-romantic-period",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": "10th Winter festival"
     }
   ]
 }

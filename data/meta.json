@@ -3,8 +3,8 @@
   "rulesVersion": "2026-12-01.1",
   "rulesHash": "02d6d772",
   "status": "ok",
-  "fetchedAt": "2026-12-12T06:20:37.642Z",
-  "checkedAt": "2026-12-12T09:53:59.666Z",
+  "fetchedAt": "2026-12-12T22:55:16.628Z",
+  "checkedAt": "2026-12-12T22:55:16.628Z",
   "bookclubsCheckedAt": "2026-12-12T22:49:29.674Z",
   "window": {
     "from": "2026-12-12",
@@ -29,6 +29,9 @@
     "classical:violin": 1,
     "classical:klavir": 1,
     "school:pevski zbor": 1,
+    "series:festival-ljubljana-christmas-concerts": 6,
+    "series:mladi-virtuozi": 4,
+    "classical:symphony": 2,
     "school:pevskih zbor": 3,
     "school:osnovnosolc": 1
   },
@@ -41,11 +44,11 @@
       "mgml": 16,
       "cankarjev-dom": 23,
       "mol-december": 31,
-      "kino-siska": 3,
       "cvetlicarna": 8,
       "mklj": 54,
       "kinoteka": 9,
       "ljubljana-si": 2,
+      "kino-siska": 2,
       "center-rog": 3
     },
     "failures": []
@@ -54,12 +57,12 @@
     "total": 4,
     "runningNow": 2,
     "undated": 16,
-    "past": 2,
-    "blocked": 0
+    "past": 3,
+    "blocked": 2
   },
   "problems": [
-    "kinodvor: HTTP 403 for https://www.kinodvor.org/spored/",
-    "festival-ljubljana: HTTP 500 for https://www.ljubljanafestival.si/en/events-calendar/"
+    "mglc: fetch failed",
+    "kinodvor: HTTP 403 for https://www.kinodvor.org/spored/"
   ],
   "notices": [
     "mol-december: article (25 concerts); Visit Ljubljana: snapshot of 2026-12-01T06:08:23.839Z"
@@ -98,7 +101,7 @@
         "type": 197
       },
       "specials": 0,
-      "ms": 482040,
+      "ms": 326734,
       "diagnostics": {
         "mode": "list",
         "dayTemplate": null,
@@ -166,25 +169,25 @@
           },
           {
             "n": 2,
-            "links": 52,
-            "cards": 52,
-            "fresh": 8,
-            "from": "2026-11-30",
-            "to": "2026-12-30"
-          },
-          {
-            "n": 3,
             "links": 54,
-            "cards": 53,
+            "cards": 54,
             "fresh": 10,
             "from": "2026-11-30",
             "to": "2026-12-30"
           },
           {
-            "n": 4,
+            "n": 3,
             "links": 52,
-            "cards": 52,
+            "cards": 51,
             "fresh": 8,
+            "from": "2026-11-30",
+            "to": "2026-12-30"
+          },
+          {
+            "n": 4,
+            "links": 54,
+            "cards": 54,
+            "fresh": 10,
             "from": "2026-11-30",
             "to": "2026-12-30"
           },
@@ -230,17 +233,17 @@
           },
           {
             "n": 10,
-            "links": 49,
-            "cards": 49,
-            "fresh": 5,
+            "links": 48,
+            "cards": 48,
+            "fresh": 4,
             "from": "2026-11-30",
-            "to": "2026-12-30"
+            "to": "2027-01-04"
           },
           {
             "n": 11,
-            "links": 53,
-            "cards": 53,
-            "fresh": 9,
+            "links": 54,
+            "cards": 54,
+            "fresh": 10,
             "from": "2026-11-30",
             "to": "2027-01-05"
           },
@@ -282,7 +285,7 @@
             "cards": 54,
             "fresh": 10,
             "from": "2026-11-30",
-            "to": "2027-01-13"
+            "to": "2027-01-14"
           },
           {
             "n": 17,
@@ -290,7 +293,7 @@
             "cards": 53,
             "fresh": 11,
             "from": "2026-11-30",
-            "to": "2027-01-14"
+            "to": "2027-01-18"
           },
           {
             "n": 18,
@@ -314,7 +317,7 @@
             "cards": 54,
             "fresh": 10,
             "from": "2026-11-30",
-            "to": "2027-01-20"
+            "to": "2027-01-21"
           }
         ],
         "dateLinks": [
@@ -351,27 +354,26 @@
       "dropped": {
         "window": 4,
         "audience": 3,
-        "price": 9,
-        "category": 4
+        "price": 10,
+        "category": 3
       },
       "specials": 2,
-      "ms": 59496
+      "ms": 45953
     },
     {
       "id": "mglc",
       "name": "MGLC – Mednarodni grafični likovni center",
       "url": "https://mglc.si/sl/dogodki/",
-      "ok": true,
+      "ok": false,
       "required": false,
-      "pagesFetched": 2,
-      "found": 1,
+      "pagesFetched": 1,
+      "found": 0,
       "kept": 0,
       "published": 0,
-      "dropped": {
-        "category": 1
-      },
+      "dropped": {},
       "specials": 0,
-      "ms": 2671
+      "ms": 2661,
+      "error": "fetch failed"
     },
     {
       "id": "mgml",
@@ -385,7 +387,7 @@
       "published": 30,
       "dropped": {},
       "specials": 0,
-      "ms": 46650
+      "ms": 46443
     },
     {
       "id": "moderna-galerija",
@@ -401,7 +403,7 @@
         "audience": 1
       },
       "specials": 0,
-      "ms": 4250
+      "ms": 3907
     },
     {
       "id": "kersnikova",
@@ -417,7 +419,7 @@
         "window": 21
       },
       "specials": 0,
-      "ms": 2851
+      "ms": 3421
     },
     {
       "id": "etno-muzej",
@@ -431,7 +433,7 @@
       "published": 1,
       "dropped": {},
       "specials": 0,
-      "ms": 33527
+      "ms": 33611
     },
     {
       "id": "ljubljanski-grad",
@@ -448,7 +450,7 @@
         "category": 1
       },
       "specials": 0,
-      "ms": 1997
+      "ms": 2006
     },
     {
       "id": "cankarjev-dom",
@@ -472,7 +474,7 @@
         "duplicate": 2
       },
       "specials": 0,
-      "ms": 7958
+      "ms": 7864
     },
     {
       "id": "kino-siska",
@@ -480,15 +482,15 @@
       "url": "https://www.kinosiska.si/dogodek",
       "ok": true,
       "required": false,
-      "pagesFetched": 13,
-      "found": 17,
-      "kept": 12,
-      "published": 12,
+      "pagesFetched": 12,
+      "found": 16,
+      "kept": 11,
+      "published": 11,
       "dropped": {
         "category": 5
       },
       "specials": 1,
-      "ms": 21175
+      "ms": 19671
     },
     {
       "id": "kinodvor",
@@ -502,7 +504,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 1907,
+      "ms": 1688,
       "error": "HTTP 403 for https://www.kinodvor.org/spored/"
     },
     {
@@ -520,7 +522,7 @@
         "duplicate": 2
       },
       "specials": 0,
-      "ms": 96916
+      "ms": 96331
     },
     {
       "id": "ljubljana-si",
@@ -536,22 +538,26 @@
         "rule:school:pevski zbor": 1
       },
       "specials": 0,
-      "ms": 9005
+      "ms": 9279
     },
     {
       "id": "festival-ljubljana",
       "name": "Festival Ljubljana",
       "url": "https://www.ljubljanafestival.si/en/events-calendar/",
-      "ok": false,
+      "ok": true,
       "required": false,
-      "pagesFetched": 1,
-      "found": 0,
-      "kept": 0,
-      "published": 0,
-      "dropped": {},
-      "specials": 0,
-      "ms": 3744,
-      "error": "HTTP 500 for https://www.ljubljanafestival.si/en/events-calendar/"
+      "pagesFetched": 18,
+      "found": 15,
+      "kept": 1,
+      "published": 1,
+      "dropped": {
+        "category": 2,
+        "rule:series:festival-ljubljana-christmas-concerts": 6,
+        "rule:series:mladi-virtuozi": 4,
+        "rule:classical:symphony": 2
+      },
+      "specials": 3,
+      "ms": 28247
     },
     {
       "id": "cvetlicarna",
@@ -565,7 +571,7 @@
       "published": 12,
       "dropped": {},
       "specials": 0,
-      "ms": 4382
+      "ms": 4240
     },
     {
       "id": "stozice",
@@ -582,7 +588,7 @@
         "audience": 1
       },
       "specials": 0,
-      "ms": 3941
+      "ms": 4228
     },
     {
       "id": "kinoteka",
@@ -598,7 +604,7 @@
         "category": 23
       },
       "specials": 1,
-      "ms": 4324
+      "ms": 4442
     },
     {
       "id": "mol-december",
@@ -616,7 +622,7 @@
         "rule:school:osnovnosolc": 1
       },
       "specials": 0,
-      "ms": 9266,
+      "ms": 9453,
       "diagnostics": {
         "status": "article (25 concerts)",
         "source": "article",
