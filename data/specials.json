@@ -26,7 +26,6 @@
       "source": "specials.curated.json",
       "groupBy": "venue",
       "linkedEventIds": [
-        "09f960e9de911ccf",
         "f2fdd96b9bf9df11",
         "74b981a07360666b",
         "4a741d057ce8c723",
@@ -83,7 +82,7 @@
       "id": "rogove-praznicne-delavnice",
       "title": "Rogove praznične ustvarjalnice",
       "kind": "week",
-      "start": "2026-12-11",
+      "start": "2026-12-18",
       "end": "2026-12-19",
       "organizer": "Center Rog",
       "venues": [
@@ -97,7 +96,6 @@
       "priceText": "Price unknown",
       "source": "specials.curated.json",
       "linkedEventIds": [
-        "fa94ff0f8691e071",
         "863f678594ae02e1",
         "acf7cb06e6546fcd"
       ]
