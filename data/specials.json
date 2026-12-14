@@ -119,6 +119,27 @@
       "linkedEventIds": [
         "c25e4c81a9dd3a9f"
       ]
+    },
+    {
+      "id": "601e402c37e5",
+      "title": "10th Winter festival",
+      "kind": "festival",
+      "start": "2027-02-12",
+      "end": "2027-02-12",
+      "organizer": "Festival Ljubljana",
+      "venues": [
+        "Križanke"
+      ],
+      "description": "",
+      "url": "https://www.ljubljanafestival.si/en/events/winter-festival/",
+      "image": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "source": "Festival Ljubljana",
+      "linkedEventIds": [
+        "54d2549f9e32fba5"
+      ]
     }
   ]
 }
