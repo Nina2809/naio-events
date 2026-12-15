@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-15T14:19:43.291Z",
+  "generatedAt": "2026-12-15T14:25:25.805Z",
   "rulesVersion": "2026-12-01.1",
   "timeZone": "Europe/Ljubljana",
   "bookClubs": [
@@ -323,8 +323,8 @@
       "startTime": "18:00",
       "venue": "Knjižnica Ig",
       "bookKey": "novak|",
-      "firstSeenAt": "2026-12-15T14:19:43.291Z",
-      "bookAnnouncedAt": "2026-12-15T14:19:43.291Z"
+      "firstSeenAt": "2026-12-15T14:25:25.805Z",
+      "bookAnnouncedAt": "2026-12-15T14:25:25.805Z"
     },
     {
       "id": "italijanski-literarni-krozek-la-solitudine-dei-numeri-primi",
@@ -346,8 +346,8 @@
       "startTime": "18:00",
       "venue": "Knjižnica Šiška – 1. nadstropje",
       "bookKey": "la solitudine dei numeri primi italijanskega|",
-      "firstSeenAt": "2026-12-15T14:19:43.291Z",
-      "bookAnnouncedAt": "2026-12-15T14:19:43.291Z"
+      "firstSeenAt": "2026-12-15T14:25:25.805Z",
+      "bookAnnouncedAt": "2026-12-15T14:25:25.805Z"
     },
     {
       "id": "knjizni-klub-apeirogon",
@@ -415,7 +415,7 @@
       "startTime": "19:00",
       "venue": "Knjižnica Grba",
       "bookKey": null,
-      "firstSeenAt": "2026-12-15T14:19:43.291Z",
+      "firstSeenAt": "2026-12-15T14:25:25.805Z",
       "bookAnnouncedAt": null
     },
     {
