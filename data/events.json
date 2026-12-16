@@ -3333,7 +3333,7 @@
       "price": 0,
       "isFree": true,
       "priceText": "Free (library)",
-      "category": "creative",
+      "category": "reading",
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/brati_otroku_1/",
@@ -3341,7 +3341,7 @@
       "specialId": null,
       "series": null,
       "tags": {
-        "type": "Delavnica",
+        "type": "Razstava",
         "audience": [
           "Odrasli"
         ]
@@ -3417,66 +3417,6 @@
         "audience": [
           "Odrasli",
           "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "0dd2d7fd29034625",
-      "title": "prijava",
-      "description": "Na ustvarjalnici bomo z recikliranjem lepenke in plute izdelovali amulete v obliki živali in domišljijskih bitij, ki nas bodo razveseljevali in nam prinašali srečo v novem letu. Delavnico vodi Mateja Herbst.",
-      "start": "2027-01-14T16:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "Mestna knjižnica Ljubljana",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "creative",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/talismani-za-sreco-kud-galerija-c-c-u/#rsvp-now",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Otroci",
-          "Odrasli",
-          "Starejši",
-          "Mladi (12-16)",
-          "Tujci"
-        ]
-      }
-    },
-    {
-      "id": "2ea9d1ff848aa74b",
-      "title": "Talismani za srečo – KUD Galerija C.C.U.",
-      "description": "Na ustvarjalnici bomo z recikliranjem lepenke in plute izdelovali amulete v obliki živali in domišljijskih bitij, ki nas bodo razveseljevali in nam prinašali srečo v novem letu. Delavnico vodi Mateja Herbst.",
-      "start": "2027-01-14T16:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "Mestna knjižnica Ljubljana",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "creative",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/talismani-za-sreco-kud-galerija-c-c-u/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Otroci",
-          "Odrasli",
-          "Starejši",
-          "Mladi (12-16)",
-          "Tujci"
         ]
       }
     },
@@ -5273,66 +5213,6 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
-    },
-    {
-      "id": "e8870c0844b5f817",
-      "title": "prijava",
-      "description": "Na pustni ustvarjalnici se bomo odločili, v katero žival se bomo spremenili in si v različnih likovnih tehnikah izdelali svojo unikatno masko, s katero bomo pregnali zimo. Delavnico vodi Mateja Herbst.",
-      "start": "2027-02-04T16:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "Mestna knjižnica Ljubljana",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "creative",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/pustna-ustvarjalnica-kud-galerija-c-c-u/#rsvp-now",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Otroci",
-          "Odrasli",
-          "Starejši",
-          "Mladi (12-16)",
-          "Tujci"
-        ]
-      }
-    },
-    {
-      "id": "63fa6f6e9fa9d168",
-      "title": "Pustna ustvarjalnica – KUD Galerija C.C.U.",
-      "description": "Na pustni ustvarjalnici se bomo odločili, v katero žival se bomo spremenili in si v različnih likovnih tehnikah izdelali svojo unikatno masko, s katero bomo pregnali zimo. Delavnico vodi Mateja Herbst.",
-      "start": "2027-02-04T16:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "Mestna knjižnica Ljubljana",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "creative",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/pustna-ustvarjalnica-kud-galerija-c-c-u/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Otroci",
-          "Odrasli",
-          "Starejši",
-          "Mladi (12-16)",
-          "Tujci"
-        ]
-      }
     },
     {
       "id": "371c0d7ec73028bb",
