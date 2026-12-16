@@ -63,61 +63,6 @@
       "series": null
     },
     {
-      "id": "4e638354d7bdca56",
-      "title": "Družinska novoletna ustvarjalna čajanka – Petra Kozjan",
-      "description": "",
-      "start": "2026-12-16T16:00:00.000Z",
-      "end": "2026-12-16T17:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Bežigrad",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "creative",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/druzinska-novoletna-ustvarjalna-cajanka-petra-kozjan-3/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Družine",
-          "Odrasli",
-          "Otroci",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "a5f1cacbe0d64561",
-      "title": "Vključujemo in aktiviramo – Društvo distrofikov Slovenije in Javna agencija za knjigo RS",
-      "description": "",
-      "start": "2026-12-16T16:00:00.000Z",
-      "end": "2026-12-16T17:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, 3. nadstropje, dvorana",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/vkljucujemo-in-aktiviramo-drustvo-distrofikov-slovenije-in-javna-agencija-za-knjigo-rs/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Nastop",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
       "id": "38651bdbe20bcad7",
       "title": "7 Poti – Spoznaj 7 poklicev in izdelaj svojo prvo 3D videoigro!",
       "description": "Spoznavanje poklicev iz sveta videoiger skozi izdelavo lastne 3D igre. Te zanima, kdo vse stoji za videoigrami, ki jih igraš? Pridruži se brezplačnemu tečaju 7 Poti. Spoznal/a boš sedem poklicev, ki sodelujejo pri nastanku iger, in izdelal/a svojo prvo 3D videoigro. S…",
@@ -2697,6 +2642,32 @@
       }
     },
     {
+      "id": "6b57e18f0ec768ff",
+      "title": "PreBRANO z Marijo Mazi",
+      "description": "",
+      "start": "2027-01-05T08:30:00.000Z",
+      "end": "2027-01-05T10:00:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Podpeč",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "bookclubs",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/prebrano-z-marijo-mazi-3/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Bralna skupina",
+        "audience": [
+          "Odrasli"
+        ]
+      }
+    },
+    {
       "id": "e401a5960bf03c7a",
       "title": "Meritev krvnega tlaka",
       "description": "",
@@ -3168,6 +3139,32 @@
       }
     },
     {
+      "id": "30d983670b40d2b8",
+      "title": "Slike brez okvirjev – izbrane zgodbe iz Obsotelja in Zagorja",
+      "description": "",
+      "start": "2027-01-11T18:00:00.000Z",
+      "end": "2027-01-11T19:30:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Škofljica",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/slike-brez-okvirjev-izbrane-zgodbe-iz-obsotelja-in-zagorja/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Predstavitev knjige",
+        "audience": [
+          "Odrasli"
+        ]
+      }
+    },
+    {
       "id": "b8134288d5e4122d",
       "title": "ZaUPAM si",
       "description": "",
@@ -3342,6 +3339,32 @@
       "series": null,
       "tags": {
         "type": "Razstava",
+        "audience": [
+          "Odrasli"
+        ]
+      }
+    },
+    {
+      "id": "f78d476d6967e6c5",
+      "title": "Stop izgorelosti – Jana Lavtižar",
+      "description": "",
+      "start": "2027-01-13T17:00:00.000Z",
+      "end": "2027-01-13T18:30:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Podpeč",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/stop-izgorelosti-jana-lavtizar/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Predavanje",
         "audience": [
           "Odrasli"
         ]
