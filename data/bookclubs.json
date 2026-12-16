@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-16T07:08:57.536Z",
+  "generatedAt": "2026-12-16T18:19:42.041Z",
   "rulesVersion": "2026-12-01.1",
   "timeZone": "Europe/Ljubljana",
   "bookClubs": [
@@ -164,6 +164,29 @@
       "bookKey": "dohtar in povodni moz|",
       "firstSeenAt": "2026-12-04T04:45:00.804Z",
       "bookAnnouncedAt": "2026-12-04T04:45:00.804Z"
+    },
+    {
+      "id": "prebrano-z-marijo-mazi-3",
+      "title": "PreBRANO z Marijo Mazi",
+      "groupName": "PreBRANO z Marijo Mazi",
+      "bookTitle": null,
+      "bookAuthor": null,
+      "bookConfidence": "unknown",
+      "library": "Knjižnica Podpeč",
+      "room": null,
+      "date": "2027-01-05",
+      "time": "09:30",
+      "endTime": "11:00",
+      "start": "2027-01-05T08:30:00.000Z",
+      "facilitator": null,
+      "registration": null,
+      "url": "https://www.mklj.si/dogodek/prebrano-z-marijo-mazi-3/",
+      "source": "Mestna knjižnica Ljubljana",
+      "startTime": "09:30",
+      "venue": "Knjižnica Podpeč",
+      "bookKey": null,
+      "firstSeenAt": "2026-12-16T18:19:42.041Z",
+      "bookAnnouncedAt": null
     },
     {
       "id": "99315",
