@@ -103,32 +103,6 @@
       "series": null
     },
     {
-      "id": "f978f14e82c03302",
-      "title": "Knjižni klub. Jokala sem … pa tja – Tadeja Krečič Scholten",
-      "description": "Beremo, da bi bolje videli svet in sebe v njem. Družimo se, da bi skupaj brali, se pogovarjali in spoznavali druge. Tokrat se bomo pogovarjali z gostjo, slovensko pisateljico Tadejo Krečič Scholten, o njeni zbirki kratkih zgodb Jokala sem – pa tja , ki »z občutljivostjo in…",
-      "start": "2026-12-16T17:00:00.000Z",
-      "end": "2026-12-16T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Šiška – 1. nadstropje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "bookclubs",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/knjizni-klub-jokala-sem-pa-tja/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Bralna skupina",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
       "id": "a3b58f2c1d8f7826",
       "title": "Otvoritev fotografske razstave Člo - važ",
       "description": "Vabljeni na otvoritev fotografske razstave Člo-važ, na kateri se bo s svojimi fotografijami predstavilo 6 mladih udeležencev delavnic Kultura pogleda pod mentorstvom fotografinje Anje Papuga. sreda, 16. december ob 18:00 Galerija Golovec, Pesarska cesta 14, 1000 Ljubljana v…",
