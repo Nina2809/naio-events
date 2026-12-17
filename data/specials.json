@@ -26,7 +26,6 @@
       "source": "specials.curated.json",
       "groupBy": "venue",
       "linkedEventIds": [
-        "4a741d057ce8c723",
         "e1f5f6d49d2c28f5",
         "201b671c64030e35",
         "78e7eff97338bdde",
@@ -104,6 +103,25 @@
         "6985a7c94028e914",
         "2af6f151339a3659"
       ]
+    },
+    {
+      "id": "b186d54f29be",
+      "title": "Retrospektiva: Jean Eustache",
+      "kind": "month",
+      "start": "2027-01-07",
+      "end": "2027-01-23",
+      "organizer": "Slovenska kinoteka",
+      "venues": [
+        "Slovenska kinoteka"
+      ],
+      "description": "",
+      "url": "https://kinoteka.si/cikel/retrospektiva-jean-eustache/",
+      "image": "https://kinoteka.si/wp-content/uploads/2024/02/Mama_in_kurba2-e1797245383626.jpg",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "source": "Slovenska kinoteka",
+      "linkedEventIds": []
     },
     {
       "id": "center-rog-seasonal",
