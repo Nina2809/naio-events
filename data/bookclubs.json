@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-17T13:38:03.613Z",
+  "generatedAt": "2026-12-17T13:43:53.850Z",
   "rulesVersion": "2026-12-01.1",
   "timeZone": "Europe/Ljubljana",
   "bookClubs": [
@@ -323,8 +323,8 @@
       "startTime": "17:00",
       "venue": "Knjižnica Otona Župančiča, 3. nadstropje, dvorana",
       "bookKey": "the names|florence knapp",
-      "firstSeenAt": "2026-12-17T13:38:03.613Z",
-      "bookAnnouncedAt": "2026-12-17T13:38:03.613Z"
+      "firstSeenAt": "2026-12-17T13:43:53.850Z",
+      "bookAnnouncedAt": "2026-12-17T13:43:53.850Z"
     },
     {
       "id": "nemski-bralni-krog-za-odrasle-14-2027-01-26",
