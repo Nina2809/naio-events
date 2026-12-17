@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-16T21:23:44.772Z",
+  "generatedAt": "2026-12-17T13:38:03.613Z",
   "rulesVersion": "2026-12-01.1",
   "timeZone": "Europe/Ljubljana",
   "bookClubs": [
@@ -302,6 +302,29 @@
       "bookKey": "apeirogon|",
       "firstSeenAt": "2026-12-04T04:45:00.804Z",
       "bookAnnouncedAt": "2026-12-04T04:45:00.804Z"
+    },
+    {
+      "id": "angleski-bralno-debatni-krozek-florence-knapp-the-names",
+      "title": "Angleški bralno-debatni krožek – Florence Knapp: The Names",
+      "groupName": "Angleški bralno-debatni krožek",
+      "bookTitle": "The Names",
+      "bookAuthor": "Florence Knapp",
+      "bookConfidence": "title",
+      "library": "Knjižnica Otona Župančiča, 3. nadstropje, dvorana",
+      "room": null,
+      "date": "2027-01-22",
+      "time": "17:00",
+      "endTime": "18:30",
+      "start": "2027-01-22T16:00:00.000Z",
+      "facilitator": null,
+      "registration": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20270122T170000/20270122T183000&text=Angle%C5%A1ki%20bralno-debatni%20kro%C5%BEek%20%E2%80%93%20Florence%20Knapp%3A%20The%20Names&details=Oktobra+1987%2C+po+silovitem+neurju%2C+se+Cora+s+h%C4%8Derko+Maio+odpravi+prijavit+rojstvo+sina.+Mo%C5%BE+Gordon%2C+ugleden+zdravnik%2C+za+zaprtimi+vrati+pa+nasilne%C5%BE%2C+pri%C4%8Dakuje%2C+da+bo+de%C4%8Dek+dobil+njegovo+ime.+Maia+bi+bratca+imenovala+Bear%2C+Cori+je+ljub%C5%A1e+ime+Julian.+Roman+v+treh+vzporednih+zgodbah%2C+ki+jih+spremljamo+v+sedemletnih+presledkih%2C+razkriva%2C+kako+se+lahko+ob+vsaki+od+treh+izbir+razplete+%C5%BEivljenje+de%C4%8Dka+in+njegove+dru%C5%BEine.+Pretresljiv%2C+a+z+upanjem+pre%C5%BEet+prvenec+odpira+vpra%C5%A1anja+o+identiteti%2C+usodi%2C+dru%C5%BEinskem+nasilju+in+mo%C4%8Di+ene+same+odlo%C4%8Ditve.%0D%0A%0D%0ASre%C4%8Danje+vodi+%3Cstrong%3EUr%C5%A1ka+Pintar%3C%2Fstrong%3E.&location=Knji%C5%BEnica%20Otona%20%C5%BDupan%C4%8Di%C4%8Da,%203.%20nadstropje,%20dvorana&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "url": "https://www.mklj.si/dogodek/angleski-bralno-debatni-krozek-florence-knapp-the-names/",
+      "source": "Mestna knjižnica Ljubljana",
+      "startTime": "17:00",
+      "venue": "Knjižnica Otona Župančiča, 3. nadstropje, dvorana",
+      "bookKey": "the names|florence knapp",
+      "firstSeenAt": "2026-12-17T13:38:03.613Z",
+      "bookAnnouncedAt": "2026-12-17T13:38:03.613Z"
     },
     {
       "id": "nemski-bralni-krog-za-odrasle-14-2027-01-26",
