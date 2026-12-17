@@ -70,107 +70,6 @@
       "series": null
     },
     {
-      "id": "4c6448ded931e616",
-      "title": "Brezplačna delavnica društva ustvarjalcev Poligilda",
-      "description": "Društvo ustvarjalcev Poligilda vabi na brezplačno ustvarjalno delavnico PRI ŠKRATU- okrasek iz polimerne gline, ki bo v četrtek 17.12.2026 od 17. do 20. ure na sedežu ČS Rudnik, Pot k ribniku 20, sejna soba v pritličju. Podrobne informacije in prijave so na www.poligilda.si.",
-      "start": "2026-12-17T16:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "Mestna občina Ljubljana",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free",
-      "category": "creative",
-      "source": "Mestna občina Ljubljana",
-      "sourceUrl": "https://www.ljubljana.si/sl/aktualno/dogodki",
-      "url": "https://www.ljubljana.si/sl/aktualno/dogodki/brezplacna-delavnica-drustva-ustvarjalcev-poligilda-6b1bd4008d64f",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null
-    },
-    {
-      "id": "88e0d79f956ad337",
-      "title": "Družinska novoletna ustvarjalna čajanka – Špela Setničar",
-      "description": "",
-      "start": "2026-12-17T16:00:00.000Z",
-      "end": "2026-12-17T17:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Glinškova ploščad",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "creative",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/druzinska-novoletna-ustvarjalna-cajanka-spela-setnicar/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Družine",
-          "Odrasli",
-          "Otroci",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "d05bb869e94928d5",
-      "title": "Jezikovna kavarna – pogovori v slovenskem jeziku",
-      "description": "",
-      "start": "2026-12-17T16:00:00.000Z",
-      "end": "2026-12-17T17:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Bežigrad, 1. nadstropje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/jezikovna-kavarna-pogovori-v-slovenskem-jeziku-30/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Drugo",
-        "audience": [
-          "Tujci"
-        ]
-      }
-    },
-    {
-      "id": "a5b85f6be705eca3",
-      "title": "Praznično drevo malo drugače",
-      "description": "",
-      "start": "2026-12-17T16:00:00.000Z",
-      "end": "2026-12-17T17:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Fužine",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/praznicno-drevo-malo-drugace/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
       "id": "4c6418db2f1d3170",
       "title": "Vodstvo po razstavi Strip Core 8926",
       "description": "Po razstavi bosta obiskovalce popeljala Katerina Mirović in Andrej Štular.",
@@ -191,183 +90,6 @@
       "series": null
     },
     {
-      "id": "672ae24dea20c043",
-      "title": "Literarni večer ob izidu knjige Polje avtorja Dušana Jambrošiča",
-      "description": "Arhiv knjižnice Polje V četrtek, 17. decembra, ob 17:30 bomo v Knjižnici Polje pripravili literarni večer ob izidu knjige Polje. Gre za tretjo knjigo avtorja Dušana Jambrošiča in tretjo knjigo, ki jo je izdala založba 33ka. Knjiga je osebno, literarno obarvano pričevanje o…",
-      "start": "2026-12-17T16:30:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "Knjižnica Polje, Polje 383, Ljubljana",
-      "address": null,
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "category": "reading",
-      "source": "Mestna občina Ljubljana",
-      "sourceUrl": "https://www.ljubljana.si/sl/aktualno/dogodki",
-      "url": "https://www.ljubljana.si/sl/aktualno/dogodki/literarni-vecer-ob-izidu-knjige-polje-avtorja-dusana-jambrosica-6b20df74209b8",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null
-    },
-    {
-      "id": "6e3810df75ac6f9b",
-      "title": "Predpraznično srečanje Romunske bralne skupine »Carmen Sylva« – Laura Bolfa",
-      "description": "Vabljeni na predpraznično srečanje Romunskega bralnega kluba »Carmen Sylva«. Srečanje bo namenjeno pogovoru o prebranih knjigah, izmenjavi bralnih vtisov, knjižnih priporočil in novih literarnih odkritij. Priložnost bo tudi za prijetno druženje ob zgodbah, ki nas povezujejo.…",
-      "start": "2026-12-17T16:30:00.000Z",
-      "end": "2026-12-17T17:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Šentvid",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "bookclubs",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/predpraznicno-srecanje-romunske-bralne-skupine-carmen-sylva-laura-bolfa/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261217T173000/20261217T183000&text=Predprazni%C4%8Dno%20sre%C4%8Danje%20Romunske%20bralne%20skupine%20%C2%BBCarmen%20Sylva%C2%AB%20%E2%80%93%20Laura%20Bolfa&details=Vabljeni+na+predprazni%C4%8Dno+sre%C4%8Danje+Romunskega+bralnega+kluba+%C2%BBCarmen+Sylva%C2%AB.+Sre%C4%8Danje+bo+namenjeno+pogovoru+o+prebranih+knjigah%2C+izmenjavi+bralnih+vtisov%2C+knji%C5%BEnih+priporo%C4%8Dil+in+novih+literarnih+odkritij.+Prilo%C5%BEnost+bo+tudi+za+prijetno+dru%C5%BEenje+ob+zgodbah%2C+ki+nas+povezujejo.%0D%0A%3Cdiv%3E%0D%0A%0D%0AKer+je+december+%C4%8Das+topline+in+prazni%C4%8Dnega+vzdu%C5%A1ja%2C+bodo+dobrodo%C5%A1le+tudi+drobne+sladke+dobrote%2C+s+katerimi+si+bomo+posladkali+dru%C5%BEenje.%0D%0A%0D%0APrijave+in+dodatne+informacije%3A+%3Ca+href%3D%22mailto%3Alaurabolfa%40hotmail.com%22%3E%3Cstrong%3Elaurabolfa%40hotmail.com%3C%2Fstrong%3E%3C%2Fa%3E+%28do+11.+decembra+2026%29.%0D%0A%0D%0AVeselimo+se+sre%C4%8Danja+z+vami%21%0D%0A%0D%0A%3C%2Fdiv%3E&location=Knji%C5%BEnica%20%C5%A0entvid&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Bralna skupina",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "c9438c6c5d076898",
-      "title": "Brati inu obstati, spletna bralna skupina – Ginzburg: Tako je bilo",
-      "description": "Protagonistka na začetku kratkega romana svojega moža ustreli med oči. V nadaljevanju spremljamo njeno izpoved, ki nas popelje v preteklost in razkriva njeno nezadovoljstvo v zakonu. Z dovršenim psihološkim portretiranjem avtorica odstira temne plati zakonskega življenja,…",
-      "start": "2026-12-17T17:00:00.000Z",
-      "end": "2026-12-17T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · E-dogodek (splet)",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "bookclubs",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/brati-inu-obstati-spletna-bralna-skupina-ginzburg-tako-je-bilo/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Bralna skupina",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "f58f1bd4aad2e2a0",
-      "title": "Izgorelost: na polno do praznega? – Matej Lukman",
-      "description": "",
-      "start": "2026-12-17T17:00:00.000Z",
-      "end": "2026-12-17T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, podpritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/izgorelost-na-polno-do-praznega-matej-lukman/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "dc436d431ea8d12a",
-      "title": "Moda, slog in zgodbe življenja – Jožica Brodarič",
-      "description": "",
-      "start": "2026-12-17T17:00:00.000Z",
-      "end": "2026-12-17T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, 3. nadstropje, dvorana",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/moda-slog-in-zgodbe-zivljenja-jozica-brodaric/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Pogovor",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "485fade5fc48b4b4",
-      "title": "Strip akademija. Oči v stripih – Janez Grm",
-      "description": "",
-      "start": "2026-12-17T17:00:00.000Z",
-      "end": "2026-12-17T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Šiška – 1. nadstropje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/strip-akademija-oci-v-stripih-janez-grm/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predavanje",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "611c107355864b7a",
-      "title": "Prišla bo pomlad: Pesem, delo in običaji – Marija Čeh",
-      "description": "",
-      "start": "2026-12-17T17:30:00.000Z",
-      "end": "2026-12-17T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Bežigrad, podpritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/prisla-bo-pomlad-pesem-delo-in-obicaji-marija-ceh-4/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
       "id": "e1f5f6d49d2c28f5",
       "title": "HELP! – A Beatles Tribute",
       "description": "Novi trg · HELP! – A Beatles Tribute",
@@ -386,58 +108,6 @@
       "registrationUrl": null,
       "specialId": "december-v-ljubljani",
       "series": "December v Ljubljani"
-    },
-    {
-      "id": "755cdf07392d1e00",
-      "title": "Kdo sem zdaj? – Ciril Frlan",
-      "description": "",
-      "start": "2026-12-17T18:00:00.000Z",
-      "end": "2026-12-17T19:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Šentvid",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/kdo-sem-zdaj-ciril-frlan/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predstavitev knjige",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "d66a28a41b6af683",
-      "title": "Hakuna Matata: divja Tanzanija in rajski Zanzibar – Tjaša Kodela",
-      "description": "",
-      "start": "2026-12-17T18:30:00.000Z",
-      "end": "2026-12-17T19:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Gameljne",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/hakuna-matata-divja-tanzanija-in-rajski-zanzibar-tjasa-kodela-2/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predavanje",
-        "audience": [
-          "Odrasli"
-        ]
-      }
     },
     {
       "id": "02a138286ba345a1",
@@ -475,26 +145,6 @@
       "source": "Cankarjev dom",
       "sourceUrl": "https://www.cd-cc.si/koledar",
       "url": "https://www.cd-cc.si/kultura/glasba/vlado-kreslin-pelji-me-se-kdaj-tja",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null
-    },
-    {
-      "id": "d8c43245b5aa4874",
-      "title": "IZŠTEKANIH 7 I RAZPRODANO",
-      "description": "koncert — Tudi ob izteku letošnjega leta Izštekani z Vala 202 romajo v Kino Šiška!",
-      "start": "2026-12-17T19:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "Kino Šiška",
-      "address": "Trg prekomorskih brigad 3, Ljubljana",
-      "price": 36,
-      "isFree": false,
-      "priceText": "36 €",
-      "category": "concerts",
-      "source": "Kino Šiška",
-      "sourceUrl": "https://www.kinosiska.si/dogodek",
-      "url": "https://www.kinosiska.si/dogodek/izstekanih-7-2/",
       "registrationUrl": null,
       "specialId": null,
       "series": null
@@ -1000,6 +650,26 @@
       "series": "December v Ljubljani"
     },
     {
+      "id": "02cf747495cbdd34",
+      "title": "Zima za refleksijo: pisanje voščilnic in pisem",
+      "description": "V prihajajočem tednu v Mladih zmajih Črnuče nadaljujemo z Zimo za refleksijo – ustvarjalnimi dejavnostmi, ki združujejo vizualno in besedno ustvarjanje z refleksijo o sebi, svojih perspektivah in zunanjih dogodkih! Potekala bo tretja izmed štirih organiziranih dejavnosti:…",
+      "start": "2026-12-21T12:00:00.000Z",
+      "end": "2026-12-21T17:00:00.000Z",
+      "allDay": false,
+      "venue": "Mladi zmaji · Črnuče",
+      "address": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "creative",
+      "source": "Mladi zmaji",
+      "sourceUrl": "https://mladizmaji.si/program/",
+      "url": "https://mladizmaji.si/program/zima-za-refleksijo-pisanje-voscilnic-in-pisem/?id=1-1",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
+    },
+    {
       "id": "5fbcf4fbc786d7ab",
       "title": "Izdelajmo keramični cvet – Majda Oblak",
       "description": "",
@@ -1185,6 +855,26 @@
       "series": null
     },
     {
+      "id": "34b586d1a9662310",
+      "title": "Zima za refleksijo: pisanje voščilnic in pisem",
+      "description": "V prihajajočem tednu v Mladih zmajih Črnuče nadaljujemo z Zimo za refleksijo – ustvarjalnimi dejavnostmi, ki združujejo vizualno in besedno ustvarjanje z refleksijo o sebi, svojih perspektivah in zunanjih dogodkih! Potekala bo tretja izmed štirih organiziranih dejavnosti:…",
+      "start": "2026-12-22T12:00:00.000Z",
+      "end": "2026-12-22T17:00:00.000Z",
+      "allDay": false,
+      "venue": "Mladi zmaji · Črnuče",
+      "address": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "creative",
+      "source": "Mladi zmaji",
+      "sourceUrl": "https://mladizmaji.si/program/",
+      "url": "https://mladizmaji.si/program/zima-za-refleksijo-pisanje-voscilnic-in-pisem/?id=2-1",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
+    },
+    {
       "id": "1c340eecc85dbe06",
       "title": "Go: miselna igra – Go zveza Slovenije",
       "description": "",
@@ -1344,6 +1034,26 @@
       "registrationUrl": null,
       "specialId": "december-v-ljubljani",
       "series": "December v Ljubljani"
+    },
+    {
+      "id": "6e25881118e0639c",
+      "title": "Zima za refleksijo: pisanje voščilnic in pisem",
+      "description": "V prihajajočem tednu v Mladih zmajih Črnuče nadaljujemo z Zimo za refleksijo – ustvarjalnimi dejavnostmi, ki združujejo vizualno in besedno ustvarjanje z refleksijo o sebi, svojih perspektivah in zunanjih dogodkih! Potekala bo tretja izmed štirih organiziranih dejavnosti:…",
+      "start": "2026-12-23T12:00:00.000Z",
+      "end": "2026-12-23T17:00:00.000Z",
+      "allDay": false,
+      "venue": "Mladi zmaji · Črnuče",
+      "address": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "creative",
+      "source": "Mladi zmaji",
+      "sourceUrl": "https://mladizmaji.si/program/",
+      "url": "https://mladizmaji.si/program/zima-za-refleksijo-pisanje-voscilnic-in-pisem/?id=3-1",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
     },
     {
       "id": "36f0c4fcb35ef02b",
@@ -1821,6 +1531,26 @@
       "series": "December v Ljubljani"
     },
     {
+      "id": "df2c252711d80ec2",
+      "title": "Zima za refleksijo: pisanje pisma sebi čez tri leta",
+      "description": "Tudi v zadnjem tednu decembra v Mladih zmajih Črnuče nadaljujemo z Zimo za refleksijo – ustvarjalnimi dejavnostmi, ki združujejo vizualno in besedno ustvarjanje z refleksijo o sebi, svojih perspektivah in zunanjih dogodkih! Potekala bo še zadnja izmed štirih organiziranih…",
+      "start": "2026-12-28T12:00:00.000Z",
+      "end": "2026-12-28T17:00:00.000Z",
+      "allDay": false,
+      "venue": "Mladi zmaji · Črnuče",
+      "address": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "creative",
+      "source": "Mladi zmaji",
+      "sourceUrl": "https://mladizmaji.si/program/",
+      "url": "https://mladizmaji.si/program/zima-za-refleksijo-pisanje-pisma-sebi-cez-tri-leta/?id=1-1",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
+    },
+    {
       "id": "bcb17bc22366b01d",
       "title": "Pimp up ramen",
       "description": "Na našem kuharskem druženju bomo ramen, kupljen v trgovini s par enostavnimi in poceni koraki popeljali na nov nivo, ki ni samo okusen ampak tudi nasiten. Naredili bomo več verzij ‘pimp up’ ramna, navdih pa bomo jemali v raznolikih azijskih kuhinjah. Dogodek je namenjen mladim…",
@@ -1916,6 +1646,26 @@
       "source": "Cankarjev dom",
       "sourceUrl": "https://www.cd-cc.si/koledar",
       "url": "https://www.cd-cc.si/kultura/prireditev-drugega-organizatorja/vlatko-stefanovski-z-miroslavom-tadicem-in-gosti",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
+    },
+    {
+      "id": "8f34af57df8751bd",
+      "title": "Zima za refleksijo: pisanje pisma sebi čez tri leta",
+      "description": "Tudi v zadnjem tednu decembra v Mladih zmajih Črnuče nadaljujemo z Zimo za refleksijo – ustvarjalnimi dejavnostmi, ki združujejo vizualno in besedno ustvarjanje z refleksijo o sebi, svojih perspektivah in zunanjih dogodkih! Potekala bo še zadnja izmed štirih organiziranih…",
+      "start": "2026-12-29T12:00:00.000Z",
+      "end": "2026-12-29T17:00:00.000Z",
+      "allDay": false,
+      "venue": "Mladi zmaji · Črnuče",
+      "address": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "creative",
+      "source": "Mladi zmaji",
+      "sourceUrl": "https://mladizmaji.si/program/",
+      "url": "https://mladizmaji.si/program/zima-za-refleksijo-pisanje-pisma-sebi-cez-tri-leta/?id=2-1",
       "registrationUrl": null,
       "specialId": null,
       "series": null
@@ -2088,6 +1838,26 @@
       "registrationUrl": null,
       "specialId": "december-v-ljubljani",
       "series": "December v Ljubljani"
+    },
+    {
+      "id": "c7d4147c3b093396",
+      "title": "Zima za refleksijo: pisanje pisma sebi čez tri leta",
+      "description": "Tudi v zadnjem tednu decembra v Mladih zmajih Črnuče nadaljujemo z Zimo za refleksijo – ustvarjalnimi dejavnostmi, ki združujejo vizualno in besedno ustvarjanje z refleksijo o sebi, svojih perspektivah in zunanjih dogodkih! Potekala bo še zadnja izmed štirih organiziranih…",
+      "start": "2026-12-30T12:00:00.000Z",
+      "end": "2026-12-30T17:00:00.000Z",
+      "allDay": false,
+      "venue": "Mladi zmaji · Črnuče",
+      "address": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "creative",
+      "source": "Mladi zmaji",
+      "sourceUrl": "https://mladizmaji.si/program/",
+      "url": "https://mladizmaji.si/program/zima-za-refleksijo-pisanje-pisma-sebi-cez-tri-leta/?id=3-1",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
     },
     {
       "id": "8bd60865d7191af4",
@@ -3601,8 +3371,8 @@
       }
     },
     {
-      "id": "028de6d5ecbc1a44",
-      "title": "Offline ni nikogar: doc. dr. Bara Kolenc, doc. dr. Jela Krečič",
+      "id": "580d633b38317eff",
+      "title": "Offline ni nikogar: dr. Bara Kolenc, dr. Jela Krečič",
       "description": "",
       "start": "2027-01-18T18:00:00.000Z",
       "end": null,
@@ -3615,7 +3385,7 @@
       "category": "reading",
       "source": "Cankarjev dom",
       "sourceUrl": "https://www.cd-cc.si/koledar",
-      "url": "https://www.cd-cc.si/kultura/literatura-in-humanistika/offline-ni-nikogar-doc-dr-bara-kolenc-doc-dr-jela-krecic",
+      "url": "https://www.cd-cc.si/kultura/literatura-in-humanistika/offline-ni-nikogar-dr-bara-kolenc-dr-jela-krecic",
       "registrationUrl": null,
       "specialId": null,
       "series": null
@@ -5143,8 +4913,8 @@
       "series": null
     },
     {
-      "id": "16d9e93968f61529",
-      "title": "Offline ni nikogar: doc. dr. Bara Kolenc, prof. Alfie Bown",
+      "id": "cadf5bf74d82b858",
+      "title": "Offline ni nikogar: dr. Bara Kolenc, dr. Alfie Bown",
       "description": "Cikel filozofskih predavanj in pogovorov o internetu in dobi instanternosti",
       "start": "2027-02-03T18:00:00.000Z",
       "end": null,
@@ -5157,7 +4927,7 @@
       "category": "reading",
       "source": "Cankarjev dom",
       "sourceUrl": "https://www.cd-cc.si/koledar",
-      "url": "https://www.cd-cc.si/kultura/literatura-in-humanistika/offline-ni-nikogar-doc-dr-bara-kolenc-prof-alfie-bown",
+      "url": "https://www.cd-cc.si/kultura/literatura-in-humanistika/offline-ni-nikogar-dr-bara-kolenc-dr-alfie-bown",
       "registrationUrl": null,
       "specialId": null,
       "series": null
