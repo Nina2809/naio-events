@@ -26,8 +26,6 @@
       "source": "specials.curated.json",
       "groupBy": "venue",
       "linkedEventIds": [
-        "201b671c64030e35",
-        "78e7eff97338bdde",
         "44521b367875faec",
         "d84ef7e4b703b702",
         "813e309b53efca42",
@@ -53,28 +51,6 @@
         "f90a9c5acee0c81b",
         "7a754c7dc5454871",
         "7835e1e26d2d39df"
-      ]
-    },
-    {
-      "id": "rogove-praznicne-delavnice",
-      "title": "Rogove praznične ustvarjalnice",
-      "kind": "week",
-      "start": "2026-12-18",
-      "end": "2026-12-19",
-      "organizer": "Center Rog",
-      "venues": [
-        "Center Rog"
-      ],
-      "description": "Festive workshops in Center Rog's labs.",
-      "url": "https://center-rog.si/program/",
-      "image": null,
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "source": "specials.curated.json",
-      "linkedEventIds": [
-        "863f678594ae02e1",
-        "acf7cb06e6546fcd"
       ]
     },
     {
@@ -104,6 +80,46 @@
       ]
     },
     {
+      "id": "rogove-praznicne-delavnice",
+      "title": "Rogove praznične ustvarjalnice",
+      "kind": "week",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "organizer": "Center Rog",
+      "venues": [
+        "Center Rog"
+      ],
+      "description": "Festive workshops in Center Rog's labs.",
+      "url": "https://center-rog.si/program/",
+      "image": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "source": "specials.curated.json",
+      "linkedEventIds": [
+        "acf7cb06e6546fcd"
+      ]
+    },
+    {
+      "id": "b186d54f29be",
+      "title": "Retrospektiva: Jean Eustache",
+      "kind": "month",
+      "start": "2027-01-07",
+      "end": "2027-01-23",
+      "organizer": "Slovenska kinoteka",
+      "venues": [
+        "Slovenska kinoteka"
+      ],
+      "description": "",
+      "url": "https://kinoteka.si/cikel/retrospektiva-jean-eustache/",
+      "image": "https://kinoteka.si/wp-content/uploads/2024/02/Mama_in_kurba2-e1797245383626.jpg",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "source": "Slovenska kinoteka",
+      "linkedEventIds": []
+    },
+    {
       "id": "center-rog-seasonal",
       "title": "Center Rog seasonal programmes",
       "kind": "season",
@@ -122,27 +138,6 @@
       "source": "specials.curated.json",
       "linkedEventIds": [
         "c25e4c81a9dd3a9f"
-      ]
-    },
-    {
-      "id": "601e402c37e5",
-      "title": "10th Winter festival",
-      "kind": "festival",
-      "start": "2027-02-12",
-      "end": "2027-02-12",
-      "organizer": "Festival Ljubljana",
-      "venues": [
-        "Križanke"
-      ],
-      "description": "",
-      "url": "https://www.ljubljanafestival.si/en/events/winter-festival/",
-      "image": null,
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "source": "Festival Ljubljana",
-      "linkedEventIds": [
-        "54d2549f9e32fba5"
       ]
     }
   ]
