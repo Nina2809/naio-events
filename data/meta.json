@@ -3,21 +3,21 @@
   "rulesVersion": "2026-12-01.1",
   "rulesHash": "02d6d772",
   "status": "ok",
-  "fetchedAt": "2026-12-19T05:37:15.510Z",
-  "checkedAt": "2026-12-19T05:37:15.510Z",
+  "fetchedAt": "2026-12-19T12:41:20.244Z",
+  "checkedAt": "2026-12-19T12:41:20.244Z",
   "bookclubsCheckedAt": "2026-12-19T07:03:08.565Z",
   "window": {
     "from": "2026-12-19",
     "to": "2027-02-19"
   },
-  "total": 250,
-  "found": 250,
+  "total": 223,
+  "found": 223,
   "byCategory": {
-    "creative": 26,
-    "culinary": 10,
-    "reading": 118,
+    "creative": 9,
+    "culinary": 3,
+    "reading": 114,
     "bookclubs": 20,
-    "concerts": 76
+    "concerts": 77
   },
   "excludedByRule": {
     "type": 203,
@@ -27,18 +27,21 @@
     "classical:kvintet": 1,
     "classical:orkester": 4,
     "classical:violin": 1,
-    "classical:klavir": 1
+    "classical:klavir": 1,
+    "series:mladi-virtuozi": 4,
+    "classical:symphony": 2,
+    "classical:opera": 1,
+    "classical:philharmonic": 1,
+    "classical:symphonic": 1
   },
   "rebuilt": true,
   "gate": {
     "ok": true,
     "counts": {
       "center-rog": 2,
-      "mladi-zmaji": 15,
       "mgml": 13,
       "cvetlicarna": 7,
       "mol-december": 25,
-      "kinoteka": 10,
       "cankarjev-dom": 20,
       "stozice": 2,
       "mklj": 43,
@@ -48,15 +51,14 @@
     "failures": []
   },
   "specials": {
-    "total": 5,
-    "runningNow": 3,
-    "undated": 16,
+    "total": 4,
+    "runningNow": 2,
+    "undated": 17,
     "past": 2,
-    "blocked": 0
+    "blocked": 1
   },
   "problems": [
-    "kinodvor: HTTP 403 for https://www.kinodvor.org/spored/",
-    "festival-ljubljana: HTTP 500 for https://www.ljubljanafestival.si/en/events-calendar/"
+    "kinodvor: HTTP 403 for https://www.kinodvor.org/spored/"
   ],
   "notices": [
     "mol-december: article (25 concerts); Visit Ljubljana: live"
@@ -95,7 +97,7 @@
         "audience": 18
       },
       "specials": 0,
-      "ms": 543474,
+      "ms": 550278,
       "diagnostics": {
         "mode": "list",
         "dayTemplate": null,
@@ -341,18 +343,18 @@
       "url": "https://center-rog.si/program/",
       "ok": true,
       "required": true,
-      "pagesFetched": 20,
-      "found": 17,
+      "pagesFetched": 21,
+      "found": 18,
       "kept": 3,
       "published": 3,
       "dropped": {
         "window": 3,
         "price": 8,
         "audience": 2,
-        "category": 1
+        "category": 2
       },
-      "specials": 1,
-      "ms": 34590
+      "specials": 2,
+      "ms": 32786
     },
     {
       "id": "mglc",
@@ -366,7 +368,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 1251
+      "ms": 815
     },
     {
       "id": "mgml",
@@ -380,7 +382,7 @@
       "published": 30,
       "dropped": {},
       "specials": 0,
-      "ms": 46808
+      "ms": 46398
     },
     {
       "id": "moderna-galerija",
@@ -394,7 +396,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 4295
+      "ms": 2350
     },
     {
       "id": "kersnikova",
@@ -410,7 +412,7 @@
         "window": 21
       },
       "specials": 0,
-      "ms": 2983
+      "ms": 3925
     },
     {
       "id": "etno-muzej",
@@ -424,7 +426,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 6884
+      "ms": 4553
     },
     {
       "id": "ljubljanski-grad",
@@ -441,7 +443,7 @@
         "category": 1
       },
       "specials": 0,
-      "ms": 2171
+      "ms": 1235
     },
     {
       "id": "cankarjev-dom",
@@ -466,7 +468,7 @@
         "duplicate": 2
       },
       "specials": 0,
-      "ms": 8125
+      "ms": 7202
     },
     {
       "id": "kino-siska",
@@ -482,7 +484,7 @@
         "category": 5
       },
       "specials": 1,
-      "ms": 29150
+      "ms": 26743
     },
     {
       "id": "kinodvor",
@@ -496,7 +498,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 1990,
+      "ms": 992,
       "error": "HTTP 403 for https://www.kinodvor.org/spored/"
     },
     {
@@ -506,14 +508,12 @@
       "ok": true,
       "required": false,
       "pagesFetched": 63,
-      "found": 16,
-      "kept": 16,
-      "published": 15,
-      "dropped": {
-        "duplicate": 1
-      },
+      "found": 0,
+      "kept": 0,
+      "published": 0,
+      "dropped": {},
       "specials": 0,
-      "ms": 96940
+      "ms": 94368
     },
     {
       "id": "ljubljana-si",
@@ -527,22 +527,28 @@
       "published": 2,
       "dropped": {},
       "specials": 0,
-      "ms": 7603
+      "ms": 6308
     },
     {
       "id": "festival-ljubljana",
       "name": "Festival Ljubljana",
       "url": "https://www.ljubljanafestival.si/en/events-calendar/",
-      "ok": false,
+      "ok": true,
       "required": false,
-      "pagesFetched": 1,
-      "found": 0,
-      "kept": 0,
-      "published": 0,
-      "dropped": {},
-      "specials": 0,
-      "ms": 4168,
-      "error": "HTTP 500 for https://www.ljubljanafestival.si/en/events-calendar/"
+      "pagesFetched": 14,
+      "found": 12,
+      "kept": 1,
+      "published": 1,
+      "dropped": {
+        "category": 2,
+        "rule:series:mladi-virtuozi": 4,
+        "rule:classical:symphony": 2,
+        "rule:classical:opera": 1,
+        "rule:classical:philharmonic": 1,
+        "rule:classical:symphonic": 1
+      },
+      "specials": 2,
+      "ms": 20887
     },
     {
       "id": "cvetlicarna",
@@ -556,7 +562,7 @@
       "published": 12,
       "dropped": {},
       "specials": 0,
-      "ms": 4655
+      "ms": 1920
     },
     {
       "id": "stozice",
@@ -572,7 +578,7 @@
         "audience": 1
       },
       "specials": 0,
-      "ms": 4075
+      "ms": 2461
     },
     {
       "id": "kinoteka",
@@ -581,14 +587,12 @@
       "ok": true,
       "required": false,
       "pagesFetched": 1,
-      "found": 63,
-      "kept": 13,
-      "published": 13,
-      "dropped": {
-        "category": 50
-      },
-      "specials": 2,
-      "ms": 4880
+      "found": 0,
+      "kept": 0,
+      "published": 0,
+      "dropped": {},
+      "specials": 0,
+      "ms": 2007
     },
     {
       "id": "mol-december",
@@ -604,7 +608,7 @@
         "window": 14
       },
       "specials": 0,
-      "ms": 15637,
+      "ms": 14124,
       "diagnostics": {
         "status": "article (25 concerts)",
         "source": "article",
