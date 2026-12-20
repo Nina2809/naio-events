@@ -26,8 +26,6 @@
       "source": "specials.curated.json",
       "groupBy": "venue",
       "linkedEventIds": [
-        "44521b367875faec",
-        "d84ef7e4b703b702",
         "813e309b53efca42",
         "6f4a6a5505aa6714",
         "3f6e87f43354cb56",
@@ -71,53 +69,12 @@
       "priceText": "Price unknown",
       "source": "Slovenska kinoteka",
       "linkedEventIds": [
-        "6ec73ad7400cb707",
         "261e256bbf941144",
         "fa82ef8477ff6e02",
         "4e527cb65e98a995",
         "6985a7c94028e914",
         "2af6f151339a3659"
       ]
-    },
-    {
-      "id": "rogove-praznicne-delavnice",
-      "title": "Rogove praznične ustvarjalnice",
-      "kind": "week",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "organizer": "Center Rog",
-      "venues": [
-        "Center Rog"
-      ],
-      "description": "Festive workshops in Center Rog's labs.",
-      "url": "https://center-rog.si/program/",
-      "image": null,
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "source": "specials.curated.json",
-      "linkedEventIds": [
-        "acf7cb06e6546fcd"
-      ]
-    },
-    {
-      "id": "b186d54f29be",
-      "title": "Retrospektiva: Jean Eustache",
-      "kind": "month",
-      "start": "2027-01-07",
-      "end": "2027-01-23",
-      "organizer": "Slovenska kinoteka",
-      "venues": [
-        "Slovenska kinoteka"
-      ],
-      "description": "",
-      "url": "https://kinoteka.si/cikel/retrospektiva-jean-eustache/",
-      "image": "https://kinoteka.si/wp-content/uploads/2024/02/Mama_in_kurba2-e1797245383626.jpg",
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "source": "Slovenska kinoteka",
-      "linkedEventIds": []
     },
     {
       "id": "center-rog-seasonal",
