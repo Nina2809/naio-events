@@ -52,6 +52,31 @@
       ]
     },
     {
+      "id": "5b876c3b6405",
+      "title": "Kinotečna voščilnica",
+      "kind": "month",
+      "start": "2026-12-19",
+      "end": "2026-12-31",
+      "organizer": "Slovenska kinoteka",
+      "venues": [
+        "Slovenska kinoteka"
+      ],
+      "description": "",
+      "url": "https://kinoteka.si/cikel/kinotecna-voscilnica/",
+      "image": "https://kinoteka.si/wp-content/uploads/2026/11/jeklene-magnolije1-e1795641929743.jpg",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "source": "Slovenska kinoteka",
+      "linkedEventIds": [
+        "261e256bbf941144",
+        "fa82ef8477ff6e02",
+        "4e527cb65e98a995",
+        "6985a7c94028e914",
+        "2af6f151339a3659"
+      ]
+    },
+    {
       "id": "center-rog-seasonal",
       "title": "Center Rog seasonal programmes",
       "kind": "season",
@@ -70,6 +95,27 @@
       "source": "specials.curated.json",
       "linkedEventIds": [
         "c25e4c81a9dd3a9f"
+      ]
+    },
+    {
+      "id": "601e402c37e5",
+      "title": "10th Winter festival",
+      "kind": "festival",
+      "start": "2027-02-12",
+      "end": "2027-02-12",
+      "organizer": "Festival Ljubljana",
+      "venues": [
+        "Križanke"
+      ],
+      "description": "",
+      "url": "https://www.ljubljanafestival.si/en/events/winter-festival/",
+      "image": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "source": "Festival Ljubljana",
+      "linkedEventIds": [
+        "54d2549f9e32fba5"
       ]
     }
   ]
