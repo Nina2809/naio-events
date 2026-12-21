@@ -2064,6 +2064,26 @@
       "series": null
     },
     {
+      "id": "9ac16ebf0e57f0d1",
+      "title": "A Concert of Music for Cello",
+      "description": "A Concert by Students of Eldar Saparayev",
+      "start": "2027-01-11T14:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Knights' Hall, Križanke",
+      "address": "Trg francoske revolucije 1, Ljubljana",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "concerts",
+      "source": "Festival Ljubljana",
+      "sourceUrl": "https://www.ljubljanafestival.si/en/events-calendar/",
+      "url": "https://www.ljubljanafestival.si/en/events-calendar/28047-a-concert-of-music-for-cello",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
+    },
+    {
       "id": "7446c609d11f5a9f",
       "title": "Izdelava keramičnega lista – Majda Oblak",
       "description": "",
@@ -2524,6 +2544,26 @@
           "Starejši"
         ]
       }
+    },
+    {
+      "id": "226c035f0a350151",
+      "title": "Zaključno vodstvo po razstavi Shirin Salehi in performans",
+      "description": "Izvaja Sara Afzali, iranska pesnica, umetnica in kulturna novinarka.Shirin Salehi je vizualna umetnica, pedagoginja, …",
+      "start": "2027-01-14T16:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "MGLC · Grad Tivoli",
+      "address": "Pod turnom 3, Ljubljana",
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free",
+      "category": "reading",
+      "source": "MGLC – Mednarodni grafični likovni center",
+      "sourceUrl": "https://mglc.si/sl/dogodki/",
+      "url": "https://mglc.si/sl/dogodki/292/2027-01-14/17-00/zakljucno-vodstvo-po-razstavi-shirin-salehi-in-performans/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
     },
     {
       "id": "4c88afcbf0e38c2b",
@@ -3144,6 +3184,26 @@
       "series": null
     },
     {
+      "id": "491e877f57cf5925",
+      "title": "Odmevi brezna: Toksične dediščine oceanskih ekologij",
+      "description": "enodnevna instalacija in pogovor — Dogodek je del letnika Militarizirane pokrajine, utopije miru, ki ga Maska Ljubljana soorganizira z Mirovnim inštitutom in Pritličjem.",
+      "start": "2027-01-20T15:30:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Kino Šiška",
+      "address": "Trg prekomorskih brigad 3, Ljubljana",
+      "price": 3.75,
+      "isFree": false,
+      "priceText": "3,75 €",
+      "category": "reading",
+      "source": "Kino Šiška",
+      "sourceUrl": "https://www.kinosiska.si/dogodek",
+      "url": "https://www.kinosiska.si/dogodek/odmevi-brezna-toksicne-dediscine-oceanskih-ekologij/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
+    },
+    {
       "id": "8c6a53d25f60c20a",
       "title": "(P)osebne zgodbe – Zdenka Mihelič",
       "description": "",
@@ -3744,6 +3804,26 @@
           "Odrasli"
         ]
       }
+    },
+    {
+      "id": "d6c64c158a8e5647",
+      "title": "Irena Svetek: pogovor ob izidu romana Hiša iz perja",
+      "description": "",
+      "start": "2027-01-25T18:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Cankarjev dom · Dvorana Alme Karlin",
+      "address": "Prešernova cesta 10, Ljubljana",
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free",
+      "category": "reading",
+      "source": "Cankarjev dom",
+      "sourceUrl": "https://www.cd-cc.si/koledar",
+      "url": "https://www.cd-cc.si/kultura/irena-svetek-pogovor-ob-izidu-romana-hisa-iz-perja",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
     },
     {
       "id": "3ac37fa526556a50",
@@ -4999,6 +5079,26 @@
           "Odrasli"
         ]
       }
+    },
+    {
+      "id": "89fbef00003fdee4",
+      "title": "Milena Casado Quartet",
+      "description": "",
+      "start": "2027-02-16T18:30:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Cankarjev dom · Klub CD",
+      "address": "Prešernova cesta 10, Ljubljana",
+      "price": 20,
+      "isFree": false,
+      "priceText": "20 €",
+      "category": "concerts",
+      "source": "Cankarjev dom",
+      "sourceUrl": "https://www.cd-cc.si/koledar",
+      "url": "https://www.cd-cc.si/kultura/glasba/milena-casado-quartet",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
     },
     {
       "id": "f69a5b9a88a6ebc0",
