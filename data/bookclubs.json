@@ -1,32 +1,9 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-20T23:48:34.657Z",
+  "generatedAt": "2026-12-21T23:14:12.296Z",
   "rulesVersion": "2026-12-01.1",
   "timeZone": "Europe/Ljubljana",
   "bookClubs": [
-    {
-      "id": "zberemo-se-na-igu-knjizni-klub-z-ivo-l-novak-3",
-      "title": "(Z)Beremo se na Igu! Knjižni klub z Ivo L. Novak",
-      "groupName": "(Z)Beremo se na Igu! Knjižni klub z Ivo L",
-      "bookTitle": "Novak",
-      "bookAuthor": null,
-      "bookConfidence": "title",
-      "library": "Knjižnica Ig",
-      "room": null,
-      "date": "2026-12-21",
-      "time": "18:00",
-      "endTime": "20:00",
-      "start": "2026-12-21T17:00:00.000Z",
-      "facilitator": null,
-      "registration": null,
-      "url": "https://www.mklj.si/dogodek/zberemo-se-na-igu-knjizni-klub-z-ivo-l-novak-3/",
-      "source": "Mestna knjižnica Ljubljana",
-      "startTime": "18:00",
-      "venue": "Knjižnica Ig",
-      "bookKey": "novak|",
-      "firstSeenAt": "2026-12-04T14:04:29.717Z",
-      "bookAnnouncedAt": "2026-12-04T14:04:29.717Z"
-    },
     {
       "id": "bralni-klub-knjige-in-filmi-take-majhne-stvari",
       "title": "Bralni klub Knjige in filmi: Take majhne stvari",
