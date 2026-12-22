@@ -3,167 +3,6 @@
   "timeZone": "Europe/Ljubljana",
   "events": [
     {
-      "id": "1c340eecc85dbe06",
-      "title": "Go: miselna igra – Go zveza Slovenije",
-      "description": "",
-      "start": "2026-12-22T16:00:00.000Z",
-      "end": "2026-12-22T18:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/go-miselna-igra-go-zveza-slovenije/2026-12-22/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Mladi",
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "5cd20e833157397d",
-      "title": "Šah v knjižnici",
-      "description": "",
-      "start": "2026-12-22T16:00:00.000Z",
-      "end": "2026-12-22T17:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Fužine",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/sah-v-knjiznici-42/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "66e74af7d0be2f2a",
-      "title": "Strokovno vodstvo z zvočnim performansom po SNR Tilna Sepiča",
-      "description": "Ob razstavi SNR vas v torek, 22. decembra 2026, in v torek, 5. januarja 2027, ob 17. uri, vabimo na strokovno vodstvo z umetnikom Tilnom Sepičem, glasbenikom Sašom Puckovskim ter kuratorjema Janijem Pirnatom in Katjo Pahor z zvočnim performansom.",
-      "start": "2026-12-22T16:00:00.000Z",
-      "end": "2026-12-22T17:00:00.000Z",
-      "allDay": false,
-      "venue": "Galerija Vžigalica",
-      "address": null,
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "category": "reading",
-      "source": "MGML – Muzej in galerije mesta Ljubljane",
-      "sourceUrl": "https://mgml.si/sl/dogodki/",
-      "url": "https://mgml.si/sl/galerija-vzigalica/dogodki/2573/2026-12-22/17-00/strokovno-vodstvo-z-zvocnim-performansom-po-snr-tilna-sepica/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null
-    },
-    {
-      "id": "3cced22fdcdcf26a",
-      "title": "Tarok v knjižnici",
-      "description": "",
-      "start": "2026-12-22T17:00:00.000Z",
-      "end": "2026-12-22T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Fužine",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/tarok-v-knjiznici-38/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Mladi",
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "7927344ee833d2f2",
-      "title": "Don Q – Zorrov sin (Don Q – Son of Zorro)",
-      "description": "Nemi film z glasbo v živo Režija: Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar",
-      "start": "2026-12-22T18:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "Cankarjev dom · Linhartova dvorana",
-      "address": "Prešernova cesta 10, Ljubljana",
-      "price": 24,
-      "isFree": false,
-      "priceText": "24 €",
-      "category": "concerts",
-      "source": "Cankarjev dom",
-      "sourceUrl": "https://www.cd-cc.si/koledar",
-      "url": "https://www.cd-cc.si/kultura/film/don-q-zorrov-sin-don-q-son-zorro",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null
-    },
-    {
-      "id": "317f832b905eb147",
-      "title": "Katalena",
-      "description": "Novi trg · Katalena",
-      "start": "2026-12-22T18:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "Novi trg",
-      "address": "Novi trg, Ljubljana",
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free",
-      "category": "concerts",
-      "source": "December v Ljubljani (MOL)",
-      "sourceUrl": "https://www.ljubljana.si/sl/aktualno/novice/ljubljana-s-prizigom-luci-vstopa-v-praznicni-cas-2",
-      "url": "https://www.ljubljana.si/sl/aktualno/novice/ljubljana-s-prizigom-luci-vstopa-v-praznicni-cas-2#novi-trg-2026-12-22",
-      "registrationUrl": null,
-      "specialId": "december-v-ljubljani",
-      "series": "December v Ljubljani"
-    },
-    {
-      "id": "ef8b685af2c65813",
-      "title": "Gašper Rifelj & Mr Jack Band",
-      "description": "Pogačarjev trg · Gašper Rifelj & Mr Jack Band",
-      "start": "2026-12-22T18:30:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "Pogačarjev trg",
-      "address": "Pogačarjev trg, Ljubljana",
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free",
-      "category": "concerts",
-      "source": "December v Ljubljani (MOL)",
-      "sourceUrl": "https://www.ljubljana.si/sl/aktualno/novice/ljubljana-s-prizigom-luci-vstopa-v-praznicni-cas-2",
-      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/concerts-at-pogacarjev-trg-square#pogacarjev-trg-2026-12-22",
-      "registrationUrl": null,
-      "specialId": "december-v-ljubljani",
-      "series": "December v Ljubljani"
-    },
-    {
       "id": "eb15208775d27abb",
       "title": "Igrive poteze – Matjaž Mohar",
       "description": "",
@@ -1664,6 +1503,26 @@
       }
     },
     {
+      "id": "7bb8799439755bb8",
+      "title": "[M_oder] Urban Lečnik Spaić: Omejevanje mandatov v sodobnih demokracijah",
+      "description": "Koliko časa naj posameznik zaseda določeno funkcijo? Kdaj izkušnje, kontinuiteta in poznavanje delovanja institucije postanejo ovira za njen nadaljnji razvoj? Ali omejevanje mandatov prispeva k bolj demokratičnemu delovanju institucij ali pa neupravičeno posega v svobodo izbire…",
+      "start": "2027-01-12T17:00:00.000Z",
+      "end": "2027-01-12T18:00:00.000Z",
+      "allDay": false,
+      "venue": "Mestni muzej Ljubljana",
+      "address": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "reading",
+      "source": "MGML – Muzej in galerije mesta Ljubljane",
+      "sourceUrl": "https://mgml.si/sl/dogodki/",
+      "url": "https://mgml.si/sl/mestni-muzej/dogodki/2616/2027-01-12/18-00/m_oder-urban-lecnik-spaic-omejevanje-mandatov-v-sodobnih-demokracijah/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
+    },
+    {
       "id": "433fd7edf71b65c0",
       "title": "Ljubi … ne ljubi: zgodba o Špeli – Tatjana Strmčnik",
       "description": "",
@@ -2444,6 +2303,26 @@
           "Odrasli"
         ]
       }
+    },
+    {
+      "id": "301137c3d9dc51f6",
+      "title": "Matej Draksler: Ljubljana pod Ljubljano: Urbana arheologija na primeru Emone in srednjeveške Ljubljane",
+      "description": "Pod današnjimi ljubljanskimi ulicami, trgi in stavbami se ohranjajo sledovi starejših podob mesta. Vabljeni na predavanje arheologa Mateja Drakslerja, ki bo na izbranih primerih arheoloških raziskav v Ljubljani predstavil urbano arheologijo in njene metode.",
+      "start": "2027-01-19T17:00:00.000Z",
+      "end": "2027-01-19T18:00:00.000Z",
+      "allDay": false,
+      "venue": "Mestni muzej Ljubljana",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free",
+      "category": "reading",
+      "source": "MGML – Muzej in galerije mesta Ljubljane",
+      "sourceUrl": "https://mgml.si/sl/dogodki/",
+      "url": "https://mgml.si/sl/mestni-muzej/dogodki/2617/2027-01-19/18-00/matej-draksler-ljubljana-pod-ljubljano-urbana-arheologija-na-primeru-emone-in-srednjeveske-ljubljane/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
     },
     {
       "id": "2cb10b59ceadcc32",
@@ -4906,6 +4785,101 @@
           "Starejši"
         ]
       }
+    },
+    {
+      "id": "467a41a3487b6436",
+      "title": "Go: miselna igra – Go zveza Slovenije",
+      "description": "",
+      "start": "2027-02-23T16:00:00.000Z",
+      "end": "2027-02-23T18:00:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Otona Župančiča",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/go-miselna-igra-go-zveza-slovenije/2027-02-23/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Delavnica",
+        "audience": [
+          "Mladi",
+          "Odrasli",
+          "Starejši"
+        ]
+      }
+    },
+    {
+      "id": "304f60278cd273c4",
+      "title": "Nemški bralni krog za odrasle",
+      "description": "Vabljeni na srečanje Nemškega bralnega kroga za odrasle, kjer se mesečno srečujemo in prebiramo članke na različne teme. Če želite izpopolniti svoje znanje nemščine, se nam pridružite tudi vi. Krog je namenjen vsem, ki že imajo predznanje iz jezika. Za udeležbo so potrebne…",
+      "start": "2027-02-23T17:00:00.000Z",
+      "end": "2027-02-23T18:30:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Polje",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "bookclubs",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/nemski-bralni-krog-za-odrasle-14/2027-02-23/",
+      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20270223T180000/20270223T193000&text=Nem%C5%A1ki%20bralni%20krog%20za%20odrasle&details=Vabljeni+na+sre%C4%8Danje+Nem%C5%A1kega+bralnega+kroga+za+odrasle%2C+kjer+se+mese%C4%8Dno+sre%C4%8Dujemo+in+prebiramo+%C4%8Dlanke+na+razli%C4%8Dne+teme.+%C4%8Ce+%C5%BEelite+izpopolniti+svoje+znanje+nem%C5%A1%C4%8Dine%2C+se+nam+pridru%C5%BEite+tudi+vi.+Krog+je+namenjen+vsem%2C+ki+%C5%BEe+imajo+predznanje+iz+jezika.%C2%A0Za+udele%C5%BEbo+so+potrebne+predhodne+prijave.%0D%0A%0D%0APrijave+in+informacije%3A%0D%0A-+po+telefonu%3A+01+30+85+410%0D%0A-+elektronska+po%C5%A1ta%3A+polje%40mklj.si&location=Knji%C5%BEnica%20Polje&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Bralna skupina",
+        "audience": [
+          "Odrasli",
+          "Starejši"
+        ]
+      }
+    },
+    {
+      "id": "d80b4a5b84cfddb3",
+      "title": "Dr. Xavier Serra: Ali lahko zaupamo glasbeni umetni inteligenci? Od učnih podatkov do zaznavanja",
+      "description": "",
+      "start": "2027-02-23T18:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Cankarjev dom · Kosovelova dvorana",
+      "address": "Prešernova cesta 10, Ljubljana",
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free",
+      "category": "reading",
+      "source": "Cankarjev dom",
+      "sourceUrl": "https://www.cd-cc.si/koledar",
+      "url": "https://www.cd-cc.si/kultura/literatura-in-humanistika/dr-xavier-serra-ali-lahko-zaupamo-glasbeni-umetni-inteligenci-od",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
+    },
+    {
+      "id": "66ababff18f66835",
+      "title": "Ana Lua Caiano",
+      "description": "",
+      "start": "2027-02-23T18:30:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Cankarjev dom · Klub CD",
+      "address": "Prešernova cesta 10, Ljubljana",
+      "price": 17,
+      "isFree": false,
+      "priceText": "17 €",
+      "category": "concerts",
+      "source": "Cankarjev dom",
+      "sourceUrl": "https://www.cd-cc.si/koledar",
+      "url": "https://www.cd-cc.si/kultura/glasba/ana-lua-caiano",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
     }
   ]
 }
