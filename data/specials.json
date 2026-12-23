@@ -47,6 +47,73 @@
       ]
     },
     {
+      "id": "5b876c3b6405",
+      "title": "Kinotečna voščilnica",
+      "kind": "month",
+      "start": "2026-12-19",
+      "end": "2026-12-31",
+      "organizer": "Slovenska kinoteka",
+      "venues": [
+        "Slovenska kinoteka"
+      ],
+      "description": "",
+      "url": "https://kinoteka.si/cikel/kinotecna-voscilnica/",
+      "image": "https://kinoteka.si/wp-content/uploads/2026/11/jeklene-magnolije1-e1795641929743.jpg",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "source": "Slovenska kinoteka",
+      "linkedEventIds": [
+        "261e256bbf941144",
+        "fa82ef8477ff6e02",
+        "4e527cb65e98a995",
+        "6985a7c94028e914",
+        "2af6f151339a3659"
+      ]
+    },
+    {
+      "id": "b186d54f29be",
+      "title": "Retrospektiva: Jean Eustache",
+      "kind": "month",
+      "start": "2027-01-07",
+      "end": "2027-01-23",
+      "organizer": "Slovenska kinoteka",
+      "venues": [
+        "Slovenska kinoteka"
+      ],
+      "description": "",
+      "url": "https://kinoteka.si/cikel/retrospektiva-jean-eustache/",
+      "image": "https://kinoteka.si/wp-content/uploads/2024/02/Mama_in_kurba2-e1797245383626.jpg",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "source": "Slovenska kinoteka",
+      "linkedEventIds": []
+    },
+    {
+      "id": "8a2e4dc1d39d",
+      "title": "balKam",
+      "kind": "week",
+      "start": "2027-01-27",
+      "end": "2027-01-31",
+      "organizer": "Slovenska kinoteka",
+      "venues": [
+        "Slovenska kinoteka"
+      ],
+      "description": "",
+      "url": "https://kinoteka.si/cikel/balkam/",
+      "image": "https://kinoteka.si/wp-content/uploads/2026/12/kinoteka-jan2027-planina-e1797370792638.jpg",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "source": "Slovenska kinoteka",
+      "linkedEventIds": [
+        "0fec9bf7d0658653",
+        "e760ce53c48f77d0",
+        "62444d6b67a5735a"
+      ]
+    },
+    {
       "id": "center-rog-seasonal",
       "title": "Center Rog seasonal programmes",
       "kind": "season",
