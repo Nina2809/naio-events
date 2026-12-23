@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-21T23:14:12.296Z",
+  "generatedAt": "2026-12-23T14:10:21.654Z",
   "rulesVersion": "2026-12-01.1",
   "timeZone": "Europe/Ljubljana",
   "bookClubs": [
@@ -140,6 +140,29 @@
       "venue": "Knjižnica Polje",
       "bookKey": null,
       "firstSeenAt": "2026-11-30T16:13:56.297Z",
+      "bookAnnouncedAt": null
+    },
+    {
+      "id": "sprehajanje-besed-mateja-strasek-11",
+      "title": "Sprehajanje besed – Mateja Strašek",
+      "groupName": "Sprehajanje besed – Mateja Strašek",
+      "bookTitle": null,
+      "bookAuthor": null,
+      "bookConfidence": "unknown",
+      "library": "Knjižnica Bežigrad, podpritličje",
+      "room": null,
+      "date": "2027-01-13",
+      "time": "10:00",
+      "endTime": "11:30",
+      "start": "2027-01-13T09:00:00.000Z",
+      "facilitator": null,
+      "registration": null,
+      "url": "https://www.mklj.si/dogodek/sprehajanje-besed-mateja-strasek-11/",
+      "source": "Mestna knjižnica Ljubljana",
+      "startTime": "10:00",
+      "venue": "Knjižnica Bežigrad, podpritličje",
+      "bookKey": null,
+      "firstSeenAt": "2026-12-23T14:10:21.654Z",
       "bookAnnouncedAt": null
     },
     {
