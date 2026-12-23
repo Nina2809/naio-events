@@ -1167,6 +1167,26 @@
       "series": null
     },
     {
+      "id": "4f803bfb7640bff3",
+      "title": "Knjižnica Šiška - napovednik dogodkov januar 2027",
+      "description": "Knjižnica Šiška vabi Knjižnica Šiška tudi v mesecu januarju organizira cel kup zanimivih dogodkov. Informacije so na voljo na njihovi spletni strani Knjižnica Šiška Vljudno vabljeni! O dogodku na https://www.mklj.si/knjiznica/knjiznica-siska/ (Odpre se v novem oknu)",
+      "start": "2027-01-01T07:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Trg komandanta Staneta 8, Ljubljana",
+      "address": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "reading",
+      "source": "Mestna občina Ljubljana",
+      "sourceUrl": "https://www.ljubljana.si/sl/aktualno/dogodki",
+      "url": "https://www.ljubljana.si/sl/aktualno/dogodki/knjiznica-siska-napovednik-dogodkov-januar-2027-6b2bb904eb694",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
+    },
+    {
       "id": "7835e1e26d2d39df",
       "title": "Queen Sensation",
       "description": "Kongresni trg · Queen Sensation",
@@ -1590,6 +1610,32 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
+    },
+    {
+      "id": "b7bad65c33a5fa59",
+      "title": "Jezikovna kavarna – pogovori v slovenskem jeziku",
+      "description": "",
+      "start": "2027-01-07T16:00:00.000Z",
+      "end": "2027-01-07T17:30:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Bežigrad, 1. nadstropje",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/jezikovna-kavarna-pogovori-v-slovenskem-jeziku-37/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Drugo",
+        "audience": [
+          "Tujci"
+        ]
+      }
     },
     {
       "id": "950a769644aa31cb",
@@ -2074,7 +2120,7 @@
       "price": 0,
       "isFree": true,
       "priceText": "Free (library)",
-      "category": "reading",
+      "category": "creative",
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/brati_otroku_1/",
@@ -2082,7 +2128,33 @@
       "specialId": null,
       "series": null,
       "tags": {
-        "type": "Razstava",
+        "type": "Delavnica",
+        "audience": [
+          "Odrasli"
+        ]
+      }
+    },
+    {
+      "id": "38ddcd4878251105",
+      "title": "Sprehajanje besed – Mateja Strašek",
+      "description": "Na srečanju bralne skupine bomo kompleksno zgodbo romana Ime rože Umberta Eca spoznavali v stripovski priredbi priznanega italijanskega ilustratorja Mila Manare. Skupaj bomo vstopili v skrivnostni samostanski labirint leta 1327 in odkrivali, kako izjemne ilustracije ohranjajo…",
+      "start": "2027-01-13T09:00:00.000Z",
+      "end": "2027-01-13T10:30:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Bežigrad, podpritličje",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "bookclubs",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/sprehajanje-besed-mateja-strasek-11/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Bralna skupina",
         "audience": [
           "Odrasli"
         ]
@@ -2236,6 +2308,32 @@
         "audience": [
           "Odrasli",
           "Starejši"
+        ]
+      }
+    },
+    {
+      "id": "83252586d674d6ab",
+      "title": "Šola pisanja leposlovja – Tomo Kočar",
+      "description": "",
+      "start": "2027-01-14T16:00:00.000Z",
+      "end": "2027-01-14T17:30:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica dr. France Škerl",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/sola-pisanja-leposlovja-tomo-kocar-5/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Delavnica",
+        "audience": [
+          "Odrasli"
         ]
       }
     },
@@ -2446,6 +2544,33 @@
       "series": null
     },
     {
+      "id": "40aa3026e0ae5dcf",
+      "title": "Merjenje krvnega tlaka in sladkorja – Center za krepitev zdravja, Enota Bežigrad",
+      "description": "",
+      "start": "2027-01-18T08:00:00.000Z",
+      "end": "2027-01-18T11:00:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Bežigrad, pritličje",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/merjenje-krvnega-tlaka-in-sladkorja-center-za-krepitev-zdravja-enota-bezigrad-23/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Drugo",
+        "audience": [
+          "Odrasli",
+          "Starejši"
+        ]
+      }
+    },
+    {
       "id": "0d6da3179e28536a",
       "title": "Ustvarimo svoj namizni koledarček – Ružica Babič",
       "description": "",
@@ -2571,6 +2696,32 @@
       "series": null,
       "tags": {
         "type": "Bralna skupina",
+        "audience": [
+          "Odrasli"
+        ]
+      }
+    },
+    {
+      "id": "d95111fff0b11737",
+      "title": "Življenjska popotovanja",
+      "description": "",
+      "start": "2027-01-18T17:00:00.000Z",
+      "end": "2027-01-18T18:30:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Jožeta Mazovca",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/zivljenjska-popotovanja-9/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Pogovor",
         "audience": [
           "Odrasli"
         ]
@@ -2996,6 +3147,33 @@
       }
     },
     {
+      "id": "0f0896c7fd60f9eb",
+      "title": "Zdrava hrbtenica in boljše počutje",
+      "description": "",
+      "start": "2027-01-20T17:00:00.000Z",
+      "end": "2027-01-20T18:00:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Jožeta Mazovca",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/zdrava-hrbtenica-in-boljse-pocutje/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Delavnica",
+        "audience": [
+          "Odrasli",
+          "Starejši"
+        ]
+      }
+    },
+    {
       "id": "b23ebfef384a074d",
       "title": "Kritični kabaret: Andrej Nikolaidis",
       "description": "Moderira: Srećko Horvat",
@@ -3234,6 +3412,33 @@
       }
     },
     {
+      "id": "526ca1675d099dd1",
+      "title": "Angleška bralna čajanka – Špela Jurak",
+      "description": "",
+      "start": "2027-01-22T16:00:00.000Z",
+      "end": "2027-01-22T17:30:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Bežigrad, podpritličje",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/angleska-bralna-cajanka-spela-jurak-29/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Delavnica",
+        "audience": [
+          "Odrasli",
+          "Tujci"
+        ]
+      }
+    },
+    {
       "id": "fedd05f057aea607",
       "title": "Angleški bralno-debatni krožek – Florence Knapp: The Names",
       "description": "Oktobra 1987, po silovitem neurju, se Cora s hčerko Maio odpravi prijavit rojstvo sina. Mož Gordon, ugleden zdravnik, za zaprtimi vrati pa nasilnež, pričakuje, da bo deček dobil njegovo ime. Maia bi bratca imenovala Bear, Cori je ljubše ime Julian. Roman v treh vzporednih…",
@@ -3311,6 +3516,26 @@
           "Odrasli"
         ]
       }
+    },
+    {
+      "id": "2f3c507c5d37f5ed",
+      "title": "ŠPIL LIGA: 3. večer 14. sezone",
+      "description": "koncert — V tretje se gre spet na Špil ligo!",
+      "start": "2027-01-22T18:30:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Kino Šiška",
+      "address": "Trg prekomorskih brigad 3, Ljubljana",
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free",
+      "category": "concerts",
+      "source": "Kino Šiška",
+      "sourceUrl": "https://www.kinosiska.si/dogodek",
+      "url": "https://www.kinosiska.si/dogodek/spil-liga-3-vecer-14-sezone/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
     },
     {
       "id": "e03ba55de3967372",
@@ -3848,6 +4073,33 @@
         "type": "Predavanje",
         "audience": [
           "Odrasli"
+        ]
+      }
+    },
+    {
+      "id": "4562f8f2da58a0a6",
+      "title": "Prišla bo pomlad – Marija Čeh in Barbara Zibelnik",
+      "description": "",
+      "start": "2027-01-28T17:30:00.000Z",
+      "end": "2027-01-28T18:30:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Bežigrad, podpritličje",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/prisla-bo-pomlad-marija-ceh-in-barbara-zibelnik/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Delavnica",
+        "audience": [
+          "Odrasli",
+          "Starejši"
         ]
       }
     },
@@ -4565,6 +4817,26 @@
           "Starejši"
         ]
       }
+    },
+    {
+      "id": "32eb126654eb5edd",
+      "title": "Zvončki in trobentice",
+      "description": "13. Festival slovenske jazzovske ustvarjalnosti",
+      "start": "2027-02-09T17:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Cankarjev dom",
+      "address": "Prešernova cesta 10, Ljubljana",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "concerts",
+      "source": "Cankarjev dom",
+      "sourceUrl": "https://www.cd-cc.si/koledar",
+      "url": "https://www.cd-cc.si/kultura/glasba/zvoncki-in-trobentice-5",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
     },
     {
       "id": "1b41218d286359fd",
