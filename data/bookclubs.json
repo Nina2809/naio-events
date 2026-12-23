@@ -1,32 +1,9 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-23T14:16:44.953Z",
+  "generatedAt": "2026-12-23T23:24:01.095Z",
   "rulesVersion": "2026-12-01.1",
   "timeZone": "Europe/Ljubljana",
   "bookClubs": [
-    {
-      "id": "bralni-klub-knjige-in-filmi-take-majhne-stvari",
-      "title": "Bralni klub Knjige in filmi: Take majhne stvari",
-      "groupName": "Bralni klub Knjige in filmi",
-      "bookTitle": "Take majhne stvari",
-      "bookAuthor": null,
-      "bookConfidence": "title",
-      "library": "Knjižnica Prežihov Voranc",
-      "room": null,
-      "date": "2026-12-23",
-      "time": "18:00",
-      "endTime": "19:30",
-      "start": "2026-12-23T17:00:00.000Z",
-      "facilitator": null,
-      "registration": null,
-      "url": "https://www.mklj.si/dogodek/bralni-klub-knjige-in-filmi-take-majhne-stvari/",
-      "source": "Mestna knjižnica Ljubljana",
-      "startTime": "18:00",
-      "venue": "Knjižnica Prežihov Voranc",
-      "bookKey": "take majhne stvari|",
-      "firstSeenAt": "2026-12-04T14:04:29.717Z",
-      "bookAnnouncedAt": "2026-12-04T14:04:29.717Z"
-    },
     {
       "id": "domacica-dohtar-in-povodni-moz",
       "title": "Domačica. Dohtar in povodni mož",
