@@ -24,6 +24,26 @@
       "series": "December v Ljubljani"
     },
     {
+      "id": "c3cf3c80902c18b9",
+      "title": "Slaba družba + Božiček ima modre oči",
+      "description": "",
+      "start": "2026-12-24T16:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Slovenska kinoteka · Dvorana Silvana Furlana",
+      "address": "Miklošičeva cesta 28, Ljubljana",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "creative",
+      "source": "Slovenska kinoteka",
+      "sourceUrl": "https://kinoteka.si/spored/",
+      "url": "https://kinoteka.si/projekcija/slaba-druzba-bozicek-ima-modre-oci/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": "Distribucija Kinoteka Kinotečna voščilnica"
+    },
+    {
       "id": "bfc38463998c47ec",
       "title": "Pepel in Kri",
       "description": "Novi trg · Pepel in Kri",
@@ -304,6 +324,66 @@
       "series": "December v Ljubljani"
     },
     {
+      "id": "df2c252711d80ec2",
+      "title": "Zima za refleksijo: pisanje pisma sebi čez tri leta",
+      "description": "Tudi v zadnjem tednu decembra v Mladih zmajih Črnuče nadaljujemo z Zimo za refleksijo – ustvarjalnimi dejavnostmi, ki združujejo vizualno in besedno ustvarjanje z refleksijo o sebi, svojih perspektivah in zunanjih dogodkih! Potekala bo še zadnja izmed štirih organiziranih…",
+      "start": "2026-12-28T12:00:00.000Z",
+      "end": "2026-12-28T17:00:00.000Z",
+      "allDay": false,
+      "venue": "Mladi zmaji · Črnuče",
+      "address": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "creative",
+      "source": "Mladi zmaji",
+      "sourceUrl": "https://mladizmaji.si/program/",
+      "url": "https://mladizmaji.si/program/zima-za-refleksijo-pisanje-pisma-sebi-cez-tri-leta/?id=1-1",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
+    },
+    {
+      "id": "bcb17bc22366b01d",
+      "title": "Pimp up ramen",
+      "description": "Na našem kuharskem druženju bomo ramen, kupljen v trgovini s par enostavnimi in poceni koraki popeljali na nov nivo, ki ni samo okusen ampak tudi nasiten. Naredili bomo več verzij ‘pimp up’ ramna, navdih pa bomo jemali v raznolikih azijskih kuhinjah. Dogodek je namenjen mladim…",
+      "start": "2026-12-28T13:00:00.000Z",
+      "end": "2026-12-28T16:00:00.000Z",
+      "allDay": false,
+      "venue": "Mladi zmaji · Bežigrad",
+      "address": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "culinary",
+      "source": "Mladi zmaji",
+      "sourceUrl": "https://mladizmaji.si/program/",
+      "url": "https://mladizmaji.si/program/pimp-up-ramen/?id=1-1",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
+    },
+    {
+      "id": "68fc66a0fe029d19",
+      "title": "Praznični pečeni petki",
+      "description": "Vabljeni na Pečene petke, kjer bomo v seriji prazničnih kuharskih delavnic pripravljali različne sladke pekovske izdelke, vse od palačink do piškotov in še marsičesa. Naj te ime ne zmede, saj naše sladko druženje ne bo omejeno le na petke in bodo delavnice potekale skozi ves…",
+      "start": "2026-12-28T15:00:00.000Z",
+      "end": "2026-12-28T17:00:00.000Z",
+      "allDay": false,
+      "venue": "Mladi zmaji · Polje",
+      "address": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "culinary",
+      "source": "Mladi zmaji",
+      "sourceUrl": "https://mladizmaji.si/program/",
+      "url": "https://mladizmaji.si/program/praznicni-peceni-petki/?id=4-1",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
+    },
+    {
       "id": "bd0799dbb6d23dda",
       "title": "Flirrt, Fehtarji",
       "description": "Kongresni trg · Flirrt, Fehtarji",
@@ -364,6 +444,26 @@
       "series": null
     },
     {
+      "id": "8f34af57df8751bd",
+      "title": "Zima za refleksijo: pisanje pisma sebi čez tri leta",
+      "description": "Tudi v zadnjem tednu decembra v Mladih zmajih Črnuče nadaljujemo z Zimo za refleksijo – ustvarjalnimi dejavnostmi, ki združujejo vizualno in besedno ustvarjanje z refleksijo o sebi, svojih perspektivah in zunanjih dogodkih! Potekala bo še zadnja izmed štirih organiziranih…",
+      "start": "2026-12-29T12:00:00.000Z",
+      "end": "2026-12-29T17:00:00.000Z",
+      "allDay": false,
+      "venue": "Mladi zmaji · Črnuče",
+      "address": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "creative",
+      "source": "Mladi zmaji",
+      "sourceUrl": "https://mladizmaji.si/program/",
+      "url": "https://mladizmaji.si/program/zima-za-refleksijo-pisanje-pisma-sebi-cez-tri-leta/?id=2-1",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
+    },
+    {
       "id": "47e02272a9db29a2",
       "title": "Go: miselna igra – Go zveza Slovenije",
       "description": "",
@@ -390,6 +490,26 @@
           "Starejši"
         ]
       }
+    },
+    {
+      "id": "fa82ef8477ff6e02",
+      "title": "Radijski šov",
+      "description": "",
+      "start": "2026-12-29T16:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Slovenska kinoteka · Dvorana Silvana Furlana",
+      "address": "Miklošičeva cesta 28, Ljubljana",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "creative",
+      "source": "Slovenska kinoteka",
+      "sourceUrl": "https://kinoteka.si/spored/",
+      "url": "https://kinoteka.si/projekcija/radijski-sov/",
+      "registrationUrl": null,
+      "specialId": "5b876c3b6405",
+      "series": "Kinotečna voščilnica"
     },
     {
       "id": "d91f04599483c3b3",
@@ -452,6 +572,26 @@
       "series": "December v Ljubljani"
     },
     {
+      "id": "4e527cb65e98a995",
+      "title": "Sanjske punce",
+      "description": "",
+      "start": "2026-12-29T18:30:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Slovenska kinoteka · Dvorana Silvana Furlana",
+      "address": "Miklošičeva cesta 28, Ljubljana",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "creative",
+      "source": "Slovenska kinoteka",
+      "sourceUrl": "https://kinoteka.si/spored/",
+      "url": "https://kinoteka.si/projekcija/sanjske-punce/",
+      "registrationUrl": null,
+      "specialId": "5b876c3b6405",
+      "series": "Kinotečna voščilnica"
+    },
+    {
       "id": "d4523e0d372b607a",
       "title": "single bells @ poppy",
       "description": "",
@@ -491,6 +631,106 @@
       "registrationUrl": null,
       "specialId": "december-v-ljubljani",
       "series": "December v Ljubljani"
+    },
+    {
+      "id": "e2d87217fc5be091",
+      "title": "Prednovoletno praznovanje: peka piškotov, postaja za kakav in pisanje pisma sebi čez tri leta",
+      "description": "Novoletni čas si lahko nekoliko podaljšaš in doživiš tudi v Mladih Zmajih Črnuče! V sredo, 30. decembra, bomo novo leto praznovali s tremi aktivnostmi: peko piškotov (14.00–17.00) postajo za kakav (13.00–18.00) pisanjem pisma sebi čez tri leta (13.00–18.00) Lahko prideš na…",
+      "start": "2026-12-30T12:00:00.000Z",
+      "end": "2026-12-30T17:00:00.000Z",
+      "allDay": false,
+      "venue": "Mladi zmaji · Črnuče",
+      "address": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "culinary",
+      "source": "Mladi zmaji",
+      "sourceUrl": "https://mladizmaji.si/program/",
+      "url": "https://mladizmaji.si/program/prednovoletno-praznovanje-peka-piskotov-postaja-za-kakav-in-pisanje-pisma-sebi-cez-tri-leta/?id=1-1",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
+    },
+    {
+      "id": "c7d4147c3b093396",
+      "title": "Zima za refleksijo: pisanje pisma sebi čez tri leta",
+      "description": "Tudi v zadnjem tednu decembra v Mladih zmajih Črnuče nadaljujemo z Zimo za refleksijo – ustvarjalnimi dejavnostmi, ki združujejo vizualno in besedno ustvarjanje z refleksijo o sebi, svojih perspektivah in zunanjih dogodkih! Potekala bo še zadnja izmed štirih organiziranih…",
+      "start": "2026-12-30T12:00:00.000Z",
+      "end": "2026-12-30T17:00:00.000Z",
+      "allDay": false,
+      "venue": "Mladi zmaji · Črnuče",
+      "address": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "creative",
+      "source": "Mladi zmaji",
+      "sourceUrl": "https://mladizmaji.si/program/",
+      "url": "https://mladizmaji.si/program/zima-za-refleksijo-pisanje-pisma-sebi-cez-tri-leta/?id=3-1",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
+    },
+    {
+      "id": "8bd60865d7191af4",
+      "title": "Skuham te, pojem te",
+      "description": "Skuham te, pojem te je serija sredinih kuharskih delavnic za mlade med 10 in 29 let, kjer preizkušamo nove recepte, recikliramo stare in se učimo, kako smiselno uporabiti sestavine v kuhinji. Naš navdih bodo predvsem jesenske barve in živila. Vabljeni!",
+      "start": "2026-12-30T14:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Mladi zmaji · Bežigrad",
+      "address": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "culinary",
+      "source": "Mladi zmaji",
+      "sourceUrl": "https://mladizmaji.si/program/",
+      "url": "https://mladizmaji.si/program/skuham-te-pojem-te/?id=5-1",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
+    },
+    {
+      "id": "4f72a4a01f705e43",
+      "title": "Praznični pečeni petki",
+      "description": "Vabljeni na Pečene petke, kjer bomo v seriji prazničnih kuharskih delavnic pripravljali različne sladke pekovske izdelke, vse od palačink do piškotov in še marsičesa. Naj te ime ne zmede, saj naše sladko druženje ne bo omejeno le na petke in bodo delavnice potekale skozi ves…",
+      "start": "2026-12-30T15:00:00.000Z",
+      "end": "2026-12-30T17:00:00.000Z",
+      "allDay": false,
+      "venue": "Mladi zmaji · Polje",
+      "address": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "culinary",
+      "source": "Mladi zmaji",
+      "sourceUrl": "https://mladizmaji.si/program/",
+      "url": "https://mladizmaji.si/program/praznicni-peceni-petki/?id=5-1",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
+    },
+    {
+      "id": "6985a7c94028e914",
+      "title": "Dekle na mostu",
+      "description": "",
+      "start": "2026-12-30T16:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Slovenska kinoteka · Dvorana Silvana Furlana",
+      "address": "Miklošičeva cesta 28, Ljubljana",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "creative",
+      "source": "Slovenska kinoteka",
+      "sourceUrl": "https://kinoteka.si/spored/",
+      "url": "https://kinoteka.si/projekcija/dekle-na-mostu/",
+      "registrationUrl": null,
+      "specialId": "5b876c3b6405",
+      "series": "Kinotečna voščilnica"
     },
     {
       "id": "d503c6aa1124b8c5",
@@ -533,6 +773,26 @@
       "series": "December v Ljubljani"
     },
     {
+      "id": "2476f4fddde215e2",
+      "title": "Ko sem bil mrtev",
+      "description": "",
+      "start": "2026-12-30T19:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Slovenska kinoteka · Dvorana Silvana Furlana",
+      "address": "Miklošičeva cesta 28, Ljubljana",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "creative",
+      "source": "Slovenska kinoteka",
+      "sourceUrl": "https://kinoteka.si/spored/",
+      "url": "https://kinoteka.si/projekcija/ko-sem-bil-mrtev/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": "Kinotečna voščilnica Kino-uho FriForma"
+    },
+    {
       "id": "1479c0ecd3267c47",
       "title": "Isimangaliso",
       "description": "Pripovedovalski koncert z Boštjanom Gombačem",
@@ -551,6 +811,26 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
+    },
+    {
+      "id": "2af6f151339a3659",
+      "title": "Štiri sobe",
+      "description": "",
+      "start": "2026-12-31T18:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Slovenska kinoteka · Dvorana Silvana Furlana",
+      "address": "Miklošičeva cesta 28, Ljubljana",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "creative",
+      "source": "Slovenska kinoteka",
+      "sourceUrl": "https://kinoteka.si/spored/",
+      "url": "https://kinoteka.si/projekcija/stiri-sobe/",
+      "registrationUrl": null,
+      "specialId": "5b876c3b6405",
+      "series": "Kinotečna voščilnica"
     },
     {
       "id": "aff26742dac0213d",
@@ -1026,6 +1306,26 @@
       }
     },
     {
+      "id": "f6a095a14c503876",
+      "title": "NAČRTUJ SVOJE 2027 - VISION BOARD",
+      "description": "NAČRTUJ SVOJE 2027 (VISION BOARD) Sanjaj pogumno. Načrtuj zavestno. Novo leto prinaša priložnost za nove začetke, sveže ideje in uresničevanje želja. A preden si zastavimo cilje, je pomembno, da si vzamemo trenutek zase in razmislimo, kaj si pravzaprav želimo. Si želiš v letu…",
+      "start": "2027-01-06T16:00:00.000Z",
+      "end": "2027-01-06T17:40:00.000Z",
+      "allDay": false,
+      "venue": "Mladi zmaji · Center",
+      "address": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "creative",
+      "source": "Mladi zmaji",
+      "sourceUrl": "https://mladizmaji.si/program/",
+      "url": "https://mladizmaji.si/program/nacrtuj-svoje-2027-vision-board/?id=1-1",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
+    },
+    {
       "id": "d6716228f1a1fd9e",
       "title": "Knjižna doživetja – Barbara Zavrl",
       "description": "Tudi v novem letu nadaljujemo s tradicijo bralnih srečanj. Prav vsako srečanje prinaša prijetno druženje in raziskovanje še neodkritih svetov. Zgodba iz romana Ostala bom tu opisuje dogajanje, ki je umeščeno v čas pred, med in po drugi svetovni vojni na Južnem Tirolskem.…",
@@ -1375,6 +1675,26 @@
       }
     },
     {
+      "id": "19a35470b323e201",
+      "title": "Ustvari si kapico",
+      "description": "Zima je pravi čas za darila, malo ustvarjanja in nekaj ročnega dela. Na delavnici bomo izdelovali prikupne kapice v različnih barvah in tipih volne. Delavnica je primerna za vse, ne glede na starost ali predhodne izkušnje. Ves potreben material za izdelavo kapic bo na voljo. S…",
+      "start": "2027-01-11T17:00:00.000Z",
+      "end": "2027-01-11T18:00:00.000Z",
+      "allDay": false,
+      "venue": "Mladi zmaji · Center",
+      "address": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "creative",
+      "source": "Mladi zmaji",
+      "sourceUrl": "https://mladizmaji.si/program/",
+      "url": "https://mladizmaji.si/program/ustvari-si-kapico/?id=2-1",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
+    },
+    {
       "id": "30d983670b40d2b8",
       "title": "Slike brez okvirjev – izbrane zgodbe iz Obsotelja in Zagorja",
       "description": "",
@@ -1653,6 +1973,26 @@
       }
     },
     {
+      "id": "6da711a99da6578a",
+      "title": "NAČRTUJ SVOJE 2027 - VISION BOARD",
+      "description": "NAČRTUJ SVOJE 2027 (VISION BOARD) Sanjaj pogumno. Načrtuj zavestno. Novo leto prinaša priložnost za nove začetke, sveže ideje in uresničevanje želja. A preden si zastavimo cilje, je pomembno, da si vzamemo trenutek zase in razmislimo, kaj si pravzaprav želimo. Si želiš v letu…",
+      "start": "2027-01-13T16:00:00.000Z",
+      "end": "2027-01-13T18:00:00.000Z",
+      "allDay": false,
+      "venue": "Mladi zmaji · Center",
+      "address": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "creative",
+      "source": "Mladi zmaji",
+      "sourceUrl": "https://mladizmaji.si/program/",
+      "url": "https://mladizmaji.si/program/nacrtuj-svoje-2027-vision-board/?id=2-1",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
+    },
+    {
       "id": "2a6583393ef28e6b",
       "title": "Knjižna kavarna: knjižni klub za mlade odrasle do 30 let – Jacqueline Harpman: Jaz, ki nikoli nisem poznala moških",
       "description": "Globoko pod zemljo je zaprtih štirideset žensk. Stražarji jih nenehno nadzorujejo, zagotavljajo jim hrano in zdravila. Najmlajša med njimi, ki je bila v ujetništvu rojena, hrepeni po svobodi. Nekega dne se sproži alarm. Stražarji pobegnejo, vrata se odprejo in ženske se…",
@@ -1824,30 +2164,24 @@
       "series": null
     },
     {
-      "id": "41270b4e413653ff",
-      "title": "Mongolija – Tjaša Kodela",
+      "id": "4c88afcbf0e38c2b",
+      "title": "Predavanje: Petdeset let umazanih zgodb",
       "description": "",
-      "start": "2027-01-14T18:00:00.000Z",
-      "end": "2027-01-14T19:00:00.000Z",
+      "start": "2027-01-14T17:00:00.000Z",
+      "end": null,
       "allDay": false,
-      "venue": "MKLJ · Knjižnica Šentvid",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
+      "venue": "Slovenska kinoteka · Dvorana Silvana Furlana",
+      "address": "Miklošičeva cesta 28, Ljubljana",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
       "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/mongolija-tjasa-kodela/",
+      "source": "Slovenska kinoteka",
+      "sourceUrl": "https://kinoteka.si/spored/",
+      "url": "https://kinoteka.si/projekcija/petdeset-let-umazanih-zgodb/",
       "registrationUrl": null,
       "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predavanje",
-        "audience": [
-          "Odrasli"
-        ]
-      }
+      "series": "Retrospektiva: Jean Eustache Kino Ekran"
     },
     {
       "id": "fe2897f38461239a",
@@ -1868,6 +2202,26 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
+    },
+    {
+      "id": "e35daf4e750437bd",
+      "title": "Umazana zgodba + Alixine fotografije",
+      "description": "",
+      "start": "2027-01-14T18:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Slovenska kinoteka · Dvorana Silvana Furlana",
+      "address": "Miklošičeva cesta 28, Ljubljana",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "creative",
+      "source": "Slovenska kinoteka",
+      "sourceUrl": "https://kinoteka.si/spored/",
+      "url": "https://kinoteka.si/projekcija/umazana-zgodba-alixine-fotografije/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": "Kino Ekran Retrospektiva: Jean Eustache"
     },
     {
       "id": "216959618a0d2a33",
@@ -1970,88 +2324,9 @@
       "series": null
     },
     {
-      "id": "40aa3026e0ae5dcf",
-      "title": "Merjenje krvnega tlaka in sladkorja – Center za krepitev zdravja, Enota Bežigrad",
-      "description": "",
-      "start": "2027-01-18T08:00:00.000Z",
-      "end": "2027-01-18T11:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Bežigrad, pritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/merjenje-krvnega-tlaka-in-sladkorja-center-za-krepitev-zdravja-enota-bezigrad-23/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Drugo",
-        "audience": [
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "0d6da3179e28536a",
-      "title": "Ustvarimo svoj namizni koledarček – Ružica Babič",
-      "description": "",
-      "start": "2027-01-18T15:00:00.000Z",
-      "end": "2027-01-18T17:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, podpritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/ustvarimo-svoj-namizni-koledarcek-ruzica-babic/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "ab8db6088e791def",
-      "title": "Angleška konverzacija",
-      "description": "",
-      "start": "2027-01-18T16:00:00.000Z",
-      "end": "2027-01-18T17:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Prežihov Voranc",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/angleska-konverzacija-22/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
       "id": "68eae73d665344e8",
       "title": "Vsaka zgodba šteje – izbrana srečanja z Mirelo Smajić",
-      "description": "",
+      "description": "Vabljene na prijetna mesečna srečanja za ženske priseljenke, kjer bomo ob čaju ali kavi spoznavale druga drugo, ustvarjale varen prostor zaupanja ter si izmenjevale zgodbe, besede, recepte, običaje in spomine. Po navdihu bomo tudi pisale, se pogovarjale, druga drugo spodbujale…",
       "start": "2027-01-18T16:00:00.000Z",
       "end": "2027-01-18T17:30:00.000Z",
       "allDay": false,
@@ -2070,86 +2345,7 @@
       "tags": {
         "type": "Drugo",
         "audience": [
-          "Odrasli",
           "Tujci"
-        ]
-      }
-    },
-    {
-      "id": "bf401f0a611ba5d7",
-      "title": "(Z)Beremo se na Igu! – Knjižni klub z Ivo L. Novak",
-      "description": "",
-      "start": "2027-01-18T17:00:00.000Z",
-      "end": "2027-01-18T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Ig",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "bookclubs",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/zberemo-se-na-igu-knjizni-klub-z-ivo-l-novak-4/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Bralna skupina",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "eb71a4df6dcc5a9f",
-      "title": "Italijanski literarni krožek – La solitudine dei numeri primi",
-      "description": "Na januarskem srečanju se bomo pogovarjali o romanu La solitudine dei numeri primi italijanskega pisatelja Paola Giordana. Roman je bil leta 2008 najbolj brana knjiga v Italiji, istega leta pa je prejel nagradi Strega in Campiello. Z intimnim in melanholičnim slogom avtor…",
-      "start": "2027-01-18T17:00:00.000Z",
-      "end": "2027-01-18T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Šiška – 1. nadstropje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "bookclubs",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/italijanski-literarni-krozek-la-solitudine-dei-numeri-primi/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Bralna skupina",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "d95111fff0b11737",
-      "title": "Življenjska popotovanja",
-      "description": "",
-      "start": "2027-01-18T17:00:00.000Z",
-      "end": "2027-01-18T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Jožeta Mazovca",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/zivljenjska-popotovanja-9/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Pogovor",
-        "audience": [
-          "Odrasli"
         ]
       }
     },
@@ -2174,64 +2370,9 @@
       "series": null
     },
     {
-      "id": "d736f3bc45ef282e",
-      "title": "Jezikovna kavarna – srečanja za priseljence",
-      "description": "",
-      "start": "2027-01-19T10:00:00.000Z",
-      "end": "2027-01-19T11:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, podpritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/jezikovna-kavarna-srecanja-za-priseljence-5/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Pogovor",
-        "audience": [
-          "Odrasli",
-          "Tujci"
-        ]
-      }
-    },
-    {
-      "id": "d6106f4e6b77c6b3",
-      "title": "Go: miselna igra – Go zveza Slovenije",
-      "description": "",
-      "start": "2027-01-19T16:00:00.000Z",
-      "end": "2027-01-19T18:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/go-miselna-igra-go-zveza-slovenije/2027-01-19/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Mladi",
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
       "id": "ec6e5e0c63cf47e3",
       "title": "Naredi si sam: Nakit iz papirja",
-      "description": "",
+      "description": "Na ustvarjalni delavnici bomo s poslikavo papirnatih trakov ustvarjali prav poseben nakit za vse priložnosti in okuse. Delavnico vodi Simon Drofelnik.",
       "start": "2027-01-19T16:00:00.000Z",
       "end": "2027-01-19T17:30:00.000Z",
       "allDay": false,
@@ -2244,120 +2385,13 @@
       "source": "Mestna knjižnica Ljubljana",
       "sourceUrl": "https://www.mklj.si/dogodki/",
       "url": "https://www.mklj.si/dogodek/naredi-si-sam-nakit-iz-papirja/",
-      "registrationUrl": null,
+      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20270119T170000/20270119T183000&text=Naredi%20si%20sam%3A%20Nakit%20iz%20papirja&details=Na+ustvarjalni+delavnici+bomo+s+poslikavo+papirnatih+trakov+ustvarjali+prav+poseben+nakit+za+vse+prilo%C5%BEnosti+in+okuse.+Delavnico+vodi+Simon+Drofelnik.%0D%0A%0D%0AVabljeni+mladi+od+15.+leta+dalje%21%0D%0A%0D%0A%C5%A0tevilo+mest+je+omejeno.+%2810%29%0D%0A%0D%0APrijave+sprejemamo%3A%0D%0A%3Cul%3E%0D%0A+%09%3Cli%3Eosebno+v+Knji%C5%BEnici+Polje%2C%3C%2Fli%3E%0D%0A+%09%3Cli%3Epo+telefonu+01+308+54+10+in%3C%2Fli%3E%0D%0A+%09%3Cli%3Eprek+elektronske+po%C5%A1te%3A+%3Ca+href%3D%22mailto%3Apolje%40mklj.si%22%3Epolje%40mklj.si%3C%2Fa%3E%3C%2Fli%3E%0D%0A%3C%2Ful%3E&location=Knji%C5%BEnica%20Polje&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
       "specialId": null,
       "series": null,
       "tags": {
         "type": "Delavnica",
         "audience": [
-          "Mladi",
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "03dff01437908339",
-      "title": "Šah v knjižnici",
-      "description": "",
-      "start": "2027-01-19T16:00:00.000Z",
-      "end": "2027-01-19T17:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Fužine",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/sah-v-knjiznici-44/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Mladi",
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "fc4b0eb0cb89aec8",
-      "title": "Blizu, a vsaka svoja – o odnosu med mamo in odraslo hčerko – Kaja Polak, Društvo UP",
-      "description": "",
-      "start": "2027-01-19T17:00:00.000Z",
-      "end": "2027-01-19T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, 3. nadstropje, dvorana",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/blizu-a-vsaka-svoja-o-odnosu-med-mamo-in-odraslo-hcerko-kaja-polak-drustvo-up-2/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predavanje",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "b732ee35a108c8d3",
-      "title": "Bolgarija: od gorskih samostanov do obale Črnega morja",
-      "description": "",
-      "start": "2027-01-19T17:00:00.000Z",
-      "end": "2027-01-19T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Grba",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/bolgarija-od-gorskih-samostanov-do-obale-crnega-morja-2/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predavanje",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "5c96a57c67a0fc72",
-      "title": "Kožev popcorn: Gaslight",
-      "description": "Vsak tretji torek v mesecu ste vabljeni na pogovor s knjižničarji o izbranem filmu v prijetnem vzdušju Mediateke v Knjižnici Otona Župančiča. Na srečanjih se bomo pogovarjali o izbranem filmu iz mediatečne zbirke Mestne Knjižnice Ljubljana. Na januarskem srečanju bomo govorili…",
-      "start": "2027-01-19T17:00:00.000Z",
-      "end": "2027-01-19T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, podpritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/kozev-popcorn-gaslight/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20270119T180000/20270119T193000&text=Ko%C5%BEev%20popcorn%3A%20Gaslight&details=Vsak+tretji+torek+v+mesecu+ste+vabljeni+na+pogovor+s+knji%C5%BEni%C4%8Darji+o+izbranem+filmu+v+prijetnem+vzdu%C5%A1ju+Mediateke+v+Knji%C5%BEnici+Otona+%C5%BDupan%C4%8Di%C4%8Da.+Na+sre%C4%8Danjih+se+bomo+pogovarjali+o+izbranem+filmu+iz+mediate%C4%8Dne+zbirke+Mestne+Knji%C5%BEnice+Ljubljana.+Na+januarskem+sre%C4%8Danju+bomo+govorili+o+filmu+%3Ca+href%3D%22https%3A%2F%2Fplus.cobiss.net%2Fcobiss%2Fsi%2Fsl%2Fdata%2Fcobib%2F13025337%2Fmkl%22+target%3D%22_blank%22+rel%3D%22noopener%22%3EGaslight+%28Plinska+lu%C4%8D%29%3C%2Fa%3E+re%C5%BEiserja+Georgea+Cukorja.+Paulo+Alquist+po+smrti+tete+po%C5%A1ljejo+na+%C5%A1tudij+v+Italijo.+Tam+se+zaljubi+v+o%C4%8Darljivega+Gregoryja+Antona.+Ko+se+skupaj+vrneta+v+London+v+hi%C5%A1o+njene+tete%2C+Paula+za%C4%8Dne+opa%C5%BEati+nenavadne+dogodke.+Medtem+ko+se+bori%2C+da+bi+ohranila+zdravo+pamet%2C+postajajo+nameni+Paulinega+novega+mo%C5%BEa+vse+bolj+vpra%C5%A1ljivi.%0D%0A%0D%0AVabljeni+vsi+ljubitelji+filmov%2C+stari+med+18+in+35+let%2C+ki+bi+%C5%BEeleli+svoje+do%C5%BEivetje+in+mnenje+deliti+z+drugimi.+Pred+udele%C5%BEbo+si+film+poglejte.+Prijave+na+sre%C4%8Danje+zbiramo+na%3A+%3Ca+href%3D%22mailto%3Akoz.popcorn%40mklj.si%22%3Ekoz.popcorn%40%3C%2Fa%3E+%28Oglejte+si+celoten+opis+dogodek+tukaj%3A+https%3A%2F%2Fwww.mklj.si%2Fdogodek%2Fkozev-popcorn-gaslight%2F%29&location=Knji%C5%BEnica%20Otona%20%C5%BDupan%C4%8Di%C4%8Da,%20podpritli%C4%8Dje&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Pogovor",
-        "audience": [
-          "Mladi",
-          "Odrasli"
+          "Mladi"
         ]
       }
     },
@@ -2380,59 +2414,6 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
-    },
-    {
-      "id": "2cb10b59ceadcc32",
-      "title": "Tarok v knjižnici",
-      "description": "",
-      "start": "2027-01-19T17:00:00.000Z",
-      "end": "2027-01-19T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Fužine",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/tarok-v-knjiznici-40/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Mladi",
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "030c9d61d519c57f",
-      "title": "V iskanju severnega sija: Islandija – Aleš Žnidaršič",
-      "description": "",
-      "start": "2027-01-19T17:00:00.000Z",
-      "end": "2027-01-19T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Jurij Vega",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/v-iskanju-severnega-sija-islandija-ales-znidarsic/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predavanje",
-        "audience": [
-          "Odrasli"
-        ]
-      }
     },
     {
       "id": "3275bbc5b1aa8161",
@@ -2495,111 +2476,6 @@
       "series": null
     },
     {
-      "id": "8c6a53d25f60c20a",
-      "title": "(P)osebne zgodbe – Zdenka Mihelič",
-      "description": "",
-      "start": "2027-01-20T17:00:00.000Z",
-      "end": "2027-01-20T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, 3. nadstropje, dvorana",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/posebne-zgodbe-zdenka-mihelic/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Pogovor",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "19e22c76290677fa",
-      "title": "Irak – Brina Sotenšek",
-      "description": "",
-      "start": "2027-01-20T17:00:00.000Z",
-      "end": "2027-01-20T18:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Polje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/irak-brina-sotensek-3/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predavanje",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "730713a554c63652",
-      "title": "Knjižni klub. Apeirogon",
-      "description": "Beremo, da bi bolje videli svet in sebe v njem. Družimo se, da bi skupaj brali, se pogovarjali in spoznavali druge. Tokrat se bomo pogovarjali o romanu Apeirogon Columa McCanna, »ki ga zaradi značilne gradnje in vsebinske pestrosti označujejo kot hibridnega. Avtor povezuje…",
-      "start": "2027-01-20T17:00:00.000Z",
-      "end": "2027-01-20T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Šiška – 1. nadstropje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "bookclubs",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/knjizni-klub-apeirogon/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Bralna skupina",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "0f0896c7fd60f9eb",
-      "title": "Zdrava hrbtenica in boljše počutje",
-      "description": "",
-      "start": "2027-01-20T17:00:00.000Z",
-      "end": "2027-01-20T18:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Jožeta Mazovca",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/zdrava-hrbtenica-in-boljse-pocutje/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
       "id": "b23ebfef384a074d",
       "title": "Kritični kabaret: Andrej Nikolaidis",
       "description": "Moderira: Srećko Horvat",
@@ -2618,86 +2494,6 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
-    },
-    {
-      "id": "3d41a824fcfe1403",
-      "title": "Strip akademija. Kako brati superjunake in zakaj? – Pia Nikolič",
-      "description": "",
-      "start": "2027-01-21T07:00:00.000Z",
-      "end": "2027-01-21T16:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Šiška – 1. nadstropje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/strip-akademija-kako-brati-superjunake-in-zakaj-pia-nikolic/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predavanje",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "9404e9d0b029fd0c",
-      "title": "Kinološka urica. Sprejeti, izpustiti in živeti naprej",
-      "description": "",
-      "start": "2027-01-21T16:00:00.000Z",
-      "end": "2027-01-21T17:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Šiška – 1. nadstropje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/kinoloska-urica-sprejeti-izpustiti-in-ziveti-naprej-2/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Družine",
-          "Odrasli",
-          "Otroci"
-        ]
-      }
-    },
-    {
-      "id": "e69baace19af2a9e",
-      "title": "Več kot kalorije: zakaj se telesna masa spreminja – Center za krepitev zdravja, Ajda Švab",
-      "description": "",
-      "start": "2027-01-21T16:00:00.000Z",
-      "end": "2027-01-21T17:15:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Bežigrad",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/vec-kot-kalorije-zakaj-se-telesna-masa-spreminja-center-za-krepitev-zdravja-ajda-svab/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predavanje",
-        "audience": [
-          "Odrasli"
-        ]
-      }
     },
     {
       "id": "2c80575b048c760a",
@@ -2740,58 +2536,6 @@
       "series": null
     },
     {
-      "id": "7b18f1dd99b27cb8",
-      "title": "Z energijo skozi vsakdan – Katja Simić",
-      "description": "",
-      "start": "2027-01-21T18:00:00.000Z",
-      "end": "2027-01-21T19:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Rog",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/z-energijo-skozi-vsakdan-katja-simic/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predavanje",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "568064ddb834cf60",
-      "title": "Skrita Indonezija: Sumba & Sulawesi – Matjaž Corel",
-      "description": "",
-      "start": "2027-01-21T18:30:00.000Z",
-      "end": "2027-01-21T19:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Gameljne",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/skrita-indonezija-sumba-sulawesi-matjaz-corel/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predavanje",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
       "id": "473fb905f38efe58",
       "title": "THE CANYON OBSERVER: Objekt",
       "description": "koncert ob izidu albuma — Domači vladarji avantgardnega trušča The Canyon Observer nam bodo predstavili povsem novo ploščo Objekt, zopet plod sodelovanja z razširjenim sestavom glasbenikov in glasbil. Tokrat tudi s flavto.",
@@ -2810,138 +2554,6 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
-    },
-    {
-      "id": "70baa75251167649",
-      "title": "Jezikovna kavarna: pogovori v slovenskem jeziku",
-      "description": "",
-      "start": "2027-01-22T10:00:00.000Z",
-      "end": "2027-01-22T11:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Prežihov Voranc",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/jezikovna-kavarna-pogovori-v-slovenskem-jeziku-31/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Pogovor",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "526ca1675d099dd1",
-      "title": "Angleška bralna čajanka – Špela Jurak",
-      "description": "",
-      "start": "2027-01-22T16:00:00.000Z",
-      "end": "2027-01-22T17:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Bežigrad, podpritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/angleska-bralna-cajanka-spela-jurak-29/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli",
-          "Tujci"
-        ]
-      }
-    },
-    {
-      "id": "fedd05f057aea607",
-      "title": "Angleški bralno-debatni krožek – Florence Knapp: The Names",
-      "description": "Oktobra 1987, po silovitem neurju, se Cora s hčerko Maio odpravi prijavit rojstvo sina. Mož Gordon, ugleden zdravnik, za zaprtimi vrati pa nasilnež, pričakuje, da bo deček dobil njegovo ime. Maia bi bratca imenovala Bear, Cori je ljubše ime Julian. Roman v treh vzporednih…",
-      "start": "2027-01-22T16:00:00.000Z",
-      "end": "2027-01-22T17:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, 3. nadstropje, dvorana",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "bookclubs",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/angleski-bralno-debatni-krozek-florence-knapp-the-names/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20270122T170000/20270122T183000&text=Angle%C5%A1ki%20bralno-debatni%20kro%C5%BEek%20%E2%80%93%20Florence%20Knapp%3A%20The%20Names&details=Oktobra+1987%2C+po+silovitem+neurju%2C+se+Cora+s+h%C4%8Derko+Maio+odpravi+prijavit+rojstvo+sina.+Mo%C5%BE+Gordon%2C+ugleden+zdravnik%2C+za+zaprtimi+vrati+pa+nasilne%C5%BE%2C+pri%C4%8Dakuje%2C+da+bo+de%C4%8Dek+dobil+njegovo+ime.+Maia+bi+bratca+imenovala+Bear%2C+Cori+je+ljub%C5%A1e+ime+Julian.+Roman+v+treh+vzporednih+zgodbah%2C+ki+jih+spremljamo+v+sedemletnih+presledkih%2C+razkriva%2C+kako+se+lahko+ob+vsaki+od+treh+izbir+razplete+%C5%BEivljenje+de%C4%8Dka+in+njegove+dru%C5%BEine.+Pretresljiv%2C+a+z+upanjem+pre%C5%BEet+prvenec+odpira+vpra%C5%A1anja+o+identiteti%2C+usodi%2C+dru%C5%BEinskem+nasilju+in+mo%C4%8Di+ene+same+odlo%C4%8Ditve.%0D%0A%0D%0ASre%C4%8Danje+vodi+%3Cstrong%3EUr%C5%A1ka+Pintar%3C%2Fstrong%3E.&location=Knji%C5%BEnica%20Otona%20%C5%BDupan%C4%8Di%C4%8Da,%203.%20nadstropje,%20dvorana&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Bralna skupina",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "19948b2636108f4b",
-      "title": "Praktičen uvod v svet digitalnega branja za vsakogar: uporaba e-bralnika in poslušanje zvočnih knjig",
-      "description": "",
-      "start": "2027-01-22T16:00:00.000Z",
-      "end": "2027-01-22T17:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Polje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/prakticen-uvod-v-svet-digitalnega-branja-za-vsakogar-uporaba-e-bralnika-in-poslusanje-zvocnih-knjig/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "12926cbcc146c3e9",
-      "title": "Magija vsakodnevnega življenja. Hitri tečaj ustvarjalnosti – Luka Fekonja",
-      "description": "",
-      "start": "2027-01-22T16:30:00.000Z",
-      "end": "2027-01-22T18:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Šiška – 1. nadstropje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/magija-vsakodnevnega-zivljenja-hitri-tecaj-ustvarjalnosti-luka-fekonja/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predavanje",
-        "audience": [
-          "Odrasli"
-        ]
-      }
     },
     {
       "id": "2f3c507c5d37f5ed",
@@ -3064,113 +2676,6 @@
       "series": null
     },
     {
-      "id": "a0352b9dafa2eca5",
-      "title": "Akvarel – Tetyana Donets",
-      "description": "",
-      "start": "2027-01-25T15:00:00.000Z",
-      "end": "2027-01-25T17:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, podpritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "creative",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/akvarel-tetyana-donets-4/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Mladi",
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "4c4e35568338536d",
-      "title": "Moja vizija – Saša Hiti in Špela Jurak",
-      "description": "",
-      "start": "2027-01-25T16:00:00.000Z",
-      "end": "2027-01-25T17:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Bežigrad",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/moja-vizija-sasa-hiti-in-spela-jurak/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "3f7f19e65130c5e4",
-      "title": "Nemški pogovorni klub: Besede brez meja",
-      "description": "",
-      "start": "2027-01-25T17:00:00.000Z",
-      "end": "2027-01-25T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Polje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/nemski-pogovorni-klub-besede-brez-meja/2027-01-25/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "325d7b8d20ca99bd",
-      "title": "Tople dlani za zimske dni – Mateja Letnar",
-      "description": "",
-      "start": "2027-01-25T17:00:00.000Z",
-      "end": "2027-01-25T18:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Vodice",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/tople-dlani-za-zimske-dni-mateja-letnar/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
       "id": "d6c64c158a8e5647",
       "title": "Irena Svetek: pogovor ob izidu romana Hiša iz perja",
       "description": "",
@@ -3189,113 +2694,6 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
-    },
-    {
-      "id": "3ac37fa526556a50",
-      "title": "Go: miselna igra – Go zveza Slovenije",
-      "description": "",
-      "start": "2027-01-26T16:00:00.000Z",
-      "end": "2027-01-26T18:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/go-miselna-igra-go-zveza-slovenije/2027-01-26/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Mladi",
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "723a54724e43cfe0",
-      "title": "Kalifornija, od samovozečih avtomobilov do čudovitih narodnih parkov – Nejc Pančur",
-      "description": "",
-      "start": "2027-01-26T17:00:00.000Z",
-      "end": "2027-01-26T18:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Vodice",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/kalifornija-od-samovozecih-avtomobilov-do-cudovitih-narodnih-parkov-nejc-pancur/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predavanje",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "a57eb7a5bad2d86d",
-      "title": "Nemški bralni krog za odrasle",
-      "description": "Vabljeni na srečanje Nemškega bralnega kroga za odrasle, kjer se mesečno srečujemo in prebiramo članke na različne teme. Če želite izpopolniti svoje znanje nemščine, se nam pridružite tudi vi. Krog je namenjen vsem, ki že imajo predznanje iz jezika. Za udeležbo so potrebne…",
-      "start": "2027-01-26T17:00:00.000Z",
-      "end": "2027-01-26T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Polje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "bookclubs",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/nemski-bralni-krog-za-odrasle-14/2027-01-26/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20270126T180000/20270126T193000&text=Nem%C5%A1ki%20bralni%20krog%20za%20odrasle&details=Vabljeni+na+sre%C4%8Danje+Nem%C5%A1kega+bralnega+kroga+za+odrasle%2C+kjer+se+mese%C4%8Dno+sre%C4%8Dujemo+in+prebiramo+%C4%8Dlanke+na+razli%C4%8Dne+teme.+%C4%8Ce+%C5%BEelite+izpopolniti+svoje+znanje+nem%C5%A1%C4%8Dine%2C+se+nam+pridru%C5%BEite+tudi+vi.+Krog+je+namenjen+vsem%2C+ki+%C5%BEe+imajo+predznanje+iz+jezika.%C2%A0Za+udele%C5%BEbo+so+potrebne+predhodne+prijave.%0D%0A%0D%0APrijave+in+informacije%3A%0D%0A-+po+telefonu%3A+01+30+85+410%0D%0A-+elektronska+po%C5%A1ta%3A+polje%40mklj.si&location=Knji%C5%BEnica%20Polje&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Bralna skupina",
-        "audience": [
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "5d173e76af17624f",
-      "title": "Bralna čajanka",
-      "description": "Dobrodošli na naši bralni čajanki. Tokrat bomo prebirali roman Majava tla pisateljice Claire Fuller.",
-      "start": "2027-01-26T18:00:00.000Z",
-      "end": "2027-01-26T20:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Grba",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "bookclubs",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/bralna-cajanka-43/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Bralna skupina",
-        "audience": [
-          "Odrasli"
-        ]
-      }
     },
     {
       "id": "6ac8ea2da740ea04",
@@ -3318,32 +2716,6 @@
       "series": null
     },
     {
-      "id": "daa338936538d8d8",
-      "title": "Albanija – Janez Mihovec",
-      "description": "",
-      "start": "2027-01-27T17:00:00.000Z",
-      "end": "2027-01-27T18:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Glinškova ploščad",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/albanija-janez-mihovec/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predavanje",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
       "id": "41f875c34da8c044",
       "title": "Delavnica Marka Pogačnika 2027",
       "description": "",
@@ -3362,32 +2734,6 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
-    },
-    {
-      "id": "a6e659f963cceed5",
-      "title": "Grenlandija – Brina Sotenšek",
-      "description": "",
-      "start": "2027-01-27T18:00:00.000Z",
-      "end": "2027-01-27T19:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Horjul",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/grenlandija-brina-sotensek-2/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predavanje",
-        "audience": [
-          "Odrasli"
-        ]
-      }
     },
     {
       "id": "e0f0cfd51ae7e70a",
@@ -3450,112 +2796,6 @@
       "series": null
     },
     {
-      "id": "ff357732cb4b6184",
-      "title": "Brati inu obstati – Olga Tokarczuk: Empuzij",
-      "description": "Med gosti Penziona za gospode v gorskem zdravilišču Görbesdorf v Šleziji se na jesen leta 1913 znajde tudi lvovski študent Mieczysław Wojnicz, ki pripotuje na zdravljenje tuberkuloze. Že ob prihodu naleti na nenavadno smrt. Kmalu se čudnemu vzdušju pridruži še namigovanje…",
-      "start": "2027-01-28T17:00:00.000Z",
-      "end": "2027-01-28T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · E-dogodek (splet)",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "bookclubs",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/brati-inu-obstati-spletna-bralna-skupina-olga-tokarczuk-empuzij/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Bralna skupina",
-        "audience": [
-          "Mladi",
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "aaf564354a93fc32",
-      "title": "Violina ali plezanje: vpliv plezanja na šolski uspeh otroka – Gregor Accetto Konstantinović",
-      "description": "",
-      "start": "2027-01-28T17:00:00.000Z",
-      "end": "2027-01-28T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, podpritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/violina-ali-plezanje-vpliv-plezanja-na-solski-uspeh-otroka-gregor-accetto-konstantinovic/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predavanje",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
-      "id": "4562f8f2da58a0a6",
-      "title": "Prišla bo pomlad – Marija Čeh in Barbara Zibelnik",
-      "description": "",
-      "start": "2027-01-28T17:30:00.000Z",
-      "end": "2027-01-28T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Bežigrad, podpritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/prisla-bo-pomlad-marija-ceh-in-barbara-zibelnik/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "586d1f4a72ddb594",
-      "title": "Gânduri în cuvinte / Misli v besedah – Laura Elena Bolfa Jamšek",
-      "description": "",
-      "start": "2027-01-28T18:00:00.000Z",
-      "end": "2027-01-28T19:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Šentvid",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/ganduri-in-cuvinte-misli-v-besedah-laura-elena-bolfa-jamsek/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predstavitev knjige",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
       "id": "2b100b01fbdf0e27",
       "title": "The Black Dahlia Murder, Fuming Mouth, Celestial Sanctuary",
       "description": "koncert — Leto 2027 bomo začeli z večerom vrhunskega melodičnega death metala. V Kino Šiška prihaja ameriška ekstremna metal institucija The Black Dahlia Murder, ena najvplivnejših in najbolj cenjenih zasedb sodobne death metal scene.",
@@ -3596,6 +2836,46 @@
       "series": null
     },
     {
+      "id": "0fec9bf7d0658653",
+      "title": "Okrogla miza: Vključevanje v profesionalno okolje",
+      "description": "",
+      "start": "2027-01-29T14:45:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Slovenska kinoteka · Dvorana Silvana Furlana",
+      "address": "Miklošičeva cesta 28, Ljubljana",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "reading",
+      "source": "Slovenska kinoteka",
+      "sourceUrl": "https://kinoteka.si/spored/",
+      "url": "https://kinoteka.si/projekcija/okrogla-miza-vkljucevanje-v-profesionalno-okolje/",
+      "registrationUrl": null,
+      "specialId": "8a2e4dc1d39d",
+      "series": "balKam"
+    },
+    {
+      "id": "e760ce53c48f77d0",
+      "title": "Okrogla miza: Pogoji za delo",
+      "description": "",
+      "start": "2027-01-29T16:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Slovenska kinoteka · Dvorana Silvana Furlana",
+      "address": "Miklošičeva cesta 28, Ljubljana",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "reading",
+      "source": "Slovenska kinoteka",
+      "sourceUrl": "https://kinoteka.si/spored/",
+      "url": "https://kinoteka.si/projekcija/okrogla-miza-pogoji-za-delo-2/",
+      "registrationUrl": null,
+      "specialId": "8a2e4dc1d39d",
+      "series": "balKam"
+    },
+    {
       "id": "a9a7dca672af2cab",
       "title": "BRKOVI",
       "description": "koncert — Zagrebška punk-folk-wellness atrakcija se januarja vrača v Kino Šiška!",
@@ -3634,6 +2914,26 @@
       "registrationUrl": "https://center-rog.si/prijava/",
       "specialId": "center-rog-seasonal",
       "series": null
+    },
+    {
+      "id": "62444d6b67a5735a",
+      "title": "Okrogla miza: O stanju in sistemu restavriranja filmske dediščine v regiji",
+      "description": "",
+      "start": "2027-01-30T14:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Slovenska kinoteka · Dvorana Silvana Furlana",
+      "address": "Miklošičeva cesta 28, Ljubljana",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "reading",
+      "source": "Slovenska kinoteka",
+      "sourceUrl": "https://kinoteka.si/spored/",
+      "url": "https://kinoteka.si/projekcija/okrogla-miza-o-stanju-in-sistemu-restavriranja-filmske-dediscine-v-regiji/",
+      "registrationUrl": null,
+      "specialId": "8a2e4dc1d39d",
+      "series": "balKam"
     },
     {
       "id": "814f4d4100eb4683",
@@ -3776,34 +3076,6 @@
       "series": null
     },
     {
-      "id": "d42b25ce0e243fe7",
-      "title": "Go: miselna igra – Go zveza Slovenije",
-      "description": "",
-      "start": "2027-02-02T16:00:00.000Z",
-      "end": "2027-02-02T18:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/go-miselna-igra-go-zveza-slovenije/2027-02-02/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Mladi",
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
       "id": "59dac4975f1e170c",
       "title": "Mihael Hrustelj in Bowrain",
       "description": "Dvojni solo koncert - Premierna predstavitev novih albumov",
@@ -3922,32 +3194,6 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
-    },
-    {
-      "id": "371c0d7ec73028bb",
-      "title": "Res(no) bereš? – Bernardo Atxaga: Harmonikarjev sin",
-      "description": "David, harmonikarjev sin, napiše v baskovskem jeziku knjigo o svojem otroštvu in odraščanju v imaginarni baskovski vasici Obaba. Ko izve, da je bil njegov oče med špansko državljansko vojno na strani frankistov, to povsem uniči njegove mladostne ideale, zato mu začne v vsem…",
-      "start": "2027-02-04T16:00:00.000Z",
-      "end": "2027-02-04T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, podpritličje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "bookclubs",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/resno-beres-bernardo-atxaga-harmonikarjev-sin/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Bralna skupina",
-        "audience": [
-          "Odrasli"
-        ]
-      }
     },
     {
       "id": "f51e860becafeef5",
@@ -4130,61 +3376,6 @@
       "series": null
     },
     {
-      "id": "39d5e8d166f6c67e",
-      "title": "Go: miselna igra – Go zveza Slovenije",
-      "description": "",
-      "start": "2027-02-09T16:00:00.000Z",
-      "end": "2027-02-09T18:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/go-miselna-igra-go-zveza-slovenije/2027-02-09/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Mladi",
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "87a169fa015e0e3d",
-      "title": "Nemški bralni krog za odrasle",
-      "description": "Vabljeni na srečanje Nemškega bralnega kroga za odrasle, kjer se mesečno srečujemo in prebiramo članke na različne teme. Če želite izpopolniti svoje znanje nemščine, se nam pridružite tudi vi. Krog je namenjen vsem, ki že imajo predznanje iz jezika. Za udeležbo so potrebne…",
-      "start": "2027-02-09T17:00:00.000Z",
-      "end": "2027-02-09T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Polje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "bookclubs",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/nemski-bralni-krog-za-odrasle-14/2027-02-09/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20270209T180000/20270209T193000&text=Nem%C5%A1ki%20bralni%20krog%20za%20odrasle&details=Vabljeni+na+sre%C4%8Danje+Nem%C5%A1kega+bralnega+kroga+za+odrasle%2C+kjer+se+mese%C4%8Dno+sre%C4%8Dujemo+in+prebiramo+%C4%8Dlanke+na+razli%C4%8Dne+teme.+%C4%8Ce+%C5%BEelite+izpopolniti+svoje+znanje+nem%C5%A1%C4%8Dine%2C+se+nam+pridru%C5%BEite+tudi+vi.+Krog+je+namenjen+vsem%2C+ki+%C5%BEe+imajo+predznanje+iz+jezika.%C2%A0Za+udele%C5%BEbo+so+potrebne+predhodne+prijave.%0D%0A%0D%0APrijave+in+informacije%3A%0D%0A-+po+telefonu%3A+01+30+85+410%0D%0A-+elektronska+po%C5%A1ta%3A+polje%40mklj.si&location=Knji%C5%BEnica%20Polje&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Bralna skupina",
-        "audience": [
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
       "id": "32eb126654eb5edd",
       "title": "Zvončki in trobentice",
       "description": "13. Festival slovenske jazzovske ustvarjalnosti",
@@ -4243,33 +3434,6 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
-    },
-    {
-      "id": "c99869d6b480aabb",
-      "title": "Bralna skupina Zalog",
-      "description": "",
-      "start": "2027-02-11T08:30:00.000Z",
-      "end": "2027-02-11T09:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Zalog",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "bookclubs",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/bralna-skupina-zalog-2/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Bralna skupina",
-        "audience": [
-          "Odrasli",
-          "Starejši"
-        ]
-      }
     },
     {
       "id": "69ecdec11d280615",
@@ -4394,7 +3558,7 @@
     {
       "id": "3daedc708a65cc76",
       "title": "Vsaka zgodba šteje – izbrana srečanja z Mirelo Smajić",
-      "description": "",
+      "description": "Vabljene na prijetna mesečna srečanja za ženske priseljenke, kjer bomo ob čaju ali kavi spoznavale druga drugo, ustvarjale varen prostor zaupanja ter si izmenjevale zgodbe, besede, recepte, običaje in spomine. Po navdihu bomo tudi pisale, se pogovarjale, druga drugo spodbujale…",
       "start": "2027-02-15T16:00:00.000Z",
       "end": "2027-02-15T17:30:00.000Z",
       "allDay": false,
@@ -4413,62 +3577,7 @@
       "tags": {
         "type": "Drugo",
         "audience": [
-          "Odrasli",
           "Tujci"
-        ]
-      }
-    },
-    {
-      "id": "7954c0a9843dfffe",
-      "title": "Go: miselna igra – Go zveza Slovenije",
-      "description": "",
-      "start": "2027-02-16T16:00:00.000Z",
-      "end": "2027-02-16T18:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/go-miselna-igra-go-zveza-slovenije/2027-02-16/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Mladi",
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "644d39010a34865b",
-      "title": "Knjiga spregovori, Virginia Woolf: Plovba na široko morje",
-      "description": "Prvi, leta 1915 objavljeni roman Virginie Woolf je ženski bildungsroman z jasnimi cilji: predstaviti nepredstavljena življenja žensk, raziskati odnose med spoloma in vlogo ženske v družbi. Kaj mladi ženski preostane, če se noče ali ne more odločiti za zakon? Rachel je junakinja…",
-      "start": "2027-02-16T17:00:00.000Z",
-      "end": "2027-02-16T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Prežihov Voranc",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "bookclubs",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/knjiga-spregovori-virginia-woolf-plovba-na-siroko-morje/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Bralna skupina",
-        "audience": [
-          "Odrasli"
         ]
       }
     },
@@ -4493,32 +3602,6 @@
       "series": null
     },
     {
-      "id": "f69a5b9a88a6ebc0",
-      "title": "Brati otroku II – mag. Tilka Jamnik in dr. Tina Bilban",
-      "description": "",
-      "start": "2027-02-17T09:00:00.000Z",
-      "end": "2027-02-17T12:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča, 3. nadstropje, dvorana",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/brati-otroku-2/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predavanje",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
       "id": "5115a20df19c0f0c",
       "title": "Javno vodstvo po razstavi Liza Hribar (1913–1996), kiparka z avtorico Barbaro Savenc",
       "description": "Ali je lahko mati tudi umetnica? Koliko ji sme pomeniti kiparstvo, če napoči vojna in predvsem povojno obdobje s svojo negotovostjo? Posameznikovo življenje odseva čas in njegove dogodke, kar še posebej velja za kiparko Lizo Hribar. Pridružite se nam na vodstvu po razstavi ter…",
@@ -4537,33 +3620,6 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
-    },
-    {
-      "id": "6cffd70c8b534e33",
-      "title": "Izštekani najstniki in starši, ki štekajo",
-      "description": "",
-      "start": "2027-02-17T17:00:00.000Z",
-      "end": "2027-02-17T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Polje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/izstekani-najstniki-in-starsi-ki-stekajo-3/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predavanje",
-        "audience": [
-          "Mladi (12-16)",
-          "Odrasli"
-        ]
-      }
     },
     {
       "id": "9d3cf1cddde87d87",
@@ -4746,32 +3802,6 @@
       "series": null
     },
     {
-      "id": "6c906bb06c8401ed",
-      "title": "Afganistan – Tadej Bolta",
-      "description": "",
-      "start": "2027-02-18T18:30:00.000Z",
-      "end": "2027-02-18T19:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Gameljne",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/afganistan-tadej-bolta-3/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Predavanje",
-        "audience": [
-          "Odrasli"
-        ]
-      }
-    },
-    {
       "id": "81a12839226f00f6",
       "title": "SMS 4: Doba tesnobe",
       "description": "Dirigentka: Natalija Ponomarčuk",
@@ -4790,32 +3820,6 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
-    },
-    {
-      "id": "556fa46a939f7497",
-      "title": "Jezikovna kavarna: pogovori v slovenskem jeziku",
-      "description": "",
-      "start": "2027-02-19T10:00:00.000Z",
-      "end": "2027-02-19T11:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Prežihov Voranc",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/jezikovna-kavarna-pogovori-v-slovenskem-jeziku-32/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Pogovor",
-        "audience": [
-          "Odrasli"
-        ]
-      }
     },
     {
       "id": "d04bd44c68046e5e",
@@ -4936,88 +3940,6 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
-    },
-    {
-      "id": "caa7a134bfd8dd19",
-      "title": "Nemški pogovorni klub: Besede brez meja",
-      "description": "",
-      "start": "2027-02-22T17:00:00.000Z",
-      "end": "2027-02-22T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Polje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/nemski-pogovorni-klub-besede-brez-meja/2027-02-22/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "467a41a3487b6436",
-      "title": "Go: miselna igra – Go zveza Slovenije",
-      "description": "",
-      "start": "2027-02-23T16:00:00.000Z",
-      "end": "2027-02-23T18:00:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Otona Župančiča",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "reading",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/go-miselna-igra-go-zveza-slovenije/2027-02-23/",
-      "registrationUrl": null,
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Delavnica",
-        "audience": [
-          "Mladi",
-          "Odrasli",
-          "Starejši"
-        ]
-      }
-    },
-    {
-      "id": "304f60278cd273c4",
-      "title": "Nemški bralni krog za odrasle",
-      "description": "Vabljeni na srečanje Nemškega bralnega kroga za odrasle, kjer se mesečno srečujemo in prebiramo članke na različne teme. Če želite izpopolniti svoje znanje nemščine, se nam pridružite tudi vi. Krog je namenjen vsem, ki že imajo predznanje iz jezika. Za udeležbo so potrebne…",
-      "start": "2027-02-23T17:00:00.000Z",
-      "end": "2027-02-23T18:30:00.000Z",
-      "allDay": false,
-      "venue": "MKLJ · Knjižnica Polje",
-      "address": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free (library)",
-      "category": "bookclubs",
-      "source": "Mestna knjižnica Ljubljana",
-      "sourceUrl": "https://www.mklj.si/dogodki/",
-      "url": "https://www.mklj.si/dogodek/nemski-bralni-krog-za-odrasle-14/2027-02-23/",
-      "registrationUrl": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20270223T180000/20270223T193000&text=Nem%C5%A1ki%20bralni%20krog%20za%20odrasle&details=Vabljeni+na+sre%C4%8Danje+Nem%C5%A1kega+bralnega+kroga+za+odrasle%2C+kjer+se+mese%C4%8Dno+sre%C4%8Dujemo+in+prebiramo+%C4%8Dlanke+na+razli%C4%8Dne+teme.+%C4%8Ce+%C5%BEelite+izpopolniti+svoje+znanje+nem%C5%A1%C4%8Dine%2C+se+nam+pridru%C5%BEite+tudi+vi.+Krog+je+namenjen+vsem%2C+ki+%C5%BEe+imajo+predznanje+iz+jezika.%C2%A0Za+udele%C5%BEbo+so+potrebne+predhodne+prijave.%0D%0A%0D%0APrijave+in+informacije%3A%0D%0A-+po+telefonu%3A+01+30+85+410%0D%0A-+elektronska+po%C5%A1ta%3A+polje%40mklj.si&location=Knji%C5%BEnica%20Polje&trp=false&ctz=Europe/Ljubljana&sprop=website:https://www.mklj.si",
-      "specialId": null,
-      "series": null,
-      "tags": {
-        "type": "Bralna skupina",
-        "audience": [
-          "Odrasli",
-          "Starejši"
-        ]
-      }
     },
     {
       "id": "d80b4a5b84cfddb3",
