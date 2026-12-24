@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-23T23:24:01.095Z",
+  "generatedAt": "2026-12-24T15:53:52.328Z",
   "rulesVersion": "2026-12-01.1",
   "timeZone": "Europe/Ljubljana",
   "bookClubs": [
@@ -233,6 +233,29 @@
       "bookKey": "la solitudine dei numeri primi italijanskega|",
       "firstSeenAt": "2026-12-15T14:25:25.805Z",
       "bookAnnouncedAt": "2026-12-15T14:25:25.805Z"
+    },
+    {
+      "id": "knjizna-cajanka-branka-vodenik-12",
+      "title": "Knjižna čajanka – Branka Vodenik",
+      "groupName": "Knjižna čajanka – Branka Vodenik",
+      "bookTitle": "Prestopki",
+      "bookAuthor": "Louisa Kennedy",
+      "bookConfidence": "description",
+      "library": "Knjižnica Jurij Vega",
+      "room": null,
+      "date": "2027-01-18",
+      "time": "18:00",
+      "endTime": "19:30",
+      "start": "2027-01-18T17:00:00.000Z",
+      "facilitator": null,
+      "registration": null,
+      "url": "https://www.mklj.si/dogodek/knjizna-cajanka-branka-vodenik-12/",
+      "source": "Mestna knjižnica Ljubljana",
+      "startTime": "18:00",
+      "venue": "Knjižnica Jurij Vega",
+      "bookKey": "prestopki|louisa kennedy",
+      "firstSeenAt": "2026-12-24T15:53:52.328Z",
+      "bookAnnouncedAt": "2026-12-24T15:53:52.328Z"
     },
     {
       "id": "knjizni-klub-apeirogon",
