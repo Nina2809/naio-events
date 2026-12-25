@@ -26,7 +26,6 @@
       "source": "specials.curated.json",
       "groupBy": "venue",
       "linkedEventIds": [
-        "855b74d235f29d03",
         "bfc38463998c47ec",
         "81423294646a813d",
         "2bc85bbb74d6d9aa",
