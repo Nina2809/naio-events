@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "savedAt": "2026-12-15T14:11:23.535Z",
+  "savedAt": "2026-12-26T06:14:44.792Z",
   "byDate": [
     [
       "2026-11-27|Pogačarjev trg",
@@ -81,46 +81,6 @@
     [
       "2027-01-01|Kongresni trg",
       "19:00"
-    ],
-    [
-      "2026-12-15|Novi trg",
-      "19:00"
-    ],
-    [
-      "2026-12-16|Novi trg",
-      "19:00"
-    ],
-    [
-      "2026-12-17|Novi trg",
-      "19:00"
-    ],
-    [
-      "2026-12-18|Novi trg",
-      "19:00"
-    ],
-    [
-      "2026-12-19|Novi trg",
-      "19:00"
-    ],
-    [
-      "2026-12-20|Novi trg",
-      "19:00"
-    ],
-    [
-      "2026-12-21|Novi trg",
-      "19:00"
-    ],
-    [
-      "2026-12-22|Novi trg",
-      "19:00"
-    ],
-    [
-      "2026-12-23|Novi trg",
-      "19:00"
-    ],
-    [
-      "2026-12-25|Novi trg",
-      "19:00"
     ]
   ],
   "bySquare": [
@@ -130,10 +90,6 @@
     ],
     [
       "Kongresni trg",
-      "19:00"
-    ],
-    [
-      "Novi trg",
       "19:00"
     ]
   ],
@@ -417,151 +373,10 @@
       "audience": "Queen Sensation",
       "description": "Kongresni trg · Queen Sensation",
       "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-kongresni-trg-square#kongresni-trg-2027-01-01"
-    },
-    {
-      "title": "Plateau",
-      "date": "2026-12-15",
-      "time": "19:00",
-      "venue": "Novi trg",
-      "address": "Novi trg, Ljubljana",
-      "priceText": "Free",
-      "label": "Concert",
-      "category": "concerts",
-      "special": "December v Ljubljani",
-      "audience": "Plateau",
-      "description": "Novi trg · Plateau",
-      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg#novi-trg-2026-12-15"
-    },
-    {
-      "title": "Jana Šušteršič and her band",
-      "date": "2026-12-16",
-      "time": "19:00",
-      "venue": "Novi trg",
-      "address": "Novi trg, Ljubljana",
-      "priceText": "Free",
-      "label": "Concert",
-      "category": "concerts",
-      "special": "December v Ljubljani",
-      "audience": "Jana Šušteršič and her band",
-      "description": "Novi trg · Jana Šušteršič and her band",
-      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg#novi-trg-2026-12-16"
-    },
-    {
-      "title": "HELP! – A Beatles Tribute",
-      "date": "2026-12-17",
-      "time": "19:00",
-      "venue": "Novi trg",
-      "address": "Novi trg, Ljubljana",
-      "priceText": "Free",
-      "label": "Concert",
-      "category": "concerts",
-      "special": "December v Ljubljani",
-      "audience": "HELP! – A Beatles Tribute",
-      "description": "Novi trg · HELP! – A Beatles Tribute",
-      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg#novi-trg-2026-12-17"
-    },
-    {
-      "title": "Saraphines",
-      "date": "2026-12-18",
-      "time": "19:00",
-      "venue": "Novi trg",
-      "address": "Novi trg, Ljubljana",
-      "priceText": "Free",
-      "label": "Concert",
-      "category": "concerts",
-      "special": "December v Ljubljani",
-      "audience": "Saraphines",
-      "description": "Novi trg · Saraphines",
-      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg#novi-trg-2026-12-18"
-    },
-    {
-      "title": "Big Band Godbe Domžale feat. Patricija Škof",
-      "date": "2026-12-19",
-      "time": "19:00",
-      "venue": "Novi trg",
-      "address": "Novi trg, Ljubljana",
-      "priceText": "Free",
-      "label": "Concert",
-      "category": "concerts",
-      "special": "December v Ljubljani",
-      "audience": "Big Band Godbe Domžale feat. Patricija Škof",
-      "description": "Novi trg · Big Band Godbe Domžale feat. Patricija Škof",
-      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg#novi-trg-2026-12-19"
-    },
-    {
-      "title": "Masharik",
-      "date": "2026-12-20",
-      "time": "19:00",
-      "venue": "Novi trg",
-      "address": "Novi trg, Ljubljana",
-      "priceText": "Free",
-      "label": "Concert",
-      "category": "concerts",
-      "special": "December v Ljubljani",
-      "audience": "Masharik",
-      "description": "Novi trg · Masharik",
-      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg#novi-trg-2026-12-20"
-    },
-    {
-      "title": "Veronika Strnad and her band",
-      "date": "2026-12-21",
-      "time": "19:00",
-      "venue": "Novi trg",
-      "address": "Novi trg, Ljubljana",
-      "priceText": "Free",
-      "label": "Concert",
-      "category": "concerts",
-      "special": "December v Ljubljani",
-      "audience": "Veronika Strnad and her band",
-      "description": "Novi trg · Veronika Strnad and her band",
-      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg#novi-trg-2026-12-21"
-    },
-    {
-      "title": "Katalena",
-      "date": "2026-12-22",
-      "time": "19:00",
-      "venue": "Novi trg",
-      "address": "Novi trg, Ljubljana",
-      "priceText": "Free",
-      "label": "Concert",
-      "category": "concerts",
-      "special": "December v Ljubljani",
-      "audience": "Katalena",
-      "description": "Novi trg · Katalena",
-      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg#novi-trg-2026-12-22"
-    },
-    {
-      "title": "Žan Videc",
-      "date": "2026-12-23",
-      "time": "19:00",
-      "venue": "Novi trg",
-      "address": "Novi trg, Ljubljana",
-      "priceText": "Free",
-      "label": "Concert",
-      "category": "concerts",
-      "special": "December v Ljubljani",
-      "audience": "Žan Videc",
-      "description": "Novi trg · Žan Videc",
-      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg#novi-trg-2026-12-23"
-    },
-    {
-      "title": "Pepel in Kri",
-      "date": "2026-12-25",
-      "time": "19:00",
-      "venue": "Novi trg",
-      "address": "Novi trg, Ljubljana",
-      "priceText": "Free",
-      "label": "Concert",
-      "category": "concerts",
-      "special": "December v Ljubljani",
-      "audience": "Pepel in Kri",
-      "description": "Novi trg · Pepel in Kri",
-      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg#novi-trg-2026-12-25"
     }
   ],
   "currentSquares": [
     "Pogačarjev trg",
-    "Kongresni trg",
-    "Novi trg"
+    "Kongresni trg"
   ]
 }
