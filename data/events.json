@@ -4373,6 +4373,26 @@
       "series": null
     },
     {
+      "id": "31b9d79950912b34",
+      "title": "candy - pustna sobota",
+      "description": "",
+      "start": "2027-02-06T21:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": "Cvetličarna",
+      "address": "Kranjčeva ulica 20, Ljubljana",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "category": "concerts",
+      "source": "Cvetličarna",
+      "sourceUrl": "http://www.cvetlicarna.info/si/423/Koledar.aspx",
+      "url": "http://www.cvetlicarna.info/si/440/1379/candy_pustna_sobota.aspx",
+      "registrationUrl": "https://www.entrio.si/event/candy-carnival-2026-pustna-sobota-6-feb-2027-37211",
+      "specialId": null,
+      "series": null
+    },
+    {
       "id": "fa3c778fee4e3491",
       "title": "Javno vodstvo po razstavi fotografij Andréja Kertésza, Lászla Moholy-Nagya in Roberta Cape",
       "description": "Vabljeni, da se nam pridružite na rednem javnem vodstvu po razstavi André Kertész, László Moholy-Nagy, Robert Capa: Nove perspektive, samosvoje poti. Madžarski pionirji moderne fotografije, da izveste več o življenjski in ustvarjalni poti ter dediščini treh velikih avtorjev, ki…",
@@ -5439,26 +5459,6 @@
       "sourceUrl": "https://www.sport-ljubljana.si/en/events/",
       "url": "https://www.sport-ljubljana.si/en/johann-strauss-the-king-of-waltz/",
       "registrationUrl": null,
-      "specialId": null,
-      "series": null
-    },
-    {
-      "id": "ea8aa25438ee898c",
-      "title": "boka conga live!",
-      "description": "",
-      "start": "2027-02-27T20:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": "Cvetličarna",
-      "address": "Kranjčeva ulica 20, Ljubljana",
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "category": "concerts",
-      "source": "Cvetličarna",
-      "sourceUrl": "http://www.cvetlicarna.info/si/423/Koledar.aspx",
-      "url": "http://www.cvetlicarna.info/si/440/1361/boka_conga_live.aspx",
-      "registrationUrl": "https://www.entrio.si/event/boka-conga-live-cvetlicarna-27-februar-2027-35978",
       "specialId": null,
       "series": null
     }

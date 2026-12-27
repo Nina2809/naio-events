@@ -3,8 +3,8 @@
   "rulesVersion": "2026-12-01.1",
   "rulesHash": "02d6d772",
   "status": "ok",
-  "fetchedAt": "2026-12-27T06:07:39.365Z",
-  "checkedAt": "2026-12-27T06:07:39.365Z",
+  "fetchedAt": "2026-12-27T13:46:27.688Z",
+  "checkedAt": "2026-12-27T13:46:27.688Z",
   "bookclubsCheckedAt": "2026-12-27T06:31:55.391Z",
   "window": {
     "from": "2026-12-27",
@@ -100,7 +100,7 @@
         "audience": 19
       },
       "specials": 0,
-      "ms": 441979,
+      "ms": 440825,
       "diagnostics": {
         "mode": "list",
         "dayTemplate": null,
@@ -356,7 +356,7 @@
         "category": 2
       },
       "specials": 1,
-      "ms": 22629
+      "ms": 23909
     },
     {
       "id": "mglc",
@@ -372,7 +372,7 @@
         "category": 2
       },
       "specials": 0,
-      "ms": 5368
+      "ms": 5525
     },
     {
       "id": "mgml",
@@ -386,7 +386,7 @@
       "published": 31,
       "dropped": {},
       "specials": 0,
-      "ms": 47947
+      "ms": 47857
     },
     {
       "id": "moderna-galerija",
@@ -400,7 +400,7 @@
       "published": 1,
       "dropped": {},
       "specials": 0,
-      "ms": 3845
+      "ms": 3200
     },
     {
       "id": "kersnikova",
@@ -416,7 +416,7 @@
         "window": 21
       },
       "specials": 0,
-      "ms": 2237
+      "ms": 2670
     },
     {
       "id": "etno-muzej",
@@ -430,7 +430,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 5156
+      "ms": 5838
     },
     {
       "id": "ljubljanski-grad",
@@ -446,7 +446,7 @@
         "audience": 3
       },
       "specials": 0,
-      "ms": 1619
+      "ms": 1918
     },
     {
       "id": "cankarjev-dom",
@@ -470,7 +470,7 @@
         "duplicate": 2
       },
       "specials": 0,
-      "ms": 7493
+      "ms": 7901
     },
     {
       "id": "kino-siska",
@@ -486,7 +486,7 @@
         "category": 5
       },
       "specials": 1,
-      "ms": 30855
+      "ms": 31396
     },
     {
       "id": "kinodvor",
@@ -500,7 +500,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 1266,
+      "ms": 1239,
       "error": "HTTP 403 for https://www.kinodvor.org/spored/"
     },
     {
@@ -515,7 +515,7 @@
       "published": 11,
       "dropped": {},
       "specials": 0,
-      "ms": 95538
+      "ms": 96294
     },
     {
       "id": "ljubljana-si",
@@ -529,7 +529,7 @@
       "published": 3,
       "dropped": {},
       "specials": 0,
-      "ms": 8041
+      "ms": 8496
     },
     {
       "id": "festival-ljubljana",
@@ -550,7 +550,7 @@
         "rule:classical:symphonic": 1
       },
       "specials": 2,
-      "ms": 22921
+      "ms": 23194
     },
     {
       "id": "cvetlicarna",
@@ -564,7 +564,7 @@
       "published": 12,
       "dropped": {},
       "specials": 0,
-      "ms": 3172
+      "ms": 3853
     },
     {
       "id": "stozice",
@@ -580,7 +580,7 @@
         "category": 4
       },
       "specials": 0,
-      "ms": 4689
+      "ms": 5137
     },
     {
       "id": "kinoteka",
@@ -596,7 +596,7 @@
         "category": 45
       },
       "specials": 3,
-      "ms": 3711
+      "ms": 3892
     },
     {
       "id": "mol-december",
@@ -612,7 +612,7 @@
         "window": 26
       },
       "specials": 0,
-      "ms": 14332,
+      "ms": 14758,
       "diagnostics": {
         "status": "article (25 concerts)",
         "source": "article",
