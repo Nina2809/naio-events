@@ -26,8 +26,6 @@
       "source": "specials.curated.json",
       "groupBy": "venue",
       "linkedEventIds": [
-        "81423294646a813d",
-        "2bc85bbb74d6d9aa",
         "8d19a13cdfc267a9",
         "24a4778598f2a03f",
         "bd0799dbb6d23dda",
@@ -114,7 +112,7 @@
       "title": "Center Rog seasonal programmes",
       "kind": "season",
       "start": "2027-01-30",
-      "end": "2027-01-30",
+      "end": "2027-02-27",
       "organizer": "Center Rog",
       "venues": [
         "Center Rog"
@@ -127,7 +125,8 @@
       "priceText": "Price unknown",
       "source": "specials.curated.json",
       "linkedEventIds": [
-        "c25e4c81a9dd3a9f"
+        "c25e4c81a9dd3a9f",
+        "42cda278dc01e90f"
       ]
     },
     {
