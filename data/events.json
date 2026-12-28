@@ -1077,6 +1077,26 @@
       "series": null
     },
     {
+      "id": "44289c4f408c63fd",
+      "title": "Strokovno vodstvo po razstavi Delci časa. Sodobne arheološke raziskave",
+      "description": "Pridružite se nam na vodstvu po razstavi&nbsp;Delci časa. Sodobne arheološke raziskave, na katerem boste spoznali, kako strokovnjaki iz ostankov preteklosti sestavljajo zgodbe o življenju ljudi, ki so tukaj živeli pred tisočletji. &nbsp;",
+      "start": "2027-01-07T15:30:00.000Z",
+      "end": "2027-01-07T16:30:00.000Z",
+      "allDay": false,
+      "venue": "Mestni muzej Ljubljana",
+      "address": null,
+      "price": 9,
+      "isFree": false,
+      "priceText": "9 €",
+      "category": "reading",
+      "source": "MGML – Muzej in galerije mesta Ljubljane",
+      "sourceUrl": "https://mgml.si/sl/dogodki/",
+      "url": "https://mgml.si/sl/mestni-muzej/dogodki/2618/2027-01-07/16-30/strokovno-vodstvo-po-razstavi-delci-casa-sodobne-arheoloske-raziskave/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null
+    },
+    {
       "id": "b7bad65c33a5fa59",
       "title": "Jezikovna kavarna – pogovori v slovenskem jeziku",
       "description": "",

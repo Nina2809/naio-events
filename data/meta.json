@@ -3,19 +3,19 @@
   "rulesVersion": "2026-12-01.1",
   "rulesHash": "02d6d772",
   "status": "ok",
-  "fetchedAt": "2026-12-28T07:06:52.032Z",
-  "checkedAt": "2026-12-28T07:06:52.032Z",
+  "fetchedAt": "2026-12-28T22:51:59.212Z",
+  "checkedAt": "2026-12-28T22:51:59.212Z",
   "bookclubsCheckedAt": "2026-12-28T12:26:12.098Z",
   "window": {
     "from": "2026-12-28",
     "to": "2027-02-28"
   },
-  "total": 239,
-  "found": 239,
+  "total": 240,
+  "found": 240,
   "byCategory": {
     "creative": 19,
     "culinary": 7,
-    "reading": 131,
+    "reading": 132,
     "bookclubs": 21,
     "concerts": 61
   },
@@ -44,7 +44,7 @@
       "kinoteka": 7,
       "cvetlicarna": 5,
       "ljubljana-si": 2,
-      "mgml": 14,
+      "mgml": 15,
       "moderna-galerija": 1,
       "center-rog": 1,
       "kino-siska": 5,
@@ -79,7 +79,7 @@
       ],
       "match": false,
       "daysScanned": 1,
-      "detailPages": 114,
+      "detailPages": 107,
       "failedDays": 0
     }
   },
@@ -90,7 +90,7 @@
       "url": "https://www.mklj.si/dogodki/",
       "ok": true,
       "required": false,
-      "pagesFetched": 200,
+      "pagesFetched": 193,
       "found": 318,
       "kept": 95,
       "published": 95,
@@ -100,7 +100,7 @@
         "audience": 19
       },
       "specials": 0,
-      "ms": 554077,
+      "ms": 513313,
       "diagnostics": {
         "mode": "list",
         "dayTemplate": null,
@@ -248,10 +248,10 @@
           },
           {
             "n": 12,
-            "links": 48,
-            "cards": 46,
-            "fresh": 22,
-            "from": "2026-12-10",
+            "links": 52,
+            "cards": 50,
+            "fresh": 10,
+            "from": "2026-11-30",
             "to": "2027-01-19"
           },
           {
@@ -320,24 +320,24 @@
           }
         ],
         "dateLinks": [
-          "https://www.mklj.si/dogodki/2026-11-30/?shortcode=tribe-widget-events-month--1",
-          "https://www.mklj.si/dogodki/2026-12-01/?shortcode=tribe-widget-events-month--1",
-          "https://www.mklj.si/dogodki/2026-12-02/?shortcode=tribe-widget-events-month--1",
-          "https://www.mklj.si/dogodki/2026-12-03/?shortcode=tribe-widget-events-month--1",
-          "https://www.mklj.si/dogodki/2026-12-07/?shortcode=tribe-widget-events-month--1",
-          "https://www.mklj.si/dogodki/2026-12-08/?shortcode=tribe-widget-events-month--1",
-          "https://www.mklj.si/dogodki/2026-12-09/?shortcode=tribe-widget-events-month--1",
-          "https://www.mklj.si/dogodki/2026-12-10/?shortcode=tribe-widget-events-month--1",
-          "https://www.mklj.si/dogodki/2026-12-12/?shortcode=tribe-widget-events-month--1",
-          "https://www.mklj.si/dogodki/2026-12-14/?shortcode=tribe-widget-events-month--1",
-          "https://www.mklj.si/dogodki/2026-12-15/?shortcode=tribe-widget-events-month--1",
-          "https://www.mklj.si/dogodki/2026-12-16/?shortcode=tribe-widget-events-month--1",
-          "https://www.mklj.si/dogodki/2026-12-17/?shortcode=tribe-widget-events-month--1",
-          "https://www.mklj.si/dogodki/2026-12-18/?shortcode=tribe-widget-events-month--1",
-          "https://www.mklj.si/dogodki/2026-12-21/?shortcode=tribe-widget-events-month--1"
+          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-11-30/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
+          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-01/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
+          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-02/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
+          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-03/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
+          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-07/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
+          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-08/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
+          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-09/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
+          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-10/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
+          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-12/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
+          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-14/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
+          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-15/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
+          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-16/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
+          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-17/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
+          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-18/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
+          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-21/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466"
         ],
         "undated": 0,
-        "detailPages": 114
+        "detailPages": 107
       }
     },
     {
@@ -356,7 +356,7 @@
         "category": 2
       },
       "specials": 1,
-      "ms": 23041
+      "ms": 23842
     },
     {
       "id": "mglc",
@@ -372,7 +372,7 @@
         "category": 2
       },
       "specials": 0,
-      "ms": 5606
+      "ms": 5580
     },
     {
       "id": "mgml",
@@ -380,13 +380,13 @@
       "url": "https://mgml.si/sl/dogodki/",
       "ok": true,
       "required": true,
-      "pagesFetched": 32,
-      "found": 31,
-      "kept": 31,
-      "published": 31,
+      "pagesFetched": 33,
+      "found": 32,
+      "kept": 32,
+      "published": 32,
       "dropped": {},
       "specials": 0,
-      "ms": 47809
+      "ms": 49375
     },
     {
       "id": "moderna-galerija",
@@ -395,12 +395,14 @@
       "ok": true,
       "required": false,
       "pagesFetched": 2,
-      "found": 1,
+      "found": 2,
       "kept": 1,
       "published": 1,
-      "dropped": {},
+      "dropped": {
+        "category": 1
+      },
       "specials": 0,
-      "ms": 3448
+      "ms": 3740
     },
     {
       "id": "kersnikova",
@@ -416,7 +418,7 @@
         "window": 21
       },
       "specials": 0,
-      "ms": 2995
+      "ms": 3516
     },
     {
       "id": "etno-muzej",
@@ -430,7 +432,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 5836
+      "ms": 6292
     },
     {
       "id": "ljubljanski-grad",
@@ -446,7 +448,7 @@
         "audience": 3
       },
       "specials": 0,
-      "ms": 2407
+      "ms": 1897
     },
     {
       "id": "cankarjev-dom",
@@ -470,7 +472,7 @@
         "duplicate": 1
       },
       "specials": 0,
-      "ms": 7992
+      "ms": 8027
     },
     {
       "id": "kino-siska",
@@ -486,7 +488,7 @@
         "category": 5
       },
       "specials": 1,
-      "ms": 31340
+      "ms": 31640
     },
     {
       "id": "kinodvor",
@@ -500,7 +502,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 1545,
+      "ms": 1894,
       "error": "HTTP 403 for https://www.kinodvor.org/spored/"
     },
     {
@@ -515,7 +517,7 @@
       "published": 11,
       "dropped": {},
       "specials": 0,
-      "ms": 96338
+      "ms": 96906
     },
     {
       "id": "ljubljana-si",
@@ -529,7 +531,7 @@
       "published": 3,
       "dropped": {},
       "specials": 0,
-      "ms": 8905
+      "ms": 9027
     },
     {
       "id": "festival-ljubljana",
@@ -550,7 +552,7 @@
         "rule:classical:symphonic": 1
       },
       "specials": 2,
-      "ms": 23430
+      "ms": 23521
     },
     {
       "id": "cvetlicarna",
@@ -564,7 +566,7 @@
       "published": 12,
       "dropped": {},
       "specials": 0,
-      "ms": 3931
+      "ms": 3969
     },
     {
       "id": "stozice",
@@ -580,7 +582,7 @@
         "category": 3
       },
       "specials": 0,
-      "ms": 5426
+      "ms": 5727
     },
     {
       "id": "kinoteka",
@@ -596,7 +598,7 @@
         "category": 43
       },
       "specials": 3,
-      "ms": 4050
+      "ms": 4253
     },
     {
       "id": "mol-december",
@@ -612,7 +614,7 @@
         "window": 28
       },
       "specials": 0,
-      "ms": 15181,
+      "ms": 15352,
       "diagnostics": {
         "status": "article (25 concerts)",
         "source": "article",
