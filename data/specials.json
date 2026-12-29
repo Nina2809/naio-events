@@ -38,72 +38,10 @@
       ]
     },
     {
-      "id": "5b876c3b6405",
-      "title": "Kinotečna voščilnica",
-      "kind": "month",
-      "start": "2026-12-19",
-      "end": "2026-12-31",
-      "organizer": "Slovenska kinoteka",
-      "venues": [
-        "Slovenska kinoteka"
-      ],
-      "description": "",
-      "url": "https://kinoteka.si/cikel/kinotecna-voscilnica/",
-      "image": "https://kinoteka.si/wp-content/uploads/2026/11/jeklene-magnolije1-e1795641929743.jpg",
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "source": "Slovenska kinoteka",
-      "linkedEventIds": [
-        "fa82ef8477ff6e02",
-        "4e527cb65e98a995",
-        "6985a7c94028e914",
-        "2af6f151339a3659"
-      ]
-    },
-    {
-      "id": "b186d54f29be",
-      "title": "Retrospektiva: Jean Eustache",
-      "kind": "month",
-      "start": "2027-01-07",
-      "end": "2027-01-23",
-      "organizer": "Slovenska kinoteka",
-      "venues": [
-        "Slovenska kinoteka"
-      ],
-      "description": "",
-      "url": "https://kinoteka.si/cikel/retrospektiva-jean-eustache/",
-      "image": "https://kinoteka.si/wp-content/uploads/2024/02/Mama_in_kurba2-e1797245383626.jpg",
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "source": "Slovenska kinoteka",
-      "linkedEventIds": []
-    },
-    {
-      "id": "afc1df5bb01f",
-      "title": "Dialog z Eustachem",
-      "kind": "month",
-      "start": "2027-01-09",
-      "end": "2027-01-23",
-      "organizer": "Slovenska kinoteka",
-      "venues": [
-        "Slovenska kinoteka"
-      ],
-      "description": "",
-      "url": "https://kinoteka.si/cikel/dialog-z-eustachem/",
-      "image": "https://kinoteka.si/wp-content/uploads/2026/12/kinoteka-jan2027-vsiljivec-e1797282755624.jpg",
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "source": "Slovenska kinoteka",
-      "linkedEventIds": []
-    },
-    {
       "id": "center-rog-seasonal",
       "title": "Center Rog seasonal programmes",
       "kind": "season",
-      "start": "2027-01-30",
+      "start": "2027-02-27",
       "end": "2027-02-27",
       "organizer": "Center Rog",
       "venues": [
@@ -117,29 +55,7 @@
       "priceText": "Price unknown",
       "source": "specials.curated.json",
       "linkedEventIds": [
-        "c25e4c81a9dd3a9f",
         "42cda278dc01e90f"
-      ]
-    },
-    {
-      "id": "601e402c37e5",
-      "title": "10th Winter festival",
-      "kind": "festival",
-      "start": "2027-02-12",
-      "end": "2027-02-12",
-      "organizer": "Festival Ljubljana",
-      "venues": [
-        "Križanke"
-      ],
-      "description": "",
-      "url": "https://www.ljubljanafestival.si/en/events/winter-festival/",
-      "image": null,
-      "price": null,
-      "isFree": false,
-      "priceText": "Price unknown",
-      "source": "Festival Ljubljana",
-      "linkedEventIds": [
-        "54d2549f9e32fba5"
       ]
     }
   ]
