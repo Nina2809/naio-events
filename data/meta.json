@@ -3,25 +3,25 @@
   "rulesVersion": "2026-12-01.1",
   "rulesHash": "02d6d772",
   "status": "ok",
-  "fetchedAt": "2026-12-28T22:51:59.212Z",
-  "checkedAt": "2026-12-28T22:51:59.212Z",
+  "fetchedAt": "2026-12-29T07:32:01.650Z",
+  "checkedAt": "2026-12-29T07:32:01.650Z",
   "bookclubsCheckedAt": "2026-12-29T05:01:55.872Z",
   "window": {
-    "from": "2026-12-28",
-    "to": "2027-02-28"
+    "from": "2026-12-29",
+    "to": "2027-03-01"
   },
-  "total": 240,
-  "found": 240,
+  "total": 235,
+  "found": 235,
   "byCategory": {
-    "creative": 19,
-    "culinary": 7,
-    "reading": 132,
+    "creative": 18,
+    "culinary": 5,
+    "reading": 133,
     "bookclubs": 21,
-    "concerts": 61
+    "concerts": 58
   },
   "excludedByRule": {
-    "type": 197,
-    "audience": 27,
+    "type": 199,
+    "audience": 29,
     "series:slovenska-filharmonija": 2,
     "classical:kvintet": 1,
     "classical:orkester": 4,
@@ -37,17 +37,17 @@
   "gate": {
     "ok": true,
     "counts": {
-      "mladi-zmaji": 11,
-      "mol-december": 11,
-      "cankarjev-dom": 19,
-      "mklj": 76,
+      "mladi-zmaji": 8,
+      "mklj": 80,
       "kinoteka": 7,
+      "cankarjev-dom": 19,
+      "mol-december": 9,
       "cvetlicarna": 5,
-      "ljubljana-si": 2,
-      "mgml": 15,
-      "moderna-galerija": 1,
+      "ljubljana-si": 3,
+      "mgml": 16,
+      "moderna-galerija": 2,
       "center-rog": 1,
-      "kino-siska": 5,
+      "kino-siska": 6,
       "festival-ljubljana": 1,
       "mglc": 1
     },
@@ -70,11 +70,11 @@
     "mklj": {
       "sample": [
         {
-          "date": "2026-12-28",
+          "date": "2026-12-29",
           "links": 42,
           "cards": 40,
-          "onSite": 0,
-          "inFeed": 0
+          "onSite": 1,
+          "inFeed": 1
         }
       ],
       "match": false,
@@ -91,27 +91,27 @@
       "ok": true,
       "required": false,
       "pagesFetched": 193,
-      "found": 318,
+      "found": 320,
       "kept": 95,
       "published": 95,
       "dropped": {
         "parse": 7,
-        "type": 197,
+        "type": 199,
         "audience": 19
       },
       "specials": 0,
-      "ms": 513313,
+      "ms": 433750,
       "diagnostics": {
         "mode": "list",
         "dayTemplate": null,
         "datedBy": {
-          "card": 416,
+          "card": 417,
           "api": 136,
           "detail": 0,
           "page": 0
         },
         "api": {
-          "events": 547,
+          "events": 548,
           "pages": 11,
           "categories": [
             "Izobraževanja",
@@ -320,21 +320,21 @@
           }
         ],
         "dateLinks": [
-          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-11-30/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
-          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-01/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
-          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-02/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
-          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-03/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
-          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-07/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
-          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-08/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
-          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-09/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
-          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-10/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
-          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-12/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
-          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-14/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
-          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-15/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
-          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-16/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
-          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-17/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
-          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-18/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466",
-          "https://www.mklj.si/dogodki/oznaka/fino-motorika/dan/2026-12-21/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=8466"
+          "https://www.mklj.si/dogodki/oznaka/negovalna-kozmetika/dan/2026-11-30/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=9208",
+          "https://www.mklj.si/dogodki/oznaka/negovalna-kozmetika/dan/2026-12-01/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=9208",
+          "https://www.mklj.si/dogodki/oznaka/negovalna-kozmetika/dan/2026-12-02/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=9208",
+          "https://www.mklj.si/dogodki/oznaka/negovalna-kozmetika/dan/2026-12-03/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=9208",
+          "https://www.mklj.si/dogodki/oznaka/negovalna-kozmetika/dan/2026-12-07/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=9208",
+          "https://www.mklj.si/dogodki/oznaka/negovalna-kozmetika/dan/2026-12-08/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=9208",
+          "https://www.mklj.si/dogodki/oznaka/negovalna-kozmetika/dan/2026-12-09/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=9208",
+          "https://www.mklj.si/dogodki/oznaka/negovalna-kozmetika/dan/2026-12-10/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=9208",
+          "https://www.mklj.si/dogodki/oznaka/negovalna-kozmetika/dan/2026-12-12/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=9208",
+          "https://www.mklj.si/dogodki/oznaka/negovalna-kozmetika/dan/2026-12-14/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=9208",
+          "https://www.mklj.si/dogodki/oznaka/negovalna-kozmetika/dan/2026-12-15/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=9208",
+          "https://www.mklj.si/dogodki/oznaka/negovalna-kozmetika/dan/2026-12-16/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=9208",
+          "https://www.mklj.si/dogodki/oznaka/negovalna-kozmetika/dan/2026-12-17/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=9208",
+          "https://www.mklj.si/dogodki/oznaka/negovalna-kozmetika/dan/2026-12-18/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=9208",
+          "https://www.mklj.si/dogodki/oznaka/negovalna-kozmetika/dan/2026-12-21/?shortcode=tribe-widget-events-month--1&filterbar_tag%5B0%5D=9208"
         ],
         "undated": 0,
         "detailPages": 107
@@ -346,17 +346,17 @@
       "url": "https://center-rog.si/program/",
       "ok": true,
       "required": true,
-      "pagesFetched": 14,
-      "found": 12,
+      "pagesFetched": 13,
+      "found": 11,
       "kept": 3,
       "published": 3,
       "dropped": {
-        "price": 5,
-        "audience": 2,
-        "category": 2
+        "audience": 4,
+        "price": 3,
+        "category": 1
       },
       "specials": 1,
-      "ms": 23842
+      "ms": 22545
     },
     {
       "id": "mglc",
@@ -372,7 +372,7 @@
         "category": 2
       },
       "specials": 0,
-      "ms": 5580
+      "ms": 5469
     },
     {
       "id": "mgml",
@@ -386,7 +386,7 @@
       "published": 32,
       "dropped": {},
       "specials": 0,
-      "ms": 49375
+      "ms": 49268
     },
     {
       "id": "moderna-galerija",
@@ -395,14 +395,14 @@
       "ok": true,
       "required": false,
       "pagesFetched": 2,
-      "found": 2,
-      "kept": 1,
-      "published": 1,
+      "found": 3,
+      "kept": 2,
+      "published": 2,
       "dropped": {
         "category": 1
       },
       "specials": 0,
-      "ms": 3740
+      "ms": 3137
     },
     {
       "id": "kersnikova",
@@ -418,7 +418,7 @@
         "window": 21
       },
       "specials": 0,
-      "ms": 3516
+      "ms": 2502
     },
     {
       "id": "etno-muzej",
@@ -432,7 +432,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 6292
+      "ms": 5660
     },
     {
       "id": "ljubljanski-grad",
@@ -448,7 +448,7 @@
         "audience": 3
       },
       "specials": 0,
-      "ms": 1897
+      "ms": 1982
     },
     {
       "id": "cankarjev-dom",
@@ -457,11 +457,11 @@
       "ok": true,
       "required": true,
       "pagesFetched": 5,
-      "found": 118,
-      "kept": 40,
-      "published": 39,
+      "found": 115,
+      "kept": 39,
+      "published": 38,
       "dropped": {
-        "category": 64,
+        "category": 62,
         "audience": 3,
         "rule:series:slovenska-filharmonija": 2,
         "rule:classical:kvintet": 1,
@@ -472,7 +472,7 @@
         "duplicate": 1
       },
       "specials": 0,
-      "ms": 8027
+      "ms": 7777
     },
     {
       "id": "kino-siska",
@@ -488,7 +488,7 @@
         "category": 5
       },
       "specials": 1,
-      "ms": 31640
+      "ms": 31217
     },
     {
       "id": "kinodvor",
@@ -502,7 +502,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 1894,
+      "ms": 1222,
       "error": "HTTP 403 for https://www.kinodvor.org/spored/"
     },
     {
@@ -512,12 +512,12 @@
       "ok": true,
       "required": false,
       "pagesFetched": 63,
-      "found": 11,
-      "kept": 11,
-      "published": 11,
+      "found": 8,
+      "kept": 8,
+      "published": 8,
       "dropped": {},
       "specials": 0,
-      "ms": 96906
+      "ms": 95787
     },
     {
       "id": "ljubljana-si",
@@ -531,7 +531,7 @@
       "published": 3,
       "dropped": {},
       "specials": 0,
-      "ms": 9027
+      "ms": 8600
     },
     {
       "id": "festival-ljubljana",
@@ -552,7 +552,7 @@
         "rule:classical:symphonic": 1
       },
       "specials": 2,
-      "ms": 23521
+      "ms": 23132
     },
     {
       "id": "cvetlicarna",
@@ -566,7 +566,7 @@
       "published": 12,
       "dropped": {},
       "specials": 0,
-      "ms": 3969
+      "ms": 3570
     },
     {
       "id": "stozice",
@@ -582,7 +582,7 @@
         "category": 3
       },
       "specials": 0,
-      "ms": 5727
+      "ms": 5269
     },
     {
       "id": "kinoteka",
@@ -598,7 +598,7 @@
         "category": 43
       },
       "specials": 3,
-      "ms": 4253
+      "ms": 3793
     },
     {
       "id": "mol-december",
@@ -608,13 +608,13 @@
       "required": false,
       "pagesFetched": 9,
       "found": 39,
-      "kept": 11,
-      "published": 11,
+      "kept": 9,
+      "published": 9,
       "dropped": {
-        "window": 28
+        "window": 30
       },
       "specials": 0,
-      "ms": 15352,
+      "ms": 14974,
       "diagnostics": {
         "status": "article (25 concerts)",
         "source": "article",
