@@ -3571,6 +3571,26 @@
       "series": null
     },
     {
+      "id": "c25e4c81a9dd3a9f",
+      "title": "Vodstvo po Centru Rog in razstavi Rog Expo",
+      "description": "Na vodenem ogledu spoznajte proizvodne labe Centra Rog in razstavo Rog Expo: Več kot mi, ki predstavlja izbor projektov in izdelkov minulega leta.",
+      "start": "2027-01-30T10:00:00.000Z",
+      "end": "2027-01-30T11:00:00.000Z",
+      "allDay": false,
+      "venue": "Center Rog · Center Rog",
+      "address": "Trubarjeva cesta 72, Ljubljana",
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free",
+      "category": "reading",
+      "source": "Center Rog",
+      "sourceUrl": "https://center-rog.si/program/",
+      "url": "https://center-rog.si/program/vodstvo-po-centru-rog-in-razstavi-rog-expo-30-01-2027/",
+      "registrationUrl": "https://center-rog.si/prijava/",
+      "specialId": "center-rog-seasonal",
+      "series": null
+    },
+    {
       "id": "62444d6b67a5735a",
       "title": "Okrogla miza: O stanju in sistemu restavriranja filmske dediščine v regiji",
       "description": "",
