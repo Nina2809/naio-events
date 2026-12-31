@@ -3,19 +3,19 @@
   "rulesVersion": "2026-12-01.1",
   "rulesHash": "02d6d772",
   "status": "ok",
-  "fetchedAt": "2026-12-31T06:58:28.251Z",
-  "checkedAt": "2026-12-31T06:58:28.251Z",
+  "fetchedAt": "2026-12-31T15:54:01.948Z",
+  "checkedAt": "2026-12-31T15:54:01.948Z",
   "bookclubsCheckedAt": "2026-12-31T15:48:26.603Z",
   "window": {
     "from": "2026-12-31",
     "to": "2027-03-03"
   },
-  "total": 221,
-  "found": 221,
+  "total": 224,
+  "found": 224,
   "byCategory": {
     "creative": 11,
     "culinary": 2,
-    "reading": 132,
+    "reading": 135,
     "bookclubs": 21,
     "concerts": 55
   },
@@ -44,12 +44,12 @@
       "cvetlicarna": 6,
       "mgml": 17,
       "moderna-galerija": 2,
-      "mklj": 79,
+      "mklj": 81,
+      "center-rog": 2,
       "mladi-zmaji": 3,
       "kino-siska": 8,
       "festival-ljubljana": 1,
-      "mglc": 1,
-      "center-rog": 1
+      "mglc": 1
     },
     "failures": []
   },
@@ -91,27 +91,27 @@
       "ok": true,
       "required": false,
       "pagesFetched": 191,
-      "found": 332,
-      "kept": 95,
-      "published": 95,
+      "found": 334,
+      "kept": 97,
+      "published": 97,
       "dropped": {
         "parse": 7,
         "type": 211,
         "audience": 19
       },
       "specials": 0,
-      "ms": 420681,
+      "ms": 319229,
       "diagnostics": {
         "mode": "list",
         "dayTemplate": null,
         "datedBy": {
           "card": 414,
-          "api": 136,
+          "api": 138,
           "detail": 0,
           "page": 0
         },
         "api": {
-          "events": 545,
+          "events": 547,
           "pages": 11,
           "categories": [
             "Prireditve",
@@ -136,10 +136,13 @@
             "Arhiv",
             "pogovor o knjigi",
             "potovanja",
+            "digitalna pismenost",
+            "UI",
             "bralna skupina",
             "jezikovna kavarna",
             "jezikovni tečaj",
             "romunščina",
+            "digitalna prva pomoč",
             "ustvarjalnost",
             "mednarodne pravljice",
             "gledališka predstava",
@@ -150,10 +153,7 @@
             "nemška konverzacija",
             "nemški jezik",
             "likovna umetnost",
-            "renesansa",
-            "slikarstvo",
-            "umetnost",
-            "nemški bralni krog"
+            "renesansa"
           ],
           "error": null
         },
@@ -196,7 +196,7 @@
             "cards": 50,
             "fresh": 10,
             "from": "2026-11-30",
-            "to": "2027-01-11"
+            "to": "2027-01-07"
           },
           {
             "n": 6,
@@ -209,7 +209,7 @@
           {
             "n": 7,
             "links": 52,
-            "cards": 48,
+            "cards": 49,
             "fresh": 10,
             "from": "2026-11-30",
             "to": "2027-01-12"
@@ -217,7 +217,7 @@
           {
             "n": 8,
             "links": 52,
-            "cards": 50,
+            "cards": 49,
             "fresh": 10,
             "from": "2026-11-30",
             "to": "2027-01-13"
@@ -284,7 +284,7 @@
             "cards": 50,
             "fresh": 10,
             "from": "2026-11-30",
-            "to": "2026-12-30"
+            "to": "2027-01-21"
           },
           {
             "n": 17,
@@ -316,7 +316,7 @@
             "cards": 50,
             "fresh": 10,
             "from": "2026-11-30",
-            "to": "2027-02-01"
+            "to": "2027-01-28"
           }
         ],
         "dateLinks": [
@@ -348,14 +348,14 @@
       "required": true,
       "pagesFetched": 12,
       "found": 10,
-      "kept": 2,
-      "published": 2,
+      "kept": 3,
+      "published": 3,
       "dropped": {
-        "price": 5,
+        "price": 4,
         "audience": 3
       },
       "specials": 1,
-      "ms": 20511
+      "ms": 20289
     },
     {
       "id": "mglc",
@@ -371,7 +371,7 @@
         "category": 2
       },
       "specials": 0,
-      "ms": 5445
+      "ms": 5632
     },
     {
       "id": "mgml",
@@ -385,7 +385,7 @@
       "published": 32,
       "dropped": {},
       "specials": 0,
-      "ms": 49227
+      "ms": 49750
     },
     {
       "id": "moderna-galerija",
@@ -399,7 +399,7 @@
       "published": 2,
       "dropped": {},
       "specials": 0,
-      "ms": 4941
+      "ms": 3932
     },
     {
       "id": "kersnikova",
@@ -415,7 +415,7 @@
         "window": 21
       },
       "specials": 0,
-      "ms": 2518
+      "ms": 2693
     },
     {
       "id": "etno-muzej",
@@ -429,7 +429,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 6461
+      "ms": 6066
     },
     {
       "id": "ljubljanski-grad",
@@ -445,7 +445,7 @@
         "audience": 3
       },
       "specials": 0,
-      "ms": 2045
+      "ms": 2417
     },
     {
       "id": "cankarjev-dom",
@@ -469,7 +469,7 @@
         "duplicate": 1
       },
       "specials": 0,
-      "ms": 8093
+      "ms": 8257
     },
     {
       "id": "kino-siska",
@@ -485,7 +485,7 @@
         "category": 5
       },
       "specials": 0,
-      "ms": 31987
+      "ms": 31661
     },
     {
       "id": "kinodvor",
@@ -499,7 +499,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 1309,
+      "ms": 1364,
       "error": "HTTP 403 for https://www.kinodvor.org/spored/"
     },
     {
@@ -514,7 +514,7 @@
       "published": 3,
       "dropped": {},
       "specials": 0,
-      "ms": 96655
+      "ms": 96594
     },
     {
       "id": "ljubljana-si",
@@ -528,7 +528,7 @@
       "published": 3,
       "dropped": {},
       "specials": 0,
-      "ms": 8896
+      "ms": 8674
     },
     {
       "id": "festival-ljubljana",
@@ -549,7 +549,7 @@
         "rule:classical:symphonic": 1
       },
       "specials": 2,
-      "ms": 23656
+      "ms": 23579
     },
     {
       "id": "cvetlicarna",
@@ -563,7 +563,7 @@
       "published": 12,
       "dropped": {},
       "specials": 0,
-      "ms": 4432
+      "ms": 4024
     },
     {
       "id": "stozice",
@@ -579,7 +579,7 @@
         "category": 16
       },
       "specials": 0,
-      "ms": 5667
+      "ms": 5532
     },
     {
       "id": "kinoteka",
@@ -595,7 +595,7 @@
         "category": 43
       },
       "specials": 3,
-      "ms": 4477
+      "ms": 4157
     },
     {
       "id": "mol-december",
@@ -611,7 +611,7 @@
         "window": 21
       },
       "specials": 1,
-      "ms": 15095,
+      "ms": 15051,
       "diagnostics": {
         "status": "article (25 concerts)",
         "source": "article",

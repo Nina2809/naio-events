@@ -449,6 +449,26 @@
       }
     },
     {
+      "id": "54d01e37e8b192f7",
+      "title": "Vodstvo po labih Centra Rog",
+      "description": "Spoznajte vseh devet proizvodnih labov Centra Rog, njihove ustvarjalne možnosti, orodja, materiale in tehnologije na vodenem ogledu.",
+      "start": "2027-01-05T17:00:00.000Z",
+      "end": "2027-01-05T18:00:00.000Z",
+      "allDay": false,
+      "venue": "Center Rog · Center Rog",
+      "address": "Trubarjeva cesta 72, Ljubljana",
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free",
+      "category": "reading",
+      "source": "Center Rog",
+      "sourceUrl": "https://center-rog.si/program/",
+      "url": "https://center-rog.si/program/vodstvo-po-labih-centra-rog-05-01-2027/",
+      "registrationUrl": "https://center-rog.si/prijava/",
+      "specialId": null,
+      "series": null
+    },
+    {
       "id": "904044dfd47b981c",
       "title": "Lolita & Jure Pukl",
       "description": "",
@@ -570,7 +590,7 @@
     {
       "id": "a3e7fe9a558332a5",
       "title": "Ljubezni čas: 27 pesmi in molitev za mir",
-      "description": "Zasnova in moderiranje: Tajda Lekše Gostja: dr. Nina Dragičević",
+      "description": "Zasnova in moderiranje: Tajda Lekše",
       "start": "2027-01-06T19:00:00.000Z",
       "end": null,
       "allDay": false,
@@ -586,6 +606,32 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
+    },
+    {
+      "id": "d241693c5e521c55",
+      "title": "ChatGPT danes – novosti in praktična uporaba",
+      "description": "",
+      "start": "2027-01-07T15:00:00.000Z",
+      "end": "2027-01-07T16:30:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Otona Župančiča, 1. nadstropje, računalniška učilnica",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/chatgpt-danes-novosti-in-prakticna-uporaba/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Delavnica",
+        "audience": [
+          "Odrasli"
+        ]
+      }
     },
     {
       "id": "44289c4f408c63fd",
@@ -758,6 +804,32 @@
       "registrationUrl": null,
       "specialId": null,
       "series": null
+    },
+    {
+      "id": "c95acab96768dac9",
+      "title": "Digitalna prva pomoč 1 na 1",
+      "description": "",
+      "start": "2027-01-11T09:00:00.000Z",
+      "end": "2027-01-11T11:00:00.000Z",
+      "allDay": false,
+      "venue": "MKLJ · Knjižnica Otona Župančiča, 1. nadstropje, računalniška učilnica",
+      "address": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free (library)",
+      "category": "reading",
+      "source": "Mestna knjižnica Ljubljana",
+      "sourceUrl": "https://www.mklj.si/dogodki/",
+      "url": "https://www.mklj.si/dogodek/digitalna-prva-pomoc-1-na-1/",
+      "registrationUrl": null,
+      "specialId": null,
+      "series": null,
+      "tags": {
+        "type": "Delavnica",
+        "audience": [
+          "Odrasli"
+        ]
+      }
     },
     {
       "id": "9ac16ebf0e57f0d1",
