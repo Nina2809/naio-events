@@ -3,6 +3,26 @@
   "timeZone": "Europe/Ljubljana",
   "specials": [
     {
+      "id": "2079078f89f0",
+      "title": "Concerts on Pogačarjev trg",
+      "kind": "month",
+      "start": "2026-11-27",
+      "end": "2026-12-31",
+      "organizer": "Mestna občina Ljubljana",
+      "venues": [
+        "Pogačarjev trg"
+      ],
+      "description": "Raznolik koncertni program z nastopi domačih in tujih glasbenikov bo potekal na petih prizoriščih. Na Pogačarjevem trgu bodo med 27. novembrom in 31. decembrom nastopili različni izvajalci popularne in narodnozabavne glasbe.",
+      "url": "https://www.ljubljana.si/sl/aktualno/novice/ljubljana-s-prizigom-luci-vstopa-v-praznicni-cas-2#pogacarjev-trg",
+      "image": null,
+      "price": 0,
+      "isFree": true,
+      "priceText": "Free",
+      "source": "December v Ljubljani (MOL)",
+      "parent": "december-v-ljubljani",
+      "linkedEventIds": []
+    },
+    {
       "id": "december-v-ljubljani",
       "title": "December v Ljubljani",
       "kind": "month",
@@ -26,9 +46,6 @@
       "source": "specials.curated.json",
       "groupBy": "venue",
       "linkedEventIds": [
-        "18ea0b221109078b",
-        "d503c6aa1124b8c5",
-        "8831662d02752031",
         "a022294951940941",
         "f90a9c5acee0c81b",
         "7a754c7dc5454871",
@@ -36,11 +53,70 @@
       ]
     },
     {
+      "id": "5b876c3b6405",
+      "title": "Kinotečna voščilnica",
+      "kind": "month",
+      "start": "2026-12-19",
+      "end": "2026-12-31",
+      "organizer": "Slovenska kinoteka",
+      "venues": [
+        "Slovenska kinoteka"
+      ],
+      "description": "",
+      "url": "https://kinoteka.si/cikel/kinotecna-voscilnica/",
+      "image": "https://kinoteka.si/wp-content/uploads/2026/11/jeklene-magnolije1-e1795641929743.jpg",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "source": "Slovenska kinoteka",
+      "linkedEventIds": [
+        "2af6f151339a3659"
+      ]
+    },
+    {
+      "id": "b186d54f29be",
+      "title": "Retrospektiva: Jean Eustache",
+      "kind": "month",
+      "start": "2027-01-07",
+      "end": "2027-01-23",
+      "organizer": "Slovenska kinoteka",
+      "venues": [
+        "Slovenska kinoteka"
+      ],
+      "description": "",
+      "url": "https://kinoteka.si/cikel/retrospektiva-jean-eustache/",
+      "image": "https://kinoteka.si/wp-content/uploads/2024/02/Mama_in_kurba2-e1797245383626.jpg",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "source": "Slovenska kinoteka",
+      "linkedEventIds": []
+    },
+    {
+      "id": "afc1df5bb01f",
+      "title": "Dialog z Eustachem",
+      "kind": "month",
+      "start": "2027-01-09",
+      "end": "2027-01-23",
+      "organizer": "Slovenska kinoteka",
+      "venues": [
+        "Slovenska kinoteka"
+      ],
+      "description": "",
+      "url": "https://kinoteka.si/cikel/dialog-z-eustachem/",
+      "image": "https://kinoteka.si/wp-content/uploads/2026/12/kinoteka-jan2027-vsiljivec-e1797282755624.jpg",
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "source": "Slovenska kinoteka",
+      "linkedEventIds": []
+    },
+    {
       "id": "center-rog-seasonal",
       "title": "Center Rog seasonal programmes",
       "kind": "season",
       "start": "2027-01-30",
-      "end": "2027-01-30",
+      "end": "2027-02-27",
       "organizer": "Center Rog",
       "venues": [
         "Center Rog"
@@ -53,7 +129,8 @@
       "priceText": "Price unknown",
       "source": "specials.curated.json",
       "linkedEventIds": [
-        "c25e4c81a9dd3a9f"
+        "c25e4c81a9dd3a9f",
+        "42cda278dc01e90f"
       ]
     },
     {

@@ -3,25 +3,25 @@
   "rulesVersion": "2026-12-01.1",
   "rulesHash": "02d6d772",
   "status": "ok",
-  "fetchedAt": "2026-12-30T19:51:42.410Z",
-  "checkedAt": "2026-12-30T19:51:42.410Z",
+  "fetchedAt": "2026-12-31T06:58:28.251Z",
+  "checkedAt": "2026-12-31T06:58:28.251Z",
   "bookclubsCheckedAt": "2026-12-31T00:05:06.075Z",
   "window": {
-    "from": "2026-12-30",
-    "to": "2027-03-02"
+    "from": "2026-12-31",
+    "to": "2027-03-03"
   },
-  "total": 214,
-  "found": 214,
+  "total": 221,
+  "found": 221,
   "byCategory": {
-    "creative": 6,
+    "creative": 11,
     "culinary": 2,
-    "reading": 128,
+    "reading": 132,
     "bookclubs": 21,
-    "concerts": 57
+    "concerts": 55
   },
   "excludedByRule": {
-    "type": 205,
-    "audience": 29,
+    "type": 211,
+    "audience": 27,
     "series:slovenska-filharmonija": 2,
     "classical:kvintet": 1,
     "classical:orkester": 4,
@@ -37,25 +37,27 @@
   "gate": {
     "ok": true,
     "counts": {
-      "mol-december": 7,
       "cankarjev-dom": 18,
+      "kinoteka": 6,
       "ljubljana-si": 3,
-      "cvetlicarna": 4,
-      "mgml": 16,
+      "mol-december": 4,
+      "cvetlicarna": 6,
+      "mgml": 17,
       "moderna-galerija": 2,
       "mklj": 79,
-      "center-rog": 1,
-      "kino-siska": 7,
+      "mladi-zmaji": 3,
+      "kino-siska": 8,
       "festival-ljubljana": 1,
-      "mglc": 1
+      "mglc": 1,
+      "center-rog": 1
     },
     "failures": []
   },
   "specials": {
-    "total": 3,
-    "runningNow": 1,
+    "total": 7,
+    "runningNow": 3,
     "undated": 17,
-    "past": 2,
+    "past": 1,
     "blocked": 1
   },
   "problems": [
@@ -68,7 +70,7 @@
     "mklj": {
       "sample": [
         {
-          "date": "2026-12-30",
+          "date": "2026-12-31",
           "links": 42,
           "cards": 40,
           "onSite": 0,
@@ -89,27 +91,27 @@
       "ok": true,
       "required": false,
       "pagesFetched": 191,
-      "found": 326,
+      "found": 332,
       "kept": 95,
       "published": 95,
       "dropped": {
         "parse": 7,
-        "type": 205,
+        "type": 211,
         "audience": 19
       },
       "specials": 0,
-      "ms": 457639,
+      "ms": 420681,
       "diagnostics": {
         "mode": "list",
         "dayTemplate": null,
         "datedBy": {
-          "card": 416,
+          "card": 414,
           "api": 136,
           "detail": 0,
           "page": 0
         },
         "api": {
-          "events": 547,
+          "events": 545,
           "pages": 11,
           "categories": [
             "Prireditve",
@@ -349,11 +351,11 @@
       "kept": 2,
       "published": 2,
       "dropped": {
-        "price": 4,
-        "audience": 4
+        "price": 5,
+        "audience": 3
       },
       "specials": 1,
-      "ms": 19868
+      "ms": 20511
     },
     {
       "id": "mglc",
@@ -369,7 +371,7 @@
         "category": 2
       },
       "specials": 0,
-      "ms": 5770
+      "ms": 5445
     },
     {
       "id": "mgml",
@@ -383,7 +385,7 @@
       "published": 32,
       "dropped": {},
       "specials": 0,
-      "ms": 49748
+      "ms": 49227
     },
     {
       "id": "moderna-galerija",
@@ -392,14 +394,12 @@
       "ok": true,
       "required": false,
       "pagesFetched": 2,
-      "found": 3,
+      "found": 2,
       "kept": 2,
       "published": 2,
-      "dropped": {
-        "category": 1
-      },
+      "dropped": {},
       "specials": 0,
-      "ms": 4032
+      "ms": 4941
     },
     {
       "id": "kersnikova",
@@ -415,7 +415,7 @@
         "window": 21
       },
       "specials": 0,
-      "ms": 2751
+      "ms": 2518
     },
     {
       "id": "etno-muzej",
@@ -429,7 +429,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 5462
+      "ms": 6461
     },
     {
       "id": "ljubljanski-grad",
@@ -445,7 +445,7 @@
         "audience": 3
       },
       "specials": 0,
-      "ms": 2170
+      "ms": 2045
     },
     {
       "id": "cankarjev-dom",
@@ -454,12 +454,12 @@
       "ok": true,
       "required": true,
       "pagesFetched": 5,
-      "found": 114,
-      "kept": 39,
-      "published": 38,
+      "found": 110,
+      "kept": 40,
+      "published": 39,
       "dropped": {
-        "audience": 3,
-        "category": 61,
+        "audience": 2,
+        "category": 57,
         "rule:series:slovenska-filharmonija": 2,
         "rule:classical:kvintet": 1,
         "price": 1,
@@ -469,7 +469,7 @@
         "duplicate": 1
       },
       "specials": 0,
-      "ms": 7833
+      "ms": 8093
     },
     {
       "id": "kino-siska",
@@ -484,8 +484,8 @@
       "dropped": {
         "category": 5
       },
-      "specials": 1,
-      "ms": 30784
+      "specials": 0,
+      "ms": 31987
     },
     {
       "id": "kinodvor",
@@ -499,7 +499,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 1352,
+      "ms": 1309,
       "error": "HTTP 403 for https://www.kinodvor.org/spored/"
     },
     {
@@ -509,12 +509,12 @@
       "ok": true,
       "required": false,
       "pagesFetched": 63,
-      "found": 0,
-      "kept": 0,
-      "published": 0,
+      "found": 3,
+      "kept": 3,
+      "published": 3,
       "dropped": {},
       "specials": 0,
-      "ms": 95070
+      "ms": 96655
     },
     {
       "id": "ljubljana-si",
@@ -528,7 +528,7 @@
       "published": 3,
       "dropped": {},
       "specials": 0,
-      "ms": 8679
+      "ms": 8896
     },
     {
       "id": "festival-ljubljana",
@@ -549,7 +549,7 @@
         "rule:classical:symphonic": 1
       },
       "specials": 2,
-      "ms": 23395
+      "ms": 23656
     },
     {
       "id": "cvetlicarna",
@@ -563,7 +563,7 @@
       "published": 12,
       "dropped": {},
       "specials": 0,
-      "ms": 3266
+      "ms": 4432
     },
     {
       "id": "stozice",
@@ -572,14 +572,14 @@
       "ok": true,
       "required": false,
       "pagesFetched": 1,
-      "found": 19,
+      "found": 17,
       "kept": 1,
       "published": 1,
       "dropped": {
-        "category": 18
+        "category": 16
       },
       "specials": 0,
-      "ms": 5429
+      "ms": 5667
     },
     {
       "id": "kinoteka",
@@ -588,12 +588,14 @@
       "ok": true,
       "required": false,
       "pagesFetched": 1,
-      "found": 0,
-      "kept": 0,
-      "published": 0,
-      "dropped": {},
-      "specials": 0,
-      "ms": 3388
+      "found": 49,
+      "kept": 6,
+      "published": 6,
+      "dropped": {
+        "category": 43
+      },
+      "specials": 3,
+      "ms": 4477
     },
     {
       "id": "mol-december",
@@ -602,14 +604,14 @@
       "ok": true,
       "required": false,
       "pagesFetched": 9,
-      "found": 39,
-      "kept": 7,
-      "published": 7,
+      "found": 25,
+      "kept": 4,
+      "published": 4,
       "dropped": {
-        "window": 32
+        "window": 21
       },
-      "specials": 0,
-      "ms": 14999,
+      "specials": 1,
+      "ms": 15095,
       "diagnostics": {
         "status": "article (25 concerts)",
         "source": "article",
@@ -622,13 +624,13 @@
           },
           {
             "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/concerts-at-pogacarjev-trg-square",
-            "status": "current",
-            "events": 14
+            "status": "no-year",
+            "events": 0
           },
           {
-            "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-pogacarjevem-trgu",
-            "status": "current",
-            "events": 14
+            "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani",
+            "status": "no-year",
+            "events": 0
           },
           {
             "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-kongresni-trg-square",
@@ -657,12 +659,11 @@
           },
           {
             "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/silvestrovanja-na-prostem",
-            "status": "current",
+            "status": "error: HTTP 429 for https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/silvestrovanja-na-prostem",
             "events": 0
           }
         ],
         "timesFromVisitLjubljana": [
-          "Pogačarjev trg",
           "Kongresni trg"
         ]
       }
