@@ -3,26 +3,6 @@
   "timeZone": "Europe/Ljubljana",
   "specials": [
     {
-      "id": "2079078f89f0",
-      "title": "Concerts on Pogačarjev trg",
-      "kind": "month",
-      "start": "2026-11-27",
-      "end": "2026-12-31",
-      "organizer": "Mestna občina Ljubljana",
-      "venues": [
-        "Pogačarjev trg"
-      ],
-      "description": "Raznolik koncertni program z nastopi domačih in tujih glasbenikov bo potekal na petih prizoriščih. Na Pogačarjevem trgu bodo med 27. novembrom in 31. decembrom nastopili različni izvajalci popularne in narodnozabavne glasbe.",
-      "url": "https://www.ljubljana.si/sl/aktualno/novice/ljubljana-s-prizigom-luci-vstopa-v-praznicni-cas-2#pogacarjev-trg",
-      "image": null,
-      "price": 0,
-      "isFree": true,
-      "priceText": "Free",
-      "source": "December v Ljubljani (MOL)",
-      "parent": "december-v-ljubljani",
-      "linkedEventIds": []
-    },
-    {
       "id": "december-v-ljubljani",
       "title": "December v Ljubljani",
       "kind": "month",
@@ -46,9 +26,6 @@
       "source": "specials.curated.json",
       "groupBy": "venue",
       "linkedEventIds": [
-        "a022294951940941",
-        "f90a9c5acee0c81b",
-        "7a754c7dc5454871",
         "7835e1e26d2d39df"
       ]
     },
@@ -72,6 +49,27 @@
       "linkedEventIds": [
         "c25e4c81a9dd3a9f",
         "42cda278dc01e90f"
+      ]
+    },
+    {
+      "id": "601e402c37e5",
+      "title": "10th Winter festival",
+      "kind": "festival",
+      "start": "2027-02-12",
+      "end": "2027-02-12",
+      "organizer": "Festival Ljubljana",
+      "venues": [
+        "Križanke"
+      ],
+      "description": "",
+      "url": "https://www.ljubljanafestival.si/en/events/winter-festival/",
+      "image": null,
+      "price": null,
+      "isFree": false,
+      "priceText": "Price unknown",
+      "source": "Festival Ljubljana",
+      "linkedEventIds": [
+        "54d2549f9e32fba5"
       ]
     }
   ]
