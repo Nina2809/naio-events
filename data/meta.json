@@ -3,65 +3,57 @@
   "rulesVersion": "2026-12-01.1",
   "rulesHash": "02d6d772",
   "status": "ok",
-  "fetchedAt": "2027-01-01T20:10:44.368Z",
-  "checkedAt": "2027-01-01T20:10:44.368Z",
+  "fetchedAt": "2027-01-02T06:54:59.530Z",
+  "checkedAt": "2027-01-02T06:54:59.530Z",
   "bookclubsCheckedAt": "2027-01-02T01:40:34.677Z",
   "window": {
-    "from": "2027-01-01",
-    "to": "2027-03-04"
+    "from": "2027-01-02",
+    "to": "2027-03-05"
   },
-  "total": 219,
-  "found": 219,
+  "total": 207,
+  "found": 207,
   "byCategory": {
-    "creative": 10,
+    "creative": 6,
     "culinary": 2,
-    "reading": 135,
+    "reading": 130,
     "bookclubs": 22,
-    "concerts": 50
+    "concerts": 47
   },
   "excludedByRule": {
     "type": 218,
     "audience": 26,
-    "series:slovenska-filharmonija": 3,
     "classical:kvintet": 1,
     "classical:orkester": 4,
     "classical:violin": 2,
-    "classical:klavir": 1,
-    "series:mladi-virtuozi": 5,
-    "classical:symphony": 2,
-    "classical:opera": 1,
-    "classical:philharmonic": 1,
-    "classical:symphonic": 1
+    "series:slovenska-filharmonija": 3,
+    "classical:klavir": 1
   },
   "rebuilt": true,
   "gate": {
     "ok": true,
     "counts": {
-      "ljubljana-si": 2,
-      "mol-december": 1,
       "mgml": 18,
       "moderna-galerija": 2,
       "mklj": 81,
-      "center-rog": 2,
-      "cankarjev-dom": 18,
-      "mladi-zmaji": 3,
+      "cankarjev-dom": 19,
       "kino-siska": 8,
-      "festival-ljubljana": 1,
       "mglc": 1,
-      "kinoteka": 5,
-      "cvetlicarna": 5
+      "cvetlicarna": 5,
+      "ljubljana-si": 1,
+      "center-rog": 1
     },
     "failures": []
   },
   "specials": {
-    "total": 6,
-    "runningNow": 1,
+    "total": 1,
+    "runningNow": 0,
     "undated": 17,
-    "past": 2,
-    "blocked": 1
+    "past": 3,
+    "blocked": 0
   },
   "problems": [
-    "kinodvor: HTTP 403 for https://www.kinodvor.org/spored/"
+    "kinodvor: HTTP 403 for https://www.kinodvor.org/spored/",
+    "festival-ljubljana: fetch failed"
   ],
   "notices": [
     "mol-december: article (25 concerts); Visit Ljubljana: live"
@@ -70,7 +62,7 @@
     "mklj": {
       "sample": [
         {
-          "date": "2027-01-01",
+          "date": "2027-01-02",
           "links": 55,
           "cards": 54,
           "onSite": 0,
@@ -79,7 +71,7 @@
       ],
       "match": false,
       "daysScanned": 1,
-      "detailPages": 77,
+      "detailPages": 107,
       "failedDays": 0
     }
   },
@@ -90,7 +82,7 @@
       "url": "https://www.mklj.si/dogodki/",
       "ok": true,
       "required": false,
-      "pagesFetched": 161,
+      "pagesFetched": 191,
       "found": 343,
       "kept": 99,
       "published": 99,
@@ -100,7 +92,7 @@
         "audience": 19
       },
       "specials": 0,
-      "ms": 381722,
+      "ms": 431232,
       "diagnostics": {
         "mode": "list",
         "dayTemplate": null,
@@ -168,11 +160,11 @@
           },
           {
             "n": 2,
-            "links": 64,
-            "cards": 63,
-            "fresh": 9,
-            "from": "2026-12-29",
-            "to": "2027-01-28"
+            "links": 52,
+            "cards": 50,
+            "fresh": 46,
+            "from": "2026-11-30",
+            "to": "2027-01-05"
           },
           {
             "n": 3,
@@ -322,7 +314,7 @@
         "dateLinks": [
           "https://www.mklj.si/dogodki/2026-12-29/?shortcode=tribe-widget-events-month--1",
           "https://www.mklj.si/dogodki/2026-12-30/?shortcode=tribe-widget-events-month--1",
-          "https://www.mklj.si/dogodki/2027-01-01/?shortcode=tribe-widget-events-month--1",
+          "https://www.mklj.si/dogodki/2027-01-02/?shortcode=tribe-widget-events-month--1",
           "https://www.mklj.si/dogodki/2027-01-04/?shortcode=tribe-widget-events-month--1",
           "https://www.mklj.si/dogodki/2027-01-05/?shortcode=tribe-widget-events-month--1",
           "https://www.mklj.si/dogodki/2027-01-06/?shortcode=tribe-widget-events-month--1",
@@ -337,7 +329,7 @@
           "https://www.mklj.si/dogodki/2027-01-21/?shortcode=tribe-widget-events-month--1"
         ],
         "undated": 0,
-        "detailPages": 77
+        "detailPages": 107
       }
     },
     {
@@ -355,7 +347,7 @@
         "audience": 4
       },
       "specials": 1,
-      "ms": 20003
+      "ms": 19604
     },
     {
       "id": "mglc",
@@ -371,7 +363,7 @@
         "category": 2
       },
       "specials": 0,
-      "ms": 5634
+      "ms": 5726
     },
     {
       "id": "mgml",
@@ -385,7 +377,7 @@
       "published": 32,
       "dropped": {},
       "specials": 0,
-      "ms": 49688
+      "ms": 49609
     },
     {
       "id": "moderna-galerija",
@@ -399,7 +391,7 @@
       "published": 2,
       "dropped": {},
       "specials": 0,
-      "ms": 3313
+      "ms": 2976
     },
     {
       "id": "kersnikova",
@@ -415,7 +407,7 @@
         "window": 21
       },
       "specials": 0,
-      "ms": 2633
+      "ms": 2864
     },
     {
       "id": "etno-muzej",
@@ -429,7 +421,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 5655
+      "ms": 5529
     },
     {
       "id": "ljubljanski-grad",
@@ -445,7 +437,7 @@
         "audience": 3
       },
       "specials": 0,
-      "ms": 2108
+      "ms": 2106
     },
     {
       "id": "cankarjev-dom",
@@ -458,17 +450,17 @@
       "kept": 39,
       "published": 38,
       "dropped": {
-        "rule:series:slovenska-filharmonija": 3,
         "category": 55,
         "rule:classical:kvintet": 1,
         "price": 1,
         "rule:classical:orkester": 4,
         "rule:classical:violin": 2,
+        "rule:series:slovenska-filharmonija": 3,
         "rule:classical:klavir": 1,
         "duplicate": 1
       },
       "specials": 0,
-      "ms": 8020
+      "ms": 7967
     },
     {
       "id": "kino-siska",
@@ -484,7 +476,7 @@
         "category": 5
       },
       "specials": 0,
-      "ms": 31226
+      "ms": 30629
     },
     {
       "id": "kinodvor",
@@ -498,7 +490,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 1573,
+      "ms": 1181,
       "error": "HTTP 403 for https://www.kinodvor.org/spored/"
     },
     {
@@ -508,12 +500,12 @@
       "ok": true,
       "required": false,
       "pagesFetched": 63,
-      "found": 3,
-      "kept": 3,
-      "published": 3,
+      "found": 0,
+      "kept": 0,
+      "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 95981
+      "ms": 95114
     },
     {
       "id": "ljubljana-si",
@@ -521,34 +513,28 @@
       "url": "https://www.ljubljana.si/sl/aktualno/dogodki",
       "ok": true,
       "required": false,
-      "pagesFetched": 3,
-      "found": 2,
-      "kept": 2,
-      "published": 2,
+      "pagesFetched": 2,
+      "found": 1,
+      "kept": 1,
+      "published": 1,
       "dropped": {},
       "specials": 0,
-      "ms": 7350
+      "ms": 5605
     },
     {
       "id": "festival-ljubljana",
       "name": "Festival Ljubljana",
       "url": "https://www.ljubljanafestival.si/en/events-calendar/",
-      "ok": true,
+      "ok": false,
       "required": false,
-      "pagesFetched": 16,
-      "found": 14,
-      "kept": 2,
-      "published": 2,
-      "dropped": {
-        "category": 2,
-        "rule:series:mladi-virtuozi": 5,
-        "rule:classical:symphony": 2,
-        "rule:classical:opera": 1,
-        "rule:classical:philharmonic": 1,
-        "rule:classical:symphonic": 1
-      },
-      "specials": 2,
-      "ms": 24747
+      "pagesFetched": 1,
+      "found": 0,
+      "kept": 0,
+      "published": 0,
+      "dropped": {},
+      "specials": 0,
+      "ms": 20978,
+      "error": "fetch failed"
     },
     {
       "id": "cvetlicarna",
@@ -562,7 +548,7 @@
       "published": 12,
       "dropped": {},
       "specials": 0,
-      "ms": 3685
+      "ms": 3106
     },
     {
       "id": "stozice",
@@ -578,7 +564,7 @@
         "category": 16
       },
       "specials": 0,
-      "ms": 5341
+      "ms": 5189
     },
     {
       "id": "kinoteka",
@@ -587,14 +573,12 @@
       "ok": true,
       "required": false,
       "pagesFetched": 1,
-      "found": 48,
-      "kept": 5,
-      "published": 5,
-      "dropped": {
-        "category": 43
-      },
-      "specials": 3,
-      "ms": 3855
+      "found": 0,
+      "kept": 0,
+      "published": 0,
+      "dropped": {},
+      "specials": 0,
+      "ms": 3307
     },
     {
       "id": "mol-december",
@@ -602,15 +586,15 @@
       "url": "https://www.ljubljana.si/sl/aktualno/novice/ljubljana-s-prizigom-luci-vstopa-v-praznicni-cas-2",
       "ok": true,
       "required": false,
-      "pagesFetched": 9,
+      "pagesFetched": 8,
       "found": 25,
-      "kept": 1,
-      "published": 1,
+      "kept": 0,
+      "published": 0,
       "dropped": {
-        "window": 24
+        "window": 25
       },
       "specials": 1,
-      "ms": 15106,
+      "ms": 14285,
       "diagnostics": {
         "status": "article (25 concerts)",
         "source": "article",
@@ -633,13 +617,13 @@
           },
           {
             "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-kongresni-trg-square",
-            "status": "current",
-            "events": 6
+            "status": "no-year",
+            "events": 0
           },
           {
-            "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-kongresnem-trgu",
-            "status": "current",
-            "events": 6
+            "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani",
+            "status": "no-year",
+            "events": 0
           },
           {
             "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/music-concerts-held-in-novi-trg",
@@ -653,18 +637,11 @@
           },
           {
             "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/silvestrovanja-na-prostem",
-            "status": "no-year",
-            "events": 0
-          },
-          {
-            "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani",
-            "status": "error: HTTP 429 for https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani",
+            "status": "error: HTTP 429 for https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/silvestrovanja-na-prostem",
             "events": 0
           }
         ],
-        "timesFromVisitLjubljana": [
-          "Kongresni trg"
-        ]
+        "timesFromVisitLjubljana": []
       }
     }
   ]
