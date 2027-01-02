@@ -3,25 +3,25 @@
   "rulesVersion": "2026-12-01.1",
   "rulesHash": "02d6d772",
   "status": "ok",
-  "fetchedAt": "2027-01-02T15:57:14.807Z",
-  "checkedAt": "2027-01-02T15:57:14.807Z",
+  "fetchedAt": "2027-01-02T18:41:18.341Z",
+  "checkedAt": "2027-01-02T18:41:18.341Z",
   "bookclubsCheckedAt": "2027-01-02T15:51:57.614Z",
   "window": {
     "from": "2027-01-02",
     "to": "2027-03-05"
   },
-  "total": 217,
-  "found": 217,
+  "total": 216,
+  "found": 216,
   "byCategory": {
     "creative": 10,
     "culinary": 2,
-    "reading": 134,
+    "reading": 133,
     "bookclubs": 22,
     "concerts": 49
   },
   "excludedByRule": {
     "type": 218,
-    "audience": 25,
+    "audience": 26,
     "classical:kvintet": 1,
     "classical:orkester": 4,
     "classical:violin": 2,
@@ -40,7 +40,6 @@
       "mgml": 18,
       "moderna-galerija": 2,
       "mklj": 81,
-      "center-rog": 1,
       "cankarjev-dom": 19,
       "mladi-zmaji": 3,
       "kino-siska": 8,
@@ -48,7 +47,8 @@
       "mglc": 1,
       "kinoteka": 5,
       "cvetlicarna": 5,
-      "ljubljana-si": 1
+      "ljubljana-si": 1,
+      "center-rog": 1
     },
     "failures": []
   },
@@ -99,7 +99,7 @@
         "audience": 19
       },
       "specials": 0,
-      "ms": 274655,
+      "ms": 374821,
       "diagnostics": {
         "mode": "list",
         "dayTemplate": null,
@@ -347,14 +347,14 @@
       "required": true,
       "pagesFetched": 12,
       "found": 10,
-      "kept": 2,
-      "published": 2,
+      "kept": 1,
+      "published": 1,
       "dropped": {
         "price": 5,
-        "audience": 3
+        "audience": 4
       },
       "specials": 1,
-      "ms": 19507
+      "ms": 19680
     },
     {
       "id": "mglc",
@@ -370,7 +370,7 @@
         "category": 2
       },
       "specials": 0,
-      "ms": 5709
+      "ms": 5548
     },
     {
       "id": "mgml",
@@ -384,7 +384,7 @@
       "published": 32,
       "dropped": {},
       "specials": 0,
-      "ms": 49844
+      "ms": 49479
     },
     {
       "id": "moderna-galerija",
@@ -398,7 +398,7 @@
       "published": 2,
       "dropped": {},
       "specials": 0,
-      "ms": 2890
+      "ms": 3218
     },
     {
       "id": "kersnikova",
@@ -414,7 +414,7 @@
         "window": 21
       },
       "specials": 0,
-      "ms": 2738
+      "ms": 2594
     },
     {
       "id": "etno-muzej",
@@ -428,7 +428,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 5284
+      "ms": 5842
     },
     {
       "id": "ljubljanski-grad",
@@ -444,7 +444,7 @@
         "audience": 3
       },
       "specials": 0,
-      "ms": 2076
+      "ms": 1905
     },
     {
       "id": "cankarjev-dom",
@@ -467,7 +467,7 @@
         "duplicate": 1
       },
       "specials": 0,
-      "ms": 7857
+      "ms": 7782
     },
     {
       "id": "kino-siska",
@@ -483,7 +483,7 @@
         "category": 5
       },
       "specials": 0,
-      "ms": 30564
+      "ms": 31103
     },
     {
       "id": "kinodvor",
@@ -497,7 +497,7 @@
       "published": 0,
       "dropped": {},
       "specials": 0,
-      "ms": 1275,
+      "ms": 1517,
       "error": "HTTP 403 for https://www.kinodvor.org/spored/"
     },
     {
@@ -512,7 +512,7 @@
       "published": 3,
       "dropped": {},
       "specials": 0,
-      "ms": 95361
+      "ms": 95922
     },
     {
       "id": "ljubljana-si",
@@ -526,7 +526,7 @@
       "published": 1,
       "dropped": {},
       "specials": 0,
-      "ms": 5466
+      "ms": 6662
     },
     {
       "id": "festival-ljubljana",
@@ -547,7 +547,7 @@
         "rule:classical:symphonic": 1
       },
       "specials": 2,
-      "ms": 24605
+      "ms": 24740
     },
     {
       "id": "cvetlicarna",
@@ -561,7 +561,7 @@
       "published": 12,
       "dropped": {},
       "specials": 0,
-      "ms": 3067
+      "ms": 3730
     },
     {
       "id": "stozice",
@@ -577,7 +577,7 @@
         "category": 16
       },
       "specials": 0,
-      "ms": 5111
+      "ms": 5136
     },
     {
       "id": "kinoteka",
@@ -593,7 +593,7 @@
         "category": 43
       },
       "specials": 3,
-      "ms": 3423
+      "ms": 3723
     },
     {
       "id": "mol-december",
@@ -609,7 +609,7 @@
         "window": 25
       },
       "specials": 1,
-      "ms": 13267,
+      "ms": 14473,
       "diagnostics": {
         "status": "article (25 concerts)",
         "source": "article",
